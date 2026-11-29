@@ -1,0 +1,877 @@
+{
+  "issue": 76,
+  "date": "2026-11-29",
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "lunar": {
+    "zh": "农历十月廿一 · 小雪",
+    "en": "21st day of the 10th lunar month · Minor Snow"
+  },
+  "editions": {
+    "zh": {
+      "lang": "zh",
+      "headline": {
+        "title": "A股利好来了：重要调整明起实施，近4000亿增量资金即将进场",
+        "lead": "11月22日，为加强融资融券逆周期调节，促进融资融券业务健康平稳发展，经中国证监会批准，沪深北交易所发布《关于调整融资保证金比例等相关安排的通知》，将融资保证金比例下限从100%降低至80%，此次调整将自2026年11月30日起实施。",
+        "body": [
+          "11月22日，为加强融资融券逆周期调节，促进融资融券业务健康平稳发展，经中国证监会批准，沪深北交易所发布《关于调整融资保证金比例等相关安排的通知》，将融资保证金比例下限从100%降低至80%，此次调整将自2026年11月30日起实施。"
+        ],
+        "source": "中新網財經",
+        "group": "中新社",
+        "link": "https://www.chinanews.com.cn/cj/2026/11-29/10739487.shtml",
+        "category": "business",
+        "categoryLabel": "财经",
+        "consensus": 2
+      },
+      "secondary": {
+        "title": "台湾「九合一」选举BBC视像直播：蒋万安台北连任 蓝绿六都市长平分秋色",
+        "lead": "台湾2026年「九合一」地方选举与核电政策公投案投票结束，BBC中文邀请专家学者点评，并连线选后集会现场，与你紧贴开票过程。",
+        "source": "BBC中文",
+        "group": "BBC",
+        "link": "https://www.bbc.com/zhongwen/articles/cwkgry00vk48o/trad?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "categoryLabel": "国际",
+        "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1f70/live/49fd7a20-eb6c-11f1-a094-5fdc692f3e33.jpg"
+      },
+      "sections": [
+        {
+          "key": "top",
+          "label": "要闻",
+          "articles": [
+            {
+              "title": "金观平：稳资本市场就是稳发展大局",
+              "lead": "首次作出“资本市场事关经济发展大局”的定位表述，首次在一个月内两次就资本市场作出专门部署，首次明确使用“国家队”……11月27日召开的国务院常务会议，在研究持续深化资本市场投融资综合改革工作时，出现多个历史首次，彰显了对资本市场的重视，对促进市场平稳健康发展的决心。会议释放的信号更是清晰明确：稳资本市场就是稳经济，就是稳发展，就是稳大局。",
+              "source": "中國新聞網",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cj/2026/11-29/10739505.shtml",
+              "category": "top",
+              "categoryLabel": "要闻",
+              "consensus": 2
+            },
+            {
+              "title": "台湾「九合一」选举落幕：沈伯洋承认败选 蒋万安连任台北市长",
+              "lead": "台湾「九合一」地方选举顺利落幕，全台选民投票选出11,051名地方公职人员，并同步针对全国性公民投票第22案「废除非核家园」进行投票。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/c34gnwwlvyqno/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f984/live/872c4910-eb55-11f1-a094-5fdc692f3e33.jpg"
+            },
+            {
+              "title": "中国崛起的背后：异议人士称他们的声音正被淹没",
+              "lead": "China's immense clout now also has the flex of soft power. Critics and dissidents say their voices are being drowned out.",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cqrmgenjvkgxo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c091/live/9ead0190-ea44-11f1-9fc4-ef897a334b75.jpg"
+            },
+            {
+              "title": "台湾「九合一」选举：六都市长候选人简介",
+              "lead": "这场选举将影响蓝绿政治版图，六都选情备受关注，包括台北、新北、桃园、台中、台南、高雄，BBC中文整理各地候选人的简介。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cwlymzm5mnxyo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6f3d/live/717c67f0-e950-11f1-99b6-a35a62fa4264.jpg"
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "财经",
+          "articles": [
+            {
+              "title": "海南自贸港封关近一年 整体运行平稳有序",
+              "lead": "中新网海口11月29日电 (记者 王子谦)28日举行的“高标准建设海南自由贸易港”(西安市)专场新闻发布会上，海南省委常委、宣传部部长，省委新闻发言人王斌说，自2025年12月18日海南自贸港封关以来，物畅其流、人享其行、流量集聚等成效初显，顺利实现整体运行平稳有序目标。",
+              "source": "中新網財經",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cj/2026/11-29/10739479.shtml",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "第四届“一带一路”能源部长会议发布《发展中国家能源绿色低碳转型与安全韧性蓝皮书》",
+              "lead": "《蓝皮书》系统研判全球能源发展趋势及发展中国家面临的机遇与挑战。报告指出，过去5年，发展中国家贡献了全球能源需求增长的84.6%，2025年发展中国家一次能源需求占全球的63.3%，新增发电装机中可再生能源占比超过70%。未来十年，发展中国家能源需求仍将稳步增长，能源供应结构将加快向清洁低碳方向转变，统筹能源安全保障与绿色转型的任务更加重要。",
+              "source": "界面新聞",
+              "group": "界面",
+              "link": "https://www.jiemian.com/article/15386786.html",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "爆仓后依旧是焦点！“AI股神”第五封投资者信：超级智能将在2028年到来，明年AI收入破万亿美元，押注Anthropic、存储、现货算力",
+              "lead": "在单季净值暴跌65%、管理规模从约400亿美元高点急速缩水之后，25岁的Leopold Aschenbrenner没有写一封简短的道歉信，而是交出了一份167页的投资者信。据彭博和华尔街日报此前报道，其掌舵的Situational Awareness基金第三季度净值下跌65%，7月单月净跌67%。这封信没有回避亏损数字，但也没有下调任何预测——恰恰相反，基金越小，预测越大。",
+              "source": "華爾街見聞",
+              "group": "華爾街見聞",
+              "link": "https://wallstreetcn.com/articles/3786923",
+              "category": "business",
+              "categoryLabel": "财经"
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "科技",
+          "articles": [
+            {
+              "title": "欧盟将插混汽车排放评定规则调整推迟至 2030 年，车企获政策缓冲期",
+              "lead": "IT之家 11 月 29 日消息，据路透社报道，当地时间 28 日，欧盟委员会宣布，原定实施的部分插电式混合动力汽车排放评定规则调整将推迟至 2030 年 1 月 1 日，预计此举将受到欧盟车企的欢迎。 IT之家注：该系数代表官方设定的 车辆纯电行驶里程占比 。 由于插混汽车在实际使用中的纯电行驶里程占比低于官方设定值，欧盟委员会原本希望通过调整系数， 使排放评定结果更贴近实际情况 。",
+              "source": "IT之家",
+              "group": "IT之家",
+              "link": "https://www.ithome.com/1/034/047.htm",
+              "category": "tech",
+              "categoryLabel": "科技"
+            },
+            {
+              "title": "台积电最新路线图显示多数芯片厂商将在2纳米节点停留更久",
+              "lead": "台积电在2026年北美技术研讨会上公布了延伸至2029年的制程路线图。按照新策略，台积电将面向客户端应用每年推出一个新节点，而面向高性能计算和人工智能应用的节点则每两年更新一次。这意味着，尽管台积电仍在快速推进先进制程，大多数芯片设计厂商并不会同步跟进，而是会在2纳米家族上停留更长时间。 阅读全文",
+              "source": "cnBeta",
+              "group": "cnBeta",
+              "link": "https://www.cnbeta.com.tw/articles/tech/1588362.htm",
+              "category": "tech",
+              "categoryLabel": "科技"
+            },
+            {
+              "title": "前沿 AI 实验室可能找到了 RSA 的弱点",
+              "lead": "多位计算机科学家称，前沿 AI 实验室如 OpenAI 和 Anthropic 可能发现了能破坏互联网通信安全的算法。德州奥斯丁的计算机科学家 Scott Aaronson 称他从多个可信来源确认 AI 实验室拥有一个或多个颠覆性的重大发现。AI 实验室的目标与 RSA 等公钥加密系统相关。研究人员称，他们听说前沿 AI 实验室发现了能在多项式时间内破解公钥加密的算法。",
+              "source": "Solidot",
+              "group": "Solidot",
+              "link": "https://www.solidot.org/story?sid=86019",
+              "category": "tech",
+              "categoryLabel": "科技"
+            }
+          ]
+        },
+        {
+          "key": "world",
+          "label": "国际",
+          "articles": [
+            {
+              "title": "俄媒：俄罗斯堪察加半岛发生6.2级地震",
+              "lead": "中新网11月29日电 综合俄罗斯媒体报道，俄罗斯科学院“统一地球物理局”堪察加分部表示，俄远东堪察加半岛发生6.2级地震。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/11-29/10739482.shtml",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "台湾「九合一」选举与核电公投：开票结果实时更新",
+              "lead": "台湾「九合一」选举与核能政策公投投票结束，全台1.8万余处投票所随即即场点票。BBC中文紧贴开票进展。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/ck0jxz70e4z5o/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/de3d/live/fa7c0280-e5d2-11f1-99b6-a35a62fa4264.png"
+            },
+            {
+              "title": "大熊猫“冉冉”抵达比利时开启旅外新生活",
+              "lead": "中新社比利时布吕热莱特11月28日电 (记者 德永健)来自中国四川的成年雌性大熊猫“冉冉”28日抵达比利时，正式开启旅外新生活。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/11-29/10739472.shtml",
+              "category": "world",
+              "categoryLabel": "国际"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "文化",
+          "articles": [
+            {
+              "title": "绿营输双北却赢台中，从数据看一场诠释空间巨大的选举",
+              "lead": "这一场台湾地方大选，事前预知的机率非常小，事后诠释的空间则非常大。 选前，如果有人预测民进党的沈伯洋会在台北市一路明显落后，但与此同时，国民党的江启臣却也会输掉台中市，不分立场的评论者恐怕质疑这个人是不是既不懂台湾政治、也根本看不懂民调结果。再怎么说，各家民调都显示沈伯洋让蒋万安陷入苦战，反倒国民党在台中的历史优势绝对不输台北，要交棒的卢秀燕是国民党内总统选举大热门，要接任的候选人江启臣也是在地台中红派的少主",
+              "source": "端傳媒",
+              "group": "端傳媒",
+              "link": "https://theinitium.com/20261129-taiwan-post-election-analysis/",
+              "category": "culture",
+              "categoryLabel": "文化",
+              "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/11/IMGL8058-copy-2-2.jpg"
+            },
+            {
+              "title": "作家刘震云：文学的底色一定是哲学",
+              "lead": "中新网广州11月28日电 (记者 孙秋霞)花地文学榜2026年度盛典28日在广州荔湾举行，茅盾文学奖得主刘震云分享了自己对文学与哲学关系的思考。他直言，文学的底色一定是哲学，但文学又绝对不是哲学，“哲学停止的地方，文学出现了”。",
+              "source": "中新網文化",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cul/2026/11-28/10739403.shtml",
+              "category": "culture",
+              "categoryLabel": "文化"
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "体育",
+          "articles": [
+            {
+              "title": "WCBA：山西队再胜上海队 以不败战绩领跑联赛",
+              "lead": "中新社太原11月28日电 (记者 胡健)2026-2027赛季中国女子篮球联赛(WCBA)常规赛第六轮，山西竹叶青酒女篮在主场以80比58大胜上海浦发银行女篮，将开季连胜场次扩大到六场，是本赛季唯一未尝败绩的球队。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/11-29/10739468.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            },
+            {
+              "title": "中国队晋级2027年世界棒球12强赛正赛",
+              "lead": "中新社中山11月28日电 (记者 张璐)2027年世界棒球12强赛资格赛(中山赛区)(简称“中山资格赛”)28日在广东中山国际棒垒球中心收官。中国队以1:4不敌尼加拉瓜队，以中山资格赛第二名的成绩晋级2027年世界棒球12强赛正赛。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/11-28/10739464.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "“一带一路”能源合作伙伴关系合作网络智库和“人工智能+能源”工作组正式成立",
+          "lead": "为顺应全球能源治理体系和技术变革趋势，回应成员国务实合作诉求，“一带一路”能源合作伙伴关系秘书处发起成立智库和“人工智能+能源”工作组",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15386779.html"
+        },
+        {
+          "title": "未取得符合要求的规划许可，谷歌被勒令暂停在比利时建设数据中心",
+          "lead": "IT之家 11 月 29 日消息，据法新社报道，当地时间 28 日，谷歌宣布，因未取得符合要求的规划许可",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "IT之家",
+          "link": "https://www.ithome.com/1/034/069.htm"
+        },
+        {
+          "title": "AI泡沫若拿“1998年剧本”：AI债先崩，AI股还有很大下跌空间？",
+          "lead": "美银在最新年度展望报告中警告，当前AI市场与1990年代末互联网泡沫的相似程度已从“有趣”升级为“惊人”",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3786925"
+        },
+        {
+          "title": "研究发现鱼油中的EPA可能干扰脑损伤后的修复过程",
+          "lead": "鱼油补充剂长期被宣传有益心脏和大脑健康，但一项新研究提示，鱼油中的一种欧米伽-3脂肪酸——EPA，可能在轻度脑外伤后干扰大脑的自我修复过程。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "cnBeta",
+          "link": "https://www.cnbeta.com.tw/articles/science/1588360.htm"
+        },
+        {
+          "title": "影音笔记：政治即想像",
+          "lead": "政治是什么？在做《台湾选举漫游录》之前，我们习惯把视角拉得很高，用蓝绿、用数字、用标签去理解一个地方。",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261129-videonotes-politics-is-imagination/"
+        },
+        {
+          "title": "增量资金来了！A股重要调整明起实施",
+          "lead": "此次调整，理论上可带来增量资金 近4000亿元 。 11月22日，经中国证监会批准，沪深北交易所发布通知调整融资保证金比例",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "http://stock.eastmoney.com/news/11215,202611293942428740.html"
+        },
+        {
+          "title": "科学家用海鸟监视关闭 AIS 信号的船只",
+          "lead": "并非所有渔船和货船都以透明方式运营。由于它们规避监测，其对海洋野生动物的影响无法量化。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "Solidot",
+          "link": "https://www.solidot.org/story?sid=86016"
+        },
+        {
+          "title": "24.98 万元起，2027 款坦克 400 上市，硬派越野车也开始卷 AI 了丨广州车展",
+          "lead": "在坦克品牌的产品序列里，坦克 400 一直是颇具辨识度的车型。相较于坦克 300 的复古和坦克 500 的豪华",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "愛范兒",
+          "link": "https://www.ifanr.com/1696077?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "title": "[分享创造] 开源了一个小工具：把团队的 Skill、MCP、工作流放进一个 Git 仓库，一条命令装进 Claude Code / Codex / OpenCode",
+          "lead": "用 AI 写代码久了，团队里会冒出一堆调好的 Skill、MCP 配置和工作流。它们散在每个人的 ~/.claude",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "V2EX",
+          "link": "https://www.v2ex.com/t/1260673#reply0"
+        },
+        {
+          "title": "《困于玻璃》 剧情全解析 充满幻想的海、绽放得更蓝的绣球花与条件反射铃声 (评论: 困于玻璃)",
+          "lead": "枳染 评论: 困于玻璃 评价: 推荐",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17928319/"
+        },
+        {
+          "title": "张朝阳：有点庆幸搜狐没做大模型，集中资源在社交领域",
+          "lead": "在2026关注流舞蹈盛典上，搜狐创始人、董事局主席兼首席执行官张朝阳回应了搜狐不做大模型的选择。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15386761.html"
+        },
+        {
+          "title": "左右AI交易！国会听证会和英伟达GTC大会在“同一天”，黄仁勋下周如何亮相？",
+          "lead": "英伟达首席执行官黄仁勋正面临重返岗位后的首个重大考验，其国会听证会日程与该公司在华盛顿举行的年度GTC开发者大会发生罕见的“撞期”。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3786924"
+        },
+        {
+          "title": "双北市维持蓝天：蒋万安、李四川当选，沈伯洋：台湾民主仍是赢家｜Whatsnew",
+          "lead": "台湾九合一选举11月28日举行投票，并自下午4点开始开票。众所瞩目的双北选举结果底定，台北市由寻求连任的台北市长蒋万安以78万1312票",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261128-whatsnew-taipei-new-taipei-mayoral-eletion-results/"
+        },
+        {
+          "title": "为了石油？ (评论: 蚊子杯：最后一役)",
+          "lead": "半岛虚狼 评论: 蚊子杯：最后一役 评价:",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17927998/"
+        },
+        {
+          "title": "李厚辰：白纸运动／革命四周年：一夜、转向、一年、四年",
+          "lead": "这是李厚辰的每月专栏「语境中国」。本栏为读者解读中国当下社会思潮，把光怪陆离的现象放回中国层层叠叠的语境中去理解。也关注中国政治和经济新动向。",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261128-mainland-white-paper-movement-4th-anniversary/"
+        }
+      ],
+      "supplement": {
+        "title": "沈伯洋开票之夜现场：当欢呼退成沉默与失望",
+        "lead": "「我输了。」 晚间7时48分，沈伯洋站上竞选总部前的开票之夜舞台，开口便承认败选。中选会尚未完成计票，但蒋、沈两人当时合计得票已逾110万，沈伯洋落后约9.3万票，败局已定。他说，上台前已致电蒋万安恭喜连任，并承诺，在他竞选期间提出的政策，连同十几万笔市民的市政建言，他都会提供给蒋万安团队参考。 5月选战初起时，沈伯洋在部分民调落后现任市长蒋万安超过20个百分点。",
+        "body": [
+          "「我输了。」 晚间7时48分，沈伯洋站上竞选总部前的开票之夜舞台，开口便承认败选。中选会尚未完成计票，但蒋、沈两人当时合计得票已逾110万，沈伯洋落后约9.3万票，败局已定。他说，上台前已致电蒋万安恭喜连任，并承诺，在他竞选期间提出的政策，连同十几万笔市民的市政建言，他都会提供给蒋万安团队参考。5月选战初起时，沈伯洋在部分民调落后现任市长蒋万安超过20个百分点。",
+          "8月18日，沈伯洋到宁夏夜市扫街时，一张支持者自行设计的橘色「洋流」海报亮相，转折自此开始。此后，各地支持者接力制作飘带、吊饰，以「小水滴」自称，支持者集结形成「洋流」现象。短短数月之间，不少民调显示两人差距已拉近到平盘。也让不少支持者开始期待，沈伯洋能让长期蓝大于绿的台北「翻盘」。投票日当天，台北一早便是好天气。",
+          "中午12时，投票率为34%，与四年前同时段相近；过午逐渐拉升，下午2时逾54%，到3时30分，初估达到六成八。选前有评论认为，投票率超过七成是沈伯洋胜选的指标之一。最终台北市的投票率为72.14%，超过七成门槛，沈伯洋却没有赢。蒋万安拿下78万1312票，与沈伯洋66万4586票，相差约8个百分点。"
+        ],
+        "source": "端傳媒",
+        "group": "端傳媒",
+        "link": "https://theinitium.com/20261129-taiwan-puma-shen-election-night-headquarters-live/",
+        "category": "culture",
+        "categoryLabel": "文化",
+        "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/11/227A2275-copy.jpg"
+      },
+      "stats": {
+        "visible": 35,
+        "sections": 6,
+        "briefs": 15,
+        "groups": 13,
+        "maxGroupShare": 23,
+        "categories": 6,
+        "topGroups": [
+          "中新社×8",
+          "BBC×5",
+          "端傳媒×5",
+          "華爾街見聞×3",
+          "IT之家×2",
+          "cnBeta×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 2,
+        "groupCap": 8
+      }
+    },
+    "en": {
+      "lang": "en",
+      "headline": {
+        "title": "Victorian election 2026 live results: Greens leader says ‘historic’ result could make them opposition; Labor brand ‘damaged’ by federal budget, Paterson says",
+        "lead": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker",
+        "body": [
+          "Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making Election winners and losers – in pictures See all of our Victorian state election coverage Get our daily political email , free app or daily news podcast Ellen Sandell, the leader of the Victorian Greens, said the result was “quite extraordinary”, suggesting the party could be in contention to be the opposition.",
+          "“We have at least doubled our numbers and there are a whole host of seats that could still end up in the Greens column after more counting,” she told the ABC."
+        ],
+        "source": "Guardian World",
+        "group": "Guardian",
+        "link": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
+        "category": "world",
+        "categoryLabel": "World",
+        "image": "https://i.guim.co.uk/img/media/6c96c44b5f5b60a7befa98a5def2c63ebdd7ba55/760_0_4037_3230/master/4037.jpg?width=140&quality=85&auto=format&fit=max&s=39085f0161da501d3b42f69b08a2a440",
+        "consensus": 5
+      },
+      "secondary": {
+        "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
+        "lead": "Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him",
+        "source": "NYT World",
+        "group": "紐約時報",
+        "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
+        "category": "world",
+        "categoryLabel": "World",
+        "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28ISRAEL-ARAB-PARTY-bpcj/28ISRAEL-ARAB-PARTY-bpcj-mediumSquareAt3X.jpg",
+        "consensus": 5
+      },
+      "sections": [
+        {
+          "key": "world",
+          "label": "World",
+          "articles": [
+            {
+              "title": "Greens could become Victoria’s official opposition, leader says, as party doubles its numbers",
+              "lead": "Combined statewide vote of Greens and Victorian Socialists currently slightly higher than Labor and just below One Nation Live votes tracker, map and seat counts Victorian election 2026 live results",
+              "source": "Guardian World",
+              "group": "Guardian",
+              "link": "https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://i.guim.co.uk/img/media/d3fc38bfc028223ae73cdf2f8563163c5e45f90d/412_0_5040_4032/master/5040.jpg?width=140&quality=85&auto=format&fit=max&s=b31a49c6d2b9028dc5e0831490182c0e",
+              "consensus": 5
+            },
+            {
+              "title": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
+              "lead": "The result in the capital was part of broader local elections and will probably bring a sigh of relief in China, which claims the island as its territory.",
+              "source": "NYT World",
+              "group": "紐約時報",
+              "link": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-taiwan-election-vglk/28int-taiwan-election-vglk-mediumSquareAt3X.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "‘That is love’: Chinese mother shares toddler’s final 11 days to urge genetic screening",
+              "lead": "A mother in central China has moved millions of people online by documenting the final 11 days of her two-year-old son’s life. Chen Juan, 25, from Changsha, Hunan province, and her husband welcomed their son",
+              "source": "SCMP",
+              "group": "SCMP",
+              "link": "https://www.scmp.com/news/people-culture/trending-china/article/3376161/love-chinese-mother-shares-toddlers-final-11-days-urge-genetic-screening",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/29/40d70387-3c9f-4720-8b59-e3f5389e39bf_79d53e50.jpg?itok=RntBn02r&v=1795920352",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "Business",
+          "articles": [
+            {
+              "title": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
+              "lead": "Israeli premier presents rival with a potential compromise as he attempts to cling to power after inconclusive election results",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F393a991b-c0dc-4774-a910-7f7dd9d4710c.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+              "consensus": 5
+            },
+            {
+              "title": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
+              "lead": "Elon Musk became enraged upon learning of two unauthorized uses of Starlink that his team concluded were related to the Iran war, the report said.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html",
+              "category": "business",
+              "categoryLabel": "Business",
+              "consensus": 5
+            },
+            {
+              "title": "Christmas market 'absolutely vital' for businesses",
+              "lead": "The Truro market began on 21 November.",
+              "source": "BBC Business",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/videos/cx1l0evzj54qo?at_medium=RSS&at_campaign=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb0c/live/009afbc0-e9b7-11f1-8d2a-f5d2aabc11cb.jpg"
+            },
+            {
+              "title": "Trump demands probe into 'record setting error' after third-quarter GDP data gets massive revision higher",
+              "lead": "President Donald Trump on Thursday deemed the latest gross domestic product revision a mistake, claiming that it should be \"immediately investigated.\"",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
+              "category": "business",
+              "categoryLabel": "Business",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "Technology",
+          "articles": [
+            {
+              "title": "Iran reportedly used Starlink in military operations against U.S.",
+              "lead": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+              "source": "TechCrunch",
+              "group": "TechCrunch",
+              "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            },
+            {
+              "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
+              "lead": "Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters .",
+              "source": "The Verge",
+              "group": "The Verge",
+              "link": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            },
+            {
+              "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
+              "lead": "Supply pressures, shortages, and inflation have pushed tech prices relentlessly upward over the last half-decade, and even basic gadgets haven't been immune.",
+              "source": "Ars Technica",
+              "group": "Ars Technica",
+              "link": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/IMG_9931-1152x648-1795408102.jpeg"
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "articles": [
+            {
+              "title": "England's inability to switch attack tracks exposed by savvy All Blacks",
+              "lead": "Up against some wild conditions and a determined and canny All Blacks side, England looked one-dimensional in defeat.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/crq8le31gj98o?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66d/live/de4ce520-eb6d-11f1-b7b2-5d07a31c3639.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Pochettino's Man Utd in crisis after Brentford battering",
+              "lead": "Manchester United lose back-to-back league games by four goals after being thumped by Brentford in Mauricio Pochettino's first Premier League game in charge at Old Trafford.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/70d2/live/05850bc0-eb5c-11f1-a094-5fdc692f3e33.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Selby, Williams and Wilson progress at UK Championship",
+              "lead": "Defending champion Mark Selby moves into the last 16 of the UK Championship with a comfortable 6-2 win over Matthew Selt, while Mark Williams defeats Stephen Maguire 6-5 in a see-saw affair at York Barbican.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/snooker/articles/ckpqr55y9yj0o?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cbc2/live/dfcae250-eb5c-11f1-9cf7-135cfa88f02c.jpg"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "Culture",
+          "articles": [
+            {
+              "title": "Marrakech Film Festival’s Melita Toscan du Plantier on Defying Geopolitical Turmoil and Embracing a New Generation of Filmmakers and Audiences",
+              "lead": "While geopolitical tensions have rattled the film festival circuit in the Middle East, prompting the cancellation of Saudi Arabia’s Red Sea Film Festival",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/film/global/marrakech-film-festivals-melita-toscan-du-plantier-1236960048/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/11/GettyImages-2307047788.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Indonesia’s International Co-Production Fund Moves Toward Implementation as French Ambassador Charts Next Phase of Film Ties: ‘It’s Based on Trust and Reciprocal Knowledge’ (EXCLUSIVE)",
+              "lead": "Indonesia’s international co-production fund, developed with France’s CNC, is set to move into implementation in the coming weeks, and six Indonesian projects are headed to a Paris co-production meeting in December",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/film/markets-festivals/indonesia-coproduction-fund-france-film-ties-1236960152/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/11/Fabien-Penone.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "science",
+          "label": "Science",
+          "articles": [
+            {
+              "title": "Two overlooked “forever chemicals” linked to up to 2.5 times the odds of liver cancer",
+              "lead": "Scientists have linked two lesser-known “forever chemicals” to up to 2.5 times the odds of developing liver cancer. The findings reveal a potentially dangerous interaction between chemical exposure and a genetic",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/11/261127203625.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "Facing extinction, the world’s largest sea turtle is making a surprising move",
+              "lead": "The world’s largest sea turtle may be adapting to climate change by establishing new nesting grounds along Ecuador’s cooler coastline",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "New once-daily pill slashes “bad” cholesterol by up to 65%",
+              "lead": "A newly approved once-daily pill can slash \"bad\" cholesterol by up to 65%, delivering the benefits of powerful injectable cholesterol-lowering drugs without the needles.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/11/261128014259.htm",
+              "category": "science",
+              "categoryLabel": "Science"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks",
+          "lead": "Fire department goes into earthquake mode and deploys teams from 106",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Guardian World",
+          "link": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake"
+        },
+        {
+          "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+          "lead": "Air strikes by Myanmar's military government have killed dozens of",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+          "lead": "A campaign aimed at depriving Moscow’s war machine of fuel",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "NYT World",
+          "link": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html"
+        },
+        {
+          "title": "Must teachers have children? How Chinese schools are facing a rise in ‘irrational’ demands",
+          "lead": "Claims that Chinese teachers are being hit by a surge in “irrational”",
+          "category": "society",
+          "categoryLabel": "Society",
+          "source": "SCMP",
+          "link": "https://www.scmp.com/news/china/politics/article/3376047/must-teachers-have-children-how-chinese-schools-are-facing-rise-irrational-demands"
+        },
+        {
+          "title": "Israeli strike kills two Médecins Sans Frontières workers in Gaza",
+          "lead": "Medical charity calls for accountability as Israeli military claims",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/b50e55af-58a3-452b-a282-4d4be735229c?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Australia’s Labor suffers landslide defeat in Victoria state election",
+          "lead": "The opposition Liberal-National coalition wins at least 49 seats in",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss"
+        },
+        {
+          "title": "Tokyo and Kyoto residents take governments to court as digitalization concerns mount",
+          "lead": "Local governments' efforts to distribute digital shopping points to",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2026/11/29/japan/crime-legal/tokyo-app-digital-divide/"
+        },
+        {
+          "title": "France and seven other countries call for Palestinian elections in early 2027",
+          "lead": "France and seven other countries including the UK and Canada on",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "France24",
+          "link": "https://www.france24.com/en/france/20261128-france-and-seven-other-countries-call-for-palestinian-elections-in-early-2027"
+        },
+        {
+          "title": "AI data center boom strains construction labor across the U.S.",
+          "lead": "CNBC traveled to Abilene, Texas to see how the AI data center",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html"
+        },
+        {
+          "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+          "lead": "Sakana AI aims to strengthen Japan’s industrial competitiveness with",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+        },
+        {
+          "title": "Strong Earthquake Rattles Los Angeles Area",
+          "lead": "Two strong earthquakes woke up Los Angeles-area residents on a sleepy",
+          "category": "culture",
+          "categoryLabel": "Culture",
+          "source": "Variety",
+          "link": "https://variety.com/2026/tv/news/earthquake-rattles-los-angeles-area-1236960033/"
+        },
+        {
+          "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+          "lead": "Govee’s colorful strands are available in a multitude of size options",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale"
+        },
+        {
+          "title": "Scientists may have discovered the hidden root cause of allergies",
+          "lead": "Scientists are challenging decades of medical thinking with a",
+          "category": "science",
+          "categoryLabel": "Science",
+          "source": "ScienceDaily",
+          "link": "https://www.sciencedaily.com/releases/2026/11/261128014255.htm"
+        },
+        {
+          "title": "The best Black Friday deals Ars could find",
+          "lead": "Every year has a Prime Day—some years even have two Prime Days!",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/"
+        },
+        {
+          "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+          "lead": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "China’s green energy trading revolution",
+          "lead": "Beijing is building a national market to trade solar and wind power",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1"
+        }
+      ],
+      "supplement": {
+        "title": "Marrakech Awards: Cameroonian Drama ‘House of the Wind’ Takes the Festival’s Top Prize, Winning the Etoile d’Or",
+        "lead": "Auguste Bernard Kouemo Yanghu’s “House of the Wind,” a moving portrait of aging, solitude and solidarity across generations, won the top prize Saturday at the Marrakech Film Festival",
+        "body": [
+          "Auguste Bernard Kouemo Yanghu’s “House of the Wind,” a moving portrait of aging, solitude and solidarity across generations, won the top prize Saturday at the Marrakech Film Festival, winning the Étoile d’Or in a record-breaking year for the Moroccan fest.",
+          "The Cameroonian director’s first feature premiered in the Horizons section of the Venice Film Festival, […]"
+        ],
+        "source": "Variety",
+        "group": "Variety",
+        "link": "https://variety.com/2026/film/global/marrakech-awards-house-of-the-wind-top-prize-1236959988/",
+        "category": "culture",
+        "categoryLabel": "Culture",
+        "image": "https://variety.com/wp-content/uploads/2026/11/House-of-the-Wind.jpg",
+        "consensus": 5
+      },
+      "stats": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 19,
+        "maxGroupShare": 11,
+        "categories": 8,
+        "topGroups": [
+          "BBC×4",
+          "Variety×4",
+          "ScienceDaily×4",
+          "Guardian×2",
+          "紐約時報×2",
+          "SCMP×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  },
+  "meta": {
+    "generatedAt": "2026-11-29T02:53:52.613Z",
+    "sources": {
+      "configured": 36,
+      "ok": 36,
+      "zhSources": 20,
+      "enSources": 16,
+      "failed": []
+    },
+    "funnels": {
+      "zh": {
+        "fetched": 798,
+        "lang": 455,
+        "fresh": 325,
+        "denoised": 324,
+        "deduped": 311
+      },
+      "en": {
+        "fetched": 798,
+        "lang": 343,
+        "fresh": 266,
+        "denoised": 265,
+        "deduped": 258
+      }
+    },
+    "layout": {
+      "zh": {
+        "visible": 35,
+        "sections": 6,
+        "briefs": 15,
+        "groups": 13,
+        "maxGroupShare": 23,
+        "categories": 6,
+        "topGroups": [
+          "中新社×8",
+          "BBC×5",
+          "端傳媒×5",
+          "華爾街見聞×3",
+          "IT之家×2",
+          "cnBeta×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 2,
+        "groupCap": 8
+      },
+      "en": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 19,
+        "maxGroupShare": 11,
+        "categories": 8,
+        "topGroups": [
+          "BBC×4",
+          "Variety×4",
+          "ScienceDaily×4",
+          "Guardian×2",
+          "紐約時報×2",
+          "SCMP×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  }
+}

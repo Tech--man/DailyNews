@@ -1,0 +1,897 @@
+{
+  "issue": 77,
+  "date": "2026-11-30",
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "lunar": {
+    "zh": "农历十月廿二 · 小雪",
+    "en": "22nd day of the 10th lunar month · Minor Snow"
+  },
+  "editions": {
+    "zh": {
+      "lang": "zh",
+      "headline": {
+        "title": "机构与中长期资金年内净买入A股近8500亿元",
+        "lead": "记者从中国证监会了解到，今年以来，公募基金、券商自营、各类养老金、保险资金等机构投资者和中长期资金积极入市，合计净买入A股近8500亿元。10月初以来，相关资金逆势净买入约2800亿元，在市场波动期间持续发挥稳定作用。",
+        "body": [
+          "记者从中国证监会了解到，今年以来，公募基金、券商自营、各类养老金、保险资金等机构投资者和中长期资金积极入市，合计净买入A股近8500亿元。",
+          "10月初以来，相关资金逆势净买入约2800亿元，在市场波动期间持续发挥稳定作用。"
+        ],
+        "source": "中國新聞網",
+        "group": "中新社",
+        "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739959.shtml",
+        "category": "top",
+        "categoryLabel": "要闻",
+        "consensus": 2
+      },
+      "secondary": {
+        "title": "特朗普对华立场软化引发两党议员不满",
+        "lead": "特朗普对习近平示好和支持黄仁勋复职的举动引发两党对华鹰派的不满。民主党人抨击总统将企业利润置于国家安全之上，共和党人也可能对特朗普的对华政策发起挑战。 Kenny Holston/The New York Times",
+        "source": "紐約時報中文",
+        "group": "紐約時報",
+        "link": "https://cn.nytimes.com/usa/20261130/trump-china-critics-nvidia/?utm_source=RSS",
+        "category": "world",
+        "categoryLabel": "国际"
+      },
+      "sections": [
+        {
+          "key": "top",
+          "label": "要闻",
+          "articles": [
+            {
+              "title": "习近平向联合国教科文组织第21届非遗大会致贺信",
+              "lead": "新华社北京11月30日电 11月30日，国家主席习近平向联合国教科文组织第21届非遗大会致贺信。",
+              "source": "中國新聞網",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739924.shtml",
+              "category": "top",
+              "categoryLabel": "要闻"
+            },
+            {
+              "title": "菲律宾前总统杜特尔特为何在海牙受审？",
+              "lead": "这宗针对现年81岁的杜特尔特的案件，源于他发动的血腥「禁毒战争」，该行动导致数千人丧生。他是首位被国际刑事法院起诉的亚洲领导人——如果罪名成立，他将成为首名在该法院被定罪的前国家元首或政府首脑。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/crx20n10j2x3o/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1443/live/bea4f470-ea54-11f1-b220-b9f21129b546.jpg"
+            },
+            {
+              "title": "台湾「九合一」选举结果分析：蒋万安连任、绿营翻转六县市、各党备战2028",
+              "lead": "最受瞩目的台北市长选战中，争取连任的国民党候选人蒋万安胜出。但民进党候选人沈伯洋创下民进党近两届在台北最佳成绩。他在选战中掀起的「洋流」效应，有助扩大民进党支持基础，带动其他县市选情。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cqr7g0k8ek4no/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6f20/live/47d57950-ebd5-11f1-a807-2f508938dc70.jpg"
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "财经",
+          "articles": [
+            {
+              "title": "今日起A股融资保证金比例下限降至80%",
+              "lead": "本报记者 毛艺融",
+              "source": "中新網財經",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739883.shtml",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "西班牙首相桑切斯败选，特朗普幸灾乐祸",
+              "lead": "在对伊朗等外交立场上，赢得选举的人民党更贴近‌法德立场‌，对华盛顿更配合。",
+              "source": "界面新聞",
+              "group": "界面",
+              "link": "https://www.jiemian.com/article/15388557.html",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 2
+            },
+            {
+              "title": "A股三大股指早盘震荡上涨，创业板跌2%之后急拉转涨，半导体再爆发，恒科指高开低走翻绿，AI硬件侧走强",
+              "lead": "11月30日，A股早盘震荡上涨，三大股指盘初一度下滑，创业板跌2%，随后快速拉升翻红，三大股指集体上涨，半导体板块再度爆发，半导体设备、先进封装、光刻机、半导体硅片等概念股拉升，HBM、光模块等算力硬件走强。银行、油气、贵金属等板块陷入调整。 港股高开之后回落，恒指、恒科指早盘双双收窄涨幅，权重科网股分化，阿里、快手、哔哩哔哩等跌超1%，芯片、光纤、光模块等科技股再度上涨，兆易创新、澜起科技均涨超6%。债市方面，国债期货集体大涨。",
+              "source": "華爾街見聞",
+              "group": "華爾街見聞",
+              "link": "https://wallstreetcn.com/articles/3786957",
+              "category": "business",
+              "categoryLabel": "财经"
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "科技",
+          "articles": [
+            {
+              "title": "机器人ETF鹏华(159278)标的指数涨超4.4%，开源鸿蒙发布具身智能操作系统RoboOH 2.0",
+              "lead": "消息面上，近日2026开源鸿蒙技术大会在南京举行，会上发布开源鸿蒙具身智能操作系统RoboOH 2.0。",
+              "source": "界面新聞",
+              "group": "界面",
+              "link": "https://www.jiemian.com/article/15388746.html",
+              "category": "tech",
+              "categoryLabel": "科技"
+            },
+            {
+              "title": "芯片制造商 Microchip 宣布有意将数据中心解决方案业务单元拆分上市",
+              "lead": "IT之家 11 月 30 日消息，美国芯片制造商 Microchip（微芯科技）当地时间昨日宣布， 计划将旗下数据中心解决方案业务部 (DCS) 拆分为独立业务并推动其上市 ，此举旨在赋予 DCS 所需的自主权和灵活性。 这一新实体将被称为 PMC Solutions Inc. (PMCS)。PMC 曾是一家独立企业，于 2016 年被 Microsemi 收购，后续随着 2018 年的合并成为 Microchip 的一部分。",
+              "source": "IT之家",
+              "group": "IT之家",
+              "link": "https://www.ithome.com/1/034/291.htm",
+              "category": "tech",
+              "categoryLabel": "科技"
+            },
+            {
+              "title": "早报｜iOS 27.3测试版收紧Siri AI额度/曝SpaceX与特斯拉接近达成合并协议/张朝阳：庆幸搜狐没做大模型",
+              "lead": "Anthropic 否认 Claude 刻意破坏用户工作 研究者发现 iOS 27.3 测试版收紧 Siri AI 额度，基础档单设备从 320 降到 20 曝 SpaceX 与特斯拉接近达成全股票合并协议 iPhone Duo 再现内屏开裂，苹果开始从整机更换转向维修 10 月规上汽车制造业利润同比降 53%，营业收入利润率降至 1.9% 《GTA 6》制作人谈犯罪档案系统：想给玩家多一种选择 神舟二十三号成功着陆",
+              "source": "愛范兒",
+              "group": "愛范兒",
+              "link": "https://www.ifanr.com/1696099?utm_source=rss&utm_medium=rss&utm_campaign",
+              "category": "tech",
+              "categoryLabel": "科技"
+            }
+          ]
+        },
+        {
+          "key": "world",
+          "label": "国际",
+          "articles": [
+            {
+              "title": "西班牙首相桑切斯承认败选 特朗普、马克龙、梅洛尼发声",
+              "lead": "中新网11月30日电 综合外媒报道，当地时间11月29日，西班牙举行议会选举，初步计票结果显示，中右翼政党人民党获得众议院最多席位，西班牙首相桑切斯已致电人民党领导人费霍，向他表示祝贺并承认败选。美国总统特朗普、法国总统马克龙和意大利总理梅洛尼纷纷就西班牙大选结果发声。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/11-30/10739813.shtml",
+              "category": "world",
+              "categoryLabel": "国际",
+              "consensus": 2
+            },
+            {
+              "title": "「他们只是不停地杀戮」：菲前总统杜特尔特庭审重揭其暴力禁毒战争记忆",
+              "lead": "它为罗德里戈·杜特蒂禁毒运动的数千名受害者提供了自杀戮开始以来一直被剥夺的问责。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/c9gkln651zlzo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg"
+            },
+            {
+              "title": "西班牙人民党宣布赢得议会选举 桑切斯回应",
+              "lead": "中新网11月30日电 据英国广播公司(BBC)报道，当地时间11月29日晚，西班牙人民党在社交媒体上宣布将赢得本次议会选举，该党领导人费霍有望成为下一任首相。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/11-30/10739802.shtml",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "台湾「九合一」选后民情与分析：蓝绿阵营如何盘点得失？",
+              "lead": "台湾「九合一」地方选举落幕，国民党守住双北，民进党则扩大地方执政版图。选后有人欢庆、有人失望，学者认为蓝绿各有斩获，而蒋万安、沈伯洋等新生代政治人物的表现，也为2028年总统大选增添变数。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/c6j9mzmnepmwo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/89d7/live/a4b893e0-ebf9-11f1-a094-5fdc692f3e33.jpg"
+            },
+            {
+              "title": "英阿福克兰群岛争议再起 阿根廷叫停石油钻探遭驳回",
+              "lead": "由英国和以色列公司组成的合资企业即将开始勘探石油和天然气，但阿根廷以维护其主权为由试图阻止该项目。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/c933grlrzr26o/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "文化",
+          "articles": [
+            {
+              "title": "三星堆金面具“掉渣” 用前沿技术为文物找“病根”寻“解药”",
+              "lead": "表面依旧金光闪闪，边缘却已经残损“掉渣”。在三星堆出土的部分金面具上，科研人员发现了残损、碎裂的现象。黄金通常能历经千年不腐坏，可这些金面具为何会出现这样的变化？这是三星堆金器保护修复项目中，科研团队面临的一道难题。",
+              "source": "中新網文化",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cul/2026/11-30/10739832.shtml",
+              "category": "culture",
+              "categoryLabel": "文化"
+            },
+            {
+              "title": "被「间谍」罪名夺走的三年，以及此后的人生：成蕾的自由与失去",
+              "lead": "一个人被拽进中国的「国安」系统，她会经历什么？她看到什么？她如何在信息孤岛中为自己的案件做抉择？认罪会判更轻吗？或者不认罪才是更好的选择？她如何抵抗把人生翻个底朝天的审讯？如何面对空荡荡的屋子里的每一天？ 2020年8月，在国家安全部门的办案人员出现在央视大楼办公室的那天之前，这些问题都和成蕾此前的生活没有关系。她是澳洲籍华裔，在中国环球新闻网（CGTN，原央视英语频道）工作，出入各种论坛和大使馆活动。",
+              "source": "端傳媒",
+              "group": "端傳媒",
+              "link": "https://theinitium.com/20261130-mainlan-cheng-lei-a-memoir-of-freedom/",
+              "category": "culture",
+              "categoryLabel": "文化",
+              "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/11/AP26134094954003.jpg"
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "体育",
+          "articles": [
+            {
+              "title": "国际乒联混团世界杯成都开赛 中国队一日双赛轻松晋级",
+              "lead": "中新社成都11月29日电 (王利文)2026年成都国际乒联混合团体世界杯(“成都混团世界杯”)29日开赛。中国队一日双赛，在小组赛中先后以8:1战胜巴西队、印度队，取得两连胜。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/11-29/10739773.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            },
+            {
+              "title": "2026福达揭阳马拉松鸣枪 全国首条“英歌赛道”亮相",
+              "lead": "中新网广东揭阳11月30日电 (记者 方伟彬)11月29日6时30分，2026福达揭阳马拉松在揭阳古城潮侨坊鸣枪起跑。来自全国各地的9265名跑者沿串联古城街巷与榕江岸线的赛道，途经南浦渔歌、状元牌坊、中山路百年骑楼、揭阳学宫、进贤门城楼等地标，最终抵达揭阳楼，用脚步丈量这座有着2200多年历史的“岭南水城”。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/11-30/10739873.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "国产AI智算集群面向海外商用！盛科通信涨超13%，科创芯片设计ETF汇添富(589290)指数涨超2%",
+          "lead": "聚焦“算力＋存储”的科创芯片设计ETF汇添富（589290）标的指数涨超2%；布局AI全链条的科创人工智能ETF汇添富（589560）标的指",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15388712.html"
+        },
+        {
+          "title": "摩根大通“2027全球股市展望”：市场低估了AI需求，但实现标普8200点目标需同时满足三个条件",
+          "lead": "摩根大通在最新发布的96页《2027全球股市展望》报告中认为，市场低估了AI需求，在当前恶劣的宏观环境下， 买入暴跌后的AI资产 。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3786946"
+        },
+        {
+          "title": "台湾地方选举：16字全名「王妃」如何高票当选桃园市议员？",
+          "lead": "台湾开票夜反复唱出十六字全名。「王妃天崩开局穿越整顿霸凌者佀广洋」在桃园一选区何以拿下最高票。寻找她及其他素人参政的小商人又是谁？",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/cmwy4lkq7jq7o/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "神舟二十三号载人飞行任务取得圆满成功，央视公开返回全记录视频",
+          "lead": "IT之家 11 月 30 日消息，北京时间 2026 年 11 月 30 日 5 时 21 分",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "IT之家",
+          "link": "https://www.ithome.com/1/034/308.htm"
+        },
+        {
+          "title": "机器人潜艇在玛丽亚纳海沟发现迄今最深海底火山活动的证据",
+          "lead": "科学家在探索玛丽亚纳海沟时，发现了迄今有记录以来最深的爆炸性海底火山喷发证据。这些证据来自海沟西侧前弧的薄层火山岩",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "cnBeta",
+          "link": "https://www.cnbeta.com.tw/articles/science/1588466.htm"
+        },
+        {
+          "title": "暴增330%！今年全球存储芯片市场料逼近1万亿美元 融资客上周逆势押注这6股(名单)",
+          "lead": "在AI基建投入激增的推动下，今年全球 存储芯片 市场规模料逼近1万亿美元。A股存储 芯片概念 股自高位深度回调，杠杆资金上周逆势加仓。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "http://finance.eastmoney.com/news/11822,202611303942656758.html"
+        },
+        {
+          "title": "逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持",
+          "lead": "WordPress 网站运行的 PHP 版本有三分之一 PHP 项目已停止支持不再发布安全更新",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "Solidot",
+          "link": "https://www.solidot.org/story?sid=86021"
+        },
+        {
+          "title": "[分享创造] 搓了个本地跨多 Agent 的统计分析工具，原本只是自己跑跑，结果功能越搓越多。大家可以玩一玩，感觉非常适合年度总结和分享社媒，纯开源纯本地运行。",
+          "lead": "今年新的 AI 工具、模型隔几天就来一个，一年到头折腾来折腾去感觉用 AI 做了很多事，解决了很多问题。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "V2EX",
+          "link": "https://www.v2ex.com/t/1260859#reply0"
+        },
+        {
+          "title": "WIKI 知识库 v1.1.5 正式发布 v1.1 正式定版",
+          "lead": "这个版本解决什么问题 从 v1.1.0～v1.1.4 把评测、看板、可调参、混合检索、引用归因补齐了用户接下来会问落地的话这些能力合在一起",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "開源中國",
+          "link": "https://www.oschina.net/news/503905"
+        },
+        {
+          "title": "国民党惨胜、整体版图缩水，民进党拿下10县市：九合一选举结果｜Whatsnew",
+          "lead": "2026台湾九合一大选11月28日落幕，全台22县市执政版图大幅变动，国民党获11县市执政、民进党拿下10县市、无党籍巩固新竹市1席。",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261129-whatsnew-taiwan-eletion-result-at-a-glance/"
+        },
+        {
+          "title": "黑化套路 (评论: 泥面人)",
+          "lead": "方聿南 评论: 泥面人 评价: 推荐",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17930653/"
+        },
+        {
+          "title": "南方基金旗下机器人ETF南方(159258)标的指数冲高涨超3%，具身智能领域迎技术突破、关注人形机器人重要窗口期",
+          "lead": "截至2026年11月30日 10:29，机器人ETF南方(159258)盘中换手2.21%，成交2865.09万元",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15388718.html"
+        },
+        {
+          "title": "“稳定基金”规模或翻倍，韩国股市大涨近4%",
+          "lead": "韩国股市周一大幅走高。据报道，韩国股市稳定基金规模可能从现有的10.8万亿韩元（约81亿美元）翻倍至约150亿美元，消息提振市场情绪。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3786954"
+        },
+        {
+          "title": "鞋盒内「一文不值」的中国老银元 以2.8万英镑拍卖成交",
+          "lead": "这12枚在鞋盒中发现的罕见中国银元，曾被原主人视为「一文不值」。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/cqd017e13kp4o/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "绿营输双北却赢台中，从数据看一场诠释空间巨大的选举",
+          "lead": "这一场台湾地方大选，事前预知的机率非常小，事后诠释的空间则非常大。 选前，如果有人预测民进党的沈伯洋会在台北市一路明显落后，但与此同时",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261129-taiwan-post-election-analysis/"
+        },
+        {
+          "title": "泥面人观影感受（有剧透） (评论: 泥面人)",
+          "lead": "wander in Rome 评论: 泥面人 评价: 力荐",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17930217/"
+        }
+      ],
+      "supplement": {
+        "title": "白纸记忆：抗争前后，威权幽灵的闪回瞬间",
+        "lead": "2022年11月末，白纸运动的蔓延太过迅速，我没有时间细想，它会如何进入到我的生命里。但作为写作者，我本能地想记录它。 刚开始我想告诉大家，事情是怎么发生的，人群如何聚集，又如何被驱散。但很快，我又觉得这并不是唯一重要的。当我身处那个现场，我才意识到，即使于我个人而言，这也不是一起孤立的事件。它使得我以往许多有关威权的记忆翻涌了起来，也是我过去所有微小的行动的总和。 大约一周后，我开始写这篇文章，最初只是因为感受太过强烈，不得不宣泄。",
+        "body": [
+          "2022年11月末，白纸运动的蔓延太过迅速，我没有时间细想，它会如何进入到我的生命里。但作为写作者，我本能地想记录它。刚开始我想告诉大家，事情是怎么发生的，人群如何聚集，又如何被驱散。但很快，我又觉得这并不是唯一重要的。",
+          "当我身处那个现场，我才意识到，即使于我个人而言，这也不是一起孤立的事件。它使得我以往许多有关威权的记忆翻涌了起来，也是我过去所有微小的行动的总和。大约一周后，我开始写这篇文章，最初只是因为感受太过强烈，不得不宣泄。但是在写完后，我又很快把它封存了起来。",
+          "我觉得那些思考太幼稚，有种强烈想要证明自己懂了的感觉。「还好没有发表，我不能用这样顾左右而言他的文章误导读者」，我常常这样想。四年后，我再次把它翻了出来，当成陌生人的作品去阅读。这时我好像觉得，幼稚也没什么关系。四年后我冷静了许多，也不再有那么多困惑，但也正因此，我才不想高高在上地，去否定一个还未成熟的参与者。"
+        ],
+        "source": "端傳媒",
+        "group": "端傳媒",
+        "link": "https://theinitium.com/20261130-mainland-flashbacks-of-life-under-authoritarianism-after-white-paper-protest/",
+        "category": "culture",
+        "categoryLabel": "文化",
+        "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/11/GettyImages-1245159560.jpg"
+      },
+      "stats": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 16,
+        "maxGroupShare": 22,
+        "categories": 6,
+        "topGroups": [
+          "中新社×8",
+          "BBC×5",
+          "端傳媒×4",
+          "華爾街見聞×3",
+          "界面×2",
+          "IT之家×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 2,
+        "groupCap": 8
+      }
+    },
+    "en": {
+      "lang": "en",
+      "headline": {
+        "title": "Snowy Hydro warned government of ‘significant pressure’ on cost six months before blowout disclosed, inquiry told",
+        "lead": "Submission to Snowy Hydro 2.0 inquiry says finance department officials knew of renewables project’s cost issues in March 2025 Get our daily political email",
+        "body": [
+          "Submission to Snowy Hydro 2.0 inquiry says finance department officials knew of renewables project’s cost issues in March 2025 Get our daily political email , free app or daily news podcast Snowy Hydro warned the federal government of “significant pressure” on the already blown-out cost of its expansion in March 2025, six months before it was publicly revealed the price had grown to as much as $25bn.",
+          "Cost overruns and delays have repeatedly mired the Snowy Hydro 2.0 project, with its construction now not expected to be completed until the end of the decade.",
+          "Continue reading..."
+        ],
+        "source": "Guardian World",
+        "group": "Guardian",
+        "link": "https://www.theguardian.com/australia-news/2026/nov/30/snowy-hydro-inquiry-expansion-blow-out-cost",
+        "category": "world",
+        "categoryLabel": "World",
+        "image": "https://i.guim.co.uk/img/media/f80a67ee3d6d93fda75cbcd20a2509059a8dea24/733_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=07364cb4b871bf0b47da0755c3a847d1",
+        "consensus": 5
+      },
+      "secondary": {
+        "title": "Pedro Sánchez Loses Re-Election in Spain to Conservatives",
+        "lead": "The loss by Prime Minister Pedro Sánchez on Sunday may let far-right politicians into the Spanish government for the first time in decades.",
+        "source": "NYT World",
+        "group": "紐約時報",
+        "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
+        "category": "world",
+        "categoryLabel": "World",
+        "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-spain-election-ledeall-photo2-pfqk/29int-spain-election-ledeall-photo2-pfqk-mediumSquareAt3X.jpg",
+        "consensus": 5
+      },
+      "sections": [
+        {
+          "key": "world",
+          "label": "World",
+          "articles": [
+            {
+              "title": "Jess Wilson sworn in as Victoria’s 51st premier after historic election victory",
+              "lead": "Liberal leader becomes state’s first popularly elected female premier, with the Nationals’ Danny O’Brien sworn in as deputy Live votes tracker, map and seat counts Get our daily political email",
+              "source": "Guardian World",
+              "group": "Guardian",
+              "link": "https://www.theguardian.com/australia-news/2026/nov/30/jess-wilson-sworn-in-premier-victoria-state-election-historic-victory-politics",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://i.guim.co.uk/img/media/285d94394335eec95720bda03fb4019c904bb1a2/587_0_4521_3616/master/4521.jpg?width=140&quality=85&auto=format&fit=max&s=862794178feb83c92caf8b78afdc34d3",
+              "consensus": 5
+            },
+            {
+              "title": "Who is Santiago Abascal, the far-right leader who could join a new conservative government?",
+              "lead": "",
+              "source": "NYT World",
+              "group": "紐約時報",
+              "link": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/who-is-santiago-abascal",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29spain-election-abascal-VERSION-topart-ctbz/29spain-election-abascal-VERSION-topart-ctbz-mediumSquareAt3X.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "France edges South Africa in thriller to win inaugural Nations Championship title",
+              "lead": "France, yet to lift the World Cup, won its first major global 15-a-side trophy in addition to its many triumphs in Europe's Six Nations tournament.",
+              "source": "Japan Times",
+              "group": "Japan Times",
+              "link": "https://www.japantimes.co.jp/sports/2026/11/30/more-sports/france-south-africa-nations-championship/",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/11/30/576619.JPG",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "Business",
+          "articles": [
+            {
+              "title": "Spain’s far right wins chance to govern as Sánchez defeated",
+              "lead": "Populist Vox and conservative People’s Party secure parliamentary majority in election that ends eight years of Socialist rule",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F02bef789-bebf-470b-92dc-a2dd28c3d48b.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+              "consensus": 5
+            },
+            {
+              "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+              "lead": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
+              "source": "BBC Business",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fb1/live/85706b60-ec1d-11f1-b11d-3991e70125bb.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "What Jensen Huang says next week is pivotal for the AI trade. Here's what's ahead",
+              "lead": "The Nvidia CEO is heading to Washington.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html",
+              "category": "business",
+              "categoryLabel": "Business",
+              "consensus": 5
+            },
+            {
+              "title": "Why solo dining is a rising self-care trend",
+              "lead": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
+              "source": "BBC Business",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f61/live/b46e53f0-ea3d-11f1-99a1-253766e7ad8b.png"
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "Technology",
+          "articles": [
+            {
+              "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+              "lead": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            },
+            {
+              "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+              "lead": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+              "source": "TechCrunch",
+              "group": "TechCrunch",
+              "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            },
+            {
+              "title": "Jensen Huang scheduled to testify before Congress this week",
+              "lead": "Nvidia's on-again , off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door",
+              "source": "The Verge",
+              "group": "The Verge",
+              "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "articles": [
+            {
+              "title": "Impressive Bournemouth emerging as Champions League contenders",
+              "lead": "After beating Fulham to earn a sixth straight win in the Premier League, will Bournemouth disrupt the established order and qualify for the Champions League this season?",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/articles/cq5y1p52em4po?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aead/live/10bcbac0-ec32-11f1-99b6-a35a62fa4264.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "'For my nation and my friends' - Musetti leads Italy to fourth straight Davis Cup",
+              "lead": "Italy extend their extraordinary recent Davis Cup dominance by beating Carlos Alcaraz's Spain in a deciding doubles match to win a fourth successive title.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb7e/live/2dcbebf0-ec4a-11f1-ab49-81fc5f09120f.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Everton hold Liverpool in entertaining Merseyside derby",
+              "lead": "Everton fight back after Dominik Szoboszlai gives Liverpool an early lead, putting on an impressive display at the Hill Dickinson Stadium to claim a well-earned point in another Merseyside derby spectacle.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/videos/c52e8n9r7vrko?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98e0/live/b84ef8b0-ec2e-11f1-99b6-a35a62fa4264.jpg"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "Culture",
+          "articles": [
+            {
+              "title": "‘The Gilded Age’ Stars Carrie Coon and Morgan Spector Break Down That Disastrous Presidential Dinner: ‘It’s Devastating for Her’",
+              "lead": "SPOILER ALERT: The following story contains plot details from “Dinner Is Served,” Season 3, Episode 5 of “The Gilded Age,” now streaming on HBO Max.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/tv/news/carrie-coon-morgan-spector-gilded-age-dinner-1236960517/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/11/TheGildedAge-Episode5-George-Bertha.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Donald Trump Pays Tribute to the Beach Boys’ Mike Love: He Was a ‘Good Friend of Mine’ and a ‘Spectacular Person’",
+              "lead": "Donald Trump took to social media Sunday to pay tribute to Mike Love, a co-founding member of the Beach Boys and the group’s longest-standing mainstay, who died Saturday. He was 85.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/music/news/donald-trump-pays-tribute-beach-boys-mike-love-1236960538/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/11/The-Beach-Boys-And-John-Stamos-Perform-At-Fox-Friends-All-American-Summer-Concert-Series-President-Trump-Departs-Washington-For-G7-Summit-In-Canada-1000-1.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "science",
+          "label": "Science",
+          "articles": [
+            {
+              "title": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
+              "lead": "A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments almost entirely devoid of oxygen.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "Scientists discover something unexpected in 1,000-year-old melon seeds",
+              "lead": "Ancient melon seeds recovered from a medieval Chinese port reveal that melons grown centuries ago were likely far less sweet than modern varieties and originated in South Asia.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "Memory loss may not be the first warning sign of Alzheimer’s",
+              "lead": "Alzheimer’s disease may begin undermining the brain’s ability to adapt long before it affects memory. Researchers discovered that animal models struggled with changing rules months before showing signs of memory",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/11/261127203635.htm",
+              "category": "science",
+              "categoryLabel": "Science"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Kim Jong Un to visit China, says state media",
+          "lead": "This trip would mark Kim's second meeting with Xi this year",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "North Korean Leader Kim Jong Un to Visit China",
+          "lead": "The North Korean leader, who has rejected offers to meet with",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "NYT World",
+          "link": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html"
+        },
+        {
+          "title": "Chris Van Hollen says he has ‘north of 15’ votes days before Senate leader election",
+          "lead": "Maryland Democrat needs 28 supporters to defeat Chuck Schumer for",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Guardian World",
+          "link": "https://www.theguardian.com/us-news/2026/nov/29/chris-van-hollen-votes-senate-election"
+        },
+        {
+          "title": "Switzerland votes to ease strict arms export laws",
+          "lead": "More than 54% vote to relax rules on where weapons can be sold and",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/5aefef8f-a0f8-4345-8b51-3b2fd07893ef?syn-25a6b1a6=1"
+        },
+        {
+          "title": "🔴 Spain election live: Right-wing parties on course to win parliamentary majority, end Sanchez era",
+          "lead": "",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "France24",
+          "link": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez"
+        },
+        {
+          "title": "Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election",
+          "lead": "Spain’s election toppled Sánchez, a leading leftist and vocal Trump",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html"
+        },
+        {
+          "title": "Man arrested over kidnapping missing schoolgirl might have met her on social media",
+          "lead": "The suspect is also believed to have been familiar with the area",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2026/11/30/japan/crime-legal/yokohama-kidnapping-social-media/"
+        },
+        {
+          "title": "Spain’s Feijoo claims election victory, calls for ‘decisive change’",
+          "lead": "Spain’s conservative People’s Party leader Alberto Nunez Feijoo",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-feijoo-claims-election-victory-calls-for-decisive?traffic_source=rss"
+        },
+        {
+          "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
+          "lead": "Prehistoric humans may have collected colorful stones, fossils",
+          "category": "science",
+          "categoryLabel": "Science",
+          "source": "ScienceDaily",
+          "link": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm"
+        },
+        {
+          "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+          "lead": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+        },
+        {
+          "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
+          "lead": "Marvel's so-called Multiverse Saga has struggled to consistently",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/"
+        },
+        {
+          "title": "Judi Dench Says She Felt a ‘Huge Responsibility’ as the First Female M in the James Bond Franchise: ‘I Put Myself Under a Lot of Pressure’",
+          "lead": "Judi Dench is getting candid about her experience being the very",
+          "category": "culture",
+          "categoryLabel": "Culture",
+          "source": "Variety",
+          "link": "https://variety.com/2026/film/news/judi-dench-female-m-james-bond-franchise-1236960506/"
+        },
+        {
+          "title": "The best Cyber Monday deals you can already shop",
+          "lead": "Cyber Monday is just around the corner, giving you one last chance to",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas"
+        },
+        {
+          "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+          "lead": "The BBC's Jonathan Head explains why the former Philippine president",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Spanish rightward shift sets tone for Europe’s election supercycle",
+          "lead": "Rightwing victory in general election will embolden nationalists and",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/f101d0d7-e80d-4d80-be8c-9eb175ad751a?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
+          "lead": "Polls closed on Sunday for a snap election in Spain that could bring",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html"
+        }
+      ],
+      "supplement": {
+        "title": "Scientists uncover hidden fingerprints of light that could unlock future quantum technologies",
+        "lead": "Scientists have predicted distinctive optical fingerprints that could reveal the identity and arrangement of tiny atomic defects hidden within a material.",
+        "body": [
+          "Scientists have predicted distinctive optical fingerprints that could reveal the identity and arrangement of tiny atomic defects hidden within a material.",
+          "The breakthrough could help researchers engineer precisely controlled sources of quantum light, opening new possibilities for advanced communication and sensing technologies."
+        ],
+        "source": "ScienceDaily",
+        "group": "ScienceDaily",
+        "link": "https://www.sciencedaily.com/releases/2026/11/261127203628.htm",
+        "category": "science",
+        "categoryLabel": "Science",
+        "consensus": 5
+      },
+      "stats": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 18,
+        "maxGroupShare": 14,
+        "categories": 7,
+        "topGroups": [
+          "BBC×5",
+          "ScienceDaily×5",
+          "Variety×3",
+          "Guardian×2",
+          "紐約時報×2",
+          "Japan Times×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  },
+  "meta": {
+    "generatedAt": "2026-11-30T03:13:52.961Z",
+    "sources": {
+      "configured": 36,
+      "ok": 36,
+      "zhSources": 20,
+      "enSources": 16,
+      "failed": []
+    },
+    "funnels": {
+      "zh": {
+        "fetched": 794,
+        "lang": 450,
+        "fresh": 311,
+        "denoised": 311,
+        "deduped": 300
+      },
+      "en": {
+        "fetched": 794,
+        "lang": 344,
+        "fresh": 288,
+        "denoised": 285,
+        "deduped": 277
+      }
+    },
+    "layout": {
+      "zh": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 16,
+        "maxGroupShare": 22,
+        "categories": 6,
+        "topGroups": [
+          "中新社×8",
+          "BBC×5",
+          "端傳媒×4",
+          "華爾街見聞×3",
+          "界面×2",
+          "IT之家×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 2,
+        "groupCap": 8
+      },
+      "en": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 18,
+        "maxGroupShare": 14,
+        "categories": 7,
+        "topGroups": [
+          "BBC×5",
+          "ScienceDaily×5",
+          "Variety×3",
+          "Guardian×2",
+          "紐約時報×2",
+          "Japan Times×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  }
+}

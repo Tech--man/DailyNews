@@ -1,0 +1,925 @@
+{
+  "issue": 78,
+  "date": "2026-12-01",
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "lunar": {
+    "zh": "农历十月廿三 · 小雪",
+    "en": "23rd day of the 10th lunar month · Minor Snow"
+  },
+  "editions": {
+    "zh": {
+      "lang": "zh",
+      "headline": {
+        "title": "中方决定将对49国单方面免签政策延长至2028年底",
+        "lead": "中新社北京12月1日电 (记者 黄钰钦)针对中国对有关国家的单方面免签政策将于今年年底到期，中国外交部发言人毛宁12月1日在例行记者会上表示，为进一步扩大高水平对外开放，持续便利中外人员往来，中方决定将对法国等49国单方面免签政策延长至2028年12月31日。",
+        "body": [
+          "中新社北京12月1日电 (记者 黄钰钦)针对中国对有关国家的单方面免签政策将于今年年底到期，中国外交部发言人毛宁12月1日在例行记者会上表示，为进一步扩大高水平对外开放，持续便利中外人员往来，中方决定将对法国等49国单方面免签政策延长至2028年12月31日。"
+        ],
+        "source": "中國新聞網",
+        "group": "中新社",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740766.shtml",
+        "category": "top",
+        "categoryLabel": "要闻",
+        "consensus": 3
+      },
+      "secondary": {
+        "title": "Nvidia：揭秘这家游戏晶片制造商如何成为市值数兆美元的AI巨头",
+        "lead": "短短几年内，Nvidia这家晶片制造商已发展成为全球最重要的科技公司之一。 BBC 对其惊人的崛起历程进行了深入剖析。",
+        "source": "BBC中文",
+        "group": "BBC",
+        "link": "https://www.bbc.com/zhongwen/articles/cmvg2vypq11xo/trad?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "categoryLabel": "国际",
+        "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e5c2/live/d50bf7b0-ecf5-11f1-99a1-253766e7ad8b.png"
+      },
+      "sections": [
+        {
+          "key": "top",
+          "label": "要闻",
+          "articles": [
+            {
+              "title": "中方将对49国单方面免签政策延期至2028年底 名单公布",
+              "lead": "关于延长单方面免签政策的通知",
+              "source": "中國新聞網",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740780.shtml",
+              "category": "top",
+              "categoryLabel": "要闻",
+              "consensus": 3
+            },
+            {
+              "title": "金正恩国事访问中国：抵达北京人民大会堂画面曝光，官媒称与习近平举行会谈",
+              "lead": "朝鲜（北韩）领导人金正恩应习近平邀请，正在中国进行首次国事访问。金正恩与妻子李雪主抵达北京人民大会堂的画面曝光，当地正为他们举行欢迎仪式。目前我们都知道什么？",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5ab5/live/1d624bd0-ed6f-11f1-99b6-a35a62fa4264.jpg"
+            },
+            {
+              "title": "金正恩为何此时访问中国？习近平能从中获得什么？",
+              "lead": "北京称金正恩将对中国进行国事访问，届时将举行欢迎仪式和宴会。分析人士关注此次会晤是否能让金正恩和特朗普重启外交，而促成两人会谈将使习近平受益。 Korean Central News Agency, via Reuters 朝鲜官方媒体发布了一张据称是周一晚上拍摄的照片，照片中金正恩与妻子李雪主正准备登上前往中国的火车。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/world/20261201/north-korea-kim-jong-un-china-summit/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "我们离第三次世界大战比想象中更近吗？",
+              "lead": "东欧和中东的战争交织在一起，人们对核武扩散的担忧有增无减。尽管暴力程度尚未达到以往世界大战的水平，但一些分析人士表示，当前局势已构成一个处于战争中的世界。 Finbarr O’Reilly for The New York Times 今年，乌克兰士兵在该国扎波罗热地区为夜间作战任务进行训练。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/world/20261201/world-war-3-iran-ukraine-nuclear-trump/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "财经",
+          "articles": [
+            {
+              "title": "商务部就欧盟碳边境调节机制及其扩大适用范围提案对中国贸易的影响公开征求意见",
+              "lead": "中新网12月1日电 据商务部网站消息，近期，商务部收到部分企业和行业组织关于欧盟碳边境调节机制(CBAM)对中国产品对欧出口产生不利影响的反映。为进一步了解有关情况，现就CBAM及欧盟委员会、欧盟理事会、欧洲议会拟将CBAM适用范围扩大至下游产品的提案(以下简称扩围提案)对中国贸易影响征求意见。",
+              "source": "中新網財經",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cj/2026/12-01/10740686.shtml",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "直通部委｜“中餐”今日申遗成功 中方将对49国免签延长至2028年底",
+              "lead": "今天有哪些部委新闻值得关注？两部门发布《铁路标准化发展“十五五”规划》；最高法发布第六批老年人权益保护典型案例；《虚拟电厂参与电力市场交易工作指引》印发。",
+              "source": "界面新聞",
+              "group": "界面",
+              "link": "https://www.jiemian.com/article/15395800.html",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 3
+            },
+            {
+              "title": "OpenAI新一轮融资遇冷！估值降至1.25万亿美元，烧钱太快遭投资者质疑",
+              "lead": "OpenAI正艰难完成一轮最高200亿美元的融资， 即便已下调目标估值和募资规模，投资者仍对其估值水平和现金消耗速度心存疑虑。 据英国《金融时报》12月1日报道，知情人士透露，该公司9月原计划以至少1.4万亿美元估值募资300亿美元，因需求疲软被迫下调，目前仍在以1.25万亿美元估值寻求最高200亿美元资金，并已延长投资者参与期限，据悉阿联酋的MGX及其他机构，以及Coatue、Founders Fund、SoftBank",
+              "source": "華爾街見聞",
+              "group": "華爾街見聞",
+              "link": "https://wallstreetcn.com/articles/3787057",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 2
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "科技",
+          "articles": [
+            {
+              "title": "马斯克出手整合AI编程业务：Cursor正式更名Grok Build 速度最高提升10倍",
+              "lead": "马斯克旗下SpaceX宣布， 将旗下人工智能业务SpaceXSI与Cursor的AI编程产品统一至Grok Build品牌之下。 这意味着，在被SpaceX收购三个多月后，知名AI编程工具Cursor正式告别原有品牌名称。 阅读全文",
+              "source": "cnBeta",
+              "group": "cnBeta",
+              "link": "https://www.cnbeta.com.tw/articles/tech/1588734.htm",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 3
+            },
+            {
+              "title": "中餐申遗成功！我国人类非物质文化遗产代表作名录项目数量稳居世界第一",
+              "lead": "IT之家 12 月 1 日消息，据央视新闻报道，今天，“中餐 —— 中国人关于食物烹饪及享用的知识和实践”， 正式列入联合国教科文组织人类非物质文化遗产代表作名录 。 这是继“春节”申遗成功后，我国再次新增申报成功项目。IT之家了解到，至此，中国共有 46 个项目列入联合国教科文组织非物质文化遗产名录、名册， 总数持续位居世界第一 ！ 公开资料显示， “中餐”是中国人有关食材选择、加工、组配、烹调及美食享用的相关知识和实践 。",
+              "source": "IT之家",
+              "group": "IT之家",
+              "link": "https://www.ithome.com/1/035/204.htm",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 2
+            },
+            {
+              "title": "告别读屏「外挂」与按次烧算力，把 AI 塞进操作系统之后发生了什么？",
+              "lead": "这两年的手机 AI，活得多少有点「精神分裂」。 在发布会的 PPT 和 Demo 里，它秒跑万字报告、一句话生成好莱坞大片；可一旦回到手机里办点杂事，立马束手束脚。 想找条不累的周末徒步路线，你照样得自己翻出户外 App、在五六个筛选项里一样样看；想把相册里一张拍糊的照片变清晰，要么得上传云端排队转圈，要么会员费拿来；哪怕只是让语音助手跨应用记一笔账，背后跑的往往还是「截屏+模拟点击」的读屏外挂，稍微弹个窗就卡死在半路。",
+              "source": "愛范兒",
+              "group": "愛范兒",
+              "link": "https://www.ifanr.com/1696832?utm_source=rss&utm_medium=rss&utm_campaign",
+              "category": "tech",
+              "categoryLabel": "科技"
+            }
+          ]
+        },
+        {
+          "key": "world",
+          "label": "国际",
+          "articles": [
+            {
+              "title": "全球媒体聚焦 | 巴基斯坦航天员历史性太空之旅“成果丰硕”",
+              "lead": "11月30日5时21分，神舟二十三号载人飞船返回舱在东风着陆场成功着陆。神舟二十三号载人飞行任务取得圆满成功，首次中外航天员联合飞行顺利完成。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740730.shtml",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "溥仪与庄士敦：紫禁城里的奇特“盟友”",
+              "lead": "在《中国末代皇帝》中，通过溥仪的老师庄士敦的信件和回忆录以及婉容的英语老师英格拉姆的日记，作家保罗·弗伦奇从一个新的角度重现了中国帝制历史的最后一章。 Alamy 中国末代皇帝溥仪与他的妻子婉容，摄于20世纪20年代。溥仪与自己的崇英情结有着一种复杂的关系。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/culture/20261201/the-last-emperor-of-china-paul-french/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "黄仁勋涉「中国间谍」争议，赴国会接受质询",
+              "lead": "黄仁勋将面对民主、共和两党议员的严厉质询。这场风波也使美国总统特朗普面临政治上的棘手局面。他此前曾亲自介入，推动黄仁勋重返辉达领导层。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cq8e0yexzd5go/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9abf/live/6727fe60-eceb-11f1-bea7-dbdff43ac2cf.jpg"
+            },
+            {
+              "title": "特朗普家族与英伟达的关系引发质疑和批评",
+              "lead": "特朗普本人直接持有价值数百万美元的英伟达股票，而特朗普家族投资了与英伟达有合作关系的数据中心和人工智能公司。这再次引发了外界对利益冲突的担忧和质疑。 Doug Mills/The New York Times 特朗普总统的儿子小唐纳德·特朗普（左）和埃里克·特朗普均在企业担任高管，这些企业与英伟达共同投资了多家科技公司。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/usa/20261201/trump-family-nvidia-investments-ai-crypto/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "文化",
+          "articles": [
+            {
+              "title": "福建“大满贯”：联合国教科文组织非遗保护三个系列均有项目入选",
+              "lead": "中新网厦门12月1日电 (吴冠标 应妮 曾玥)联合国教科文组织第21届非遗大会11月30日在福建厦门开幕。福建省副省长江尔雄在当天举行的新闻发布会上指出，福建是中国的非遗大省，也是中国唯一在联合国教科文组织非遗保护三个系列全部入选、实现“大满贯”的省份。",
+              "source": "中新網文化",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cul/2026/12-01/10740606.shtml",
+              "category": "culture",
+              "categoryLabel": "文化"
+            },
+            {
+              "title": "谁是间谍，谁的威胁？数说二十一世纪美国眼中的「中国间谍」",
+              "lead": "10月底，《纽约时报》披露，英伟达（辉达）执行长黄仁勋与一名疑似为中国情报人员的女子黄乐（Alice Huang）关系密切。九天后，黄仁勋向全体员工发出道歉信，承认自己出轨，舆论瞬间沸腾。 由于黄乐被怀疑是中国情报人员，这桩婚外情早已超出「科技巨头老板出轨」的范畴，成为中美 AI 竞赛下的政治风波。身为华人、长期致力于维系英伟达在中国市场业务的黄仁勋，随即受到公司董事会及美国政府多个部门的调查。",
+              "source": "端傳媒",
+              "group": "端傳媒",
+              "link": "https://theinitium.com/20261201-international-us-chinese-espionage-data-analysis/",
+              "category": "culture",
+              "categoryLabel": "文化",
+              "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/11/AP26296857840771.jpg"
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "体育",
+          "articles": [
+            {
+              "title": "西藏U17青少年足球锦标赛落幕 那曲代表队夺冠",
+              "lead": "中新网拉萨12月1日电 (记者 贡桑拉姆)2026年西藏自治区U17青少年足球锦标赛近日在拉萨市柳梧群众文化体育中心落幕。经过5天角逐，那曲代表队夺冠，拉萨、林芝代表队分获亚、季军，昌都代表队获评“体育道德风尚奖”。",
+              "source": "中國新聞網",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-01/10740756.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            },
+            {
+              "title": "从香港到澳门双城接力 见证中国网球巡回赛改革之年的进阶路",
+              "lead": "中新网香港12月1日电 2026中国网球巡回赛(简称“中巡赛”)建行(亚洲)CTA1000香港公开赛11月29日在维多利亚公园网球场收官。仅隔一天，2026中巡赛“澳娱综合”职业级总决赛(澳门)暨全国网球单项锦标赛在澳门网球学校挥拍。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-01/10740566.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            }
+          ]
+        },
+        {
+          "key": "society",
+          "label": "民生",
+          "articles": [
+            {
+              "title": "“中餐”申遗成功！我国第46个列入联合国教科文组织非遗名录名册的项目来了！",
+              "lead": "中国申报的“中餐——中国人关于食物烹饪及享用的知识和实践”12月1日在福建厦门举行的联合国教科文组织保护非物质文化遗产政府间委员会第21届常会上通过评审，列入联合国教科文组织人类非物质文化遗产代表作名录。",
+              "source": "中新網社會",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/sh/2026/12-01/10740660.shtml",
+              "category": "society",
+              "categoryLabel": "民生"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "中国品牌如何撼动阿根廷汽车市场",
+          "lead": "自阿根廷去年对电动和混合动力汽车减免关税以来，中国品牌的汽车销量大幅攀升。与在世界其他地区一样",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/business/20261201/chinese-electric-vehicles-argentina/?utm_source=RSS"
+        },
+        {
+          "title": "「我还是个孩子，他们强迫我和男人睡觉」：印尼岛女孩被迫生育并沦为「奴隶」",
+          "lead": "印尼松巴岛上的许多居民由于古老的信仰体系而遭受可怕的虐待，这种信仰体系意味著有些人被当作富人的财产。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/cqlyjgdrdk4yo/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "何小鹏：人形机器人业务利润预计五年内超汽车",
+          "lead": "12月1日，据彭博社报道， 小鹏汽车CEO何小鹏表示，预计未来三至五年内，公司人形机器人业务产生的利润将超过汽车业务。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "cnBeta",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1588722.htm"
+        },
+        {
+          "title": "Cursor改名Grok Build，SpaceX整合AI编程",
+          "lead": "SpaceX周一（11月30日）宣布， 将把Cursor并入Grok Build品牌，统一旗下AI编程产品。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3787047"
+        },
+        {
+          "title": "外交部：中方决定将对法国等49国单方面免签政策延长至2028年12月31日",
+          "lead": "12月1日，外交部发言人毛宁主持例行记者会，有记者问：中方对有关国家的单方面免签政策将于今年年底到期，该政策是否会延期？",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "http://finance.eastmoney.com/news/1345,202612013944003098.html"
+        },
+        {
+          "title": "电影《生化危机：爆发夜》延长上映至2027年1月4日",
+          "lead": "",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15396356.html"
+        },
+        {
+          "title": "英伟达联合供应链伙伴扩大美国制造：计划在美生产 5000 亿美元算力基础设施，提供超 30 万个岗位",
+          "lead": "IT之家 12 月 1 日消息，当地时间 12 月 1 日，英伟达在 GTC 大会上宣布，将与多家供应链合作伙伴扩大美国计算系统及零部件生产",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "IT之家",
+          "link": "https://www.ithome.com/1/035/218.htm"
+        },
+        {
+          "title": "亚马逊透露 AI 驱动的字处理和电子表格应用挑战微软",
+          "lead": "微软云业务部门 Azure 的营收占亚马逊 AWS 部门营收的比例从两年前的 58% 增至了如今的 72%",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "Solidot",
+          "link": "https://www.solidot.org/story?sid=86038"
+        },
+        {
+          "title": "逐际动力提出机器人岗位价值的衡量标准，开始回答「一台机器人，究竟值多少钱？」",
+          "lead": "在各种技术展会上，展台上的人形机器人正在展示自己的十八般武艺，走路、跳舞、搬运货物，甚至完成一些需要精细操作的任务。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "愛范兒",
+          "link": "https://www.ifanr.com/1696879?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "title": "Cursor 改名为 Grok Build，重写后的新版本速度最高提升到 10 倍",
+          "lead": "Cursor 这个名字没有了。11 月 30 日，它改名叫 Grok Build。 官方公告的原话是：\"今天",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "開源中國",
+          "link": "https://www.oschina.net/news/503953/cursor-is-now-grok-build"
+        },
+        {
+          "title": "【华尔街日报】华盛顿对 AI 行业的宽松时代本周或宣告落幕",
+          "lead": "编按：《华尔街日报》是全球最具影响力的财经媒体之一，每日产出大量深度报导，涵盖国际政治、商业财经与科技趋势。",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261201-wsj-us-ai-deregulation-era-ends/"
+        },
+        {
+          "title": "肖战演技已经是有口皆碑 (评论: 小城良方)",
+          "lead": "UGG家 评论: 小城良方 评价: 力荐",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17933143/"
+        },
+        {
+          "title": "极右翼领导人将如何改变欧洲",
+          "lead": "极右翼政党刚刚在西班牙大选中取得突破。2027年，包括法国在内的十余个欧洲国家将举行选举，极右翼领导人可能在欧洲核心国家掌权",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/world/20261201/spain-election-europe-right/?utm_source=RSS"
+        },
+        {
+          "title": "西班牙右翼上台对欧洲意味著什么？",
+          "lead": "西班牙的选举是一系列可能重塑欧洲大陆的选举之一，如果其他地方的选民效法西班牙的做法，支持右翼政党，那么这些选举将产生深远的影响。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/ckvg2wlpr7zvo/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "何小鹏：人形机器人利润三至五年内将超越汽车业务",
+          "lead": "小鹏汽车首席执行官何小鹏近日表示，公司人形机器人业务的利润将在三至五年内超越汽车业务，为这一尚未大规模商业化的技术设定了雄心勃勃的时间表。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3787040"
+        },
+        {
+          "title": "力箭一号正式打通海陆两条发射通路 广东商业航天政策链三年加密",
+          "lead": "12月1日，中科宇航力箭一号遥十七火箭在广东附近海域完成首次海上发射。从2024年出台 商业航天 行动方案、定调阳江海上发射母港",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "http://finance.eastmoney.com/news/1345,202612013944086833.html"
+        }
+      ],
+      "supplement": {
+        "title": "当台港政治路愈走愈远，香港人为何仍赴台湾看选举？",
+        "lead": "23岁的Tiffany从来没有在香港投过票。 11月台北街头，香港人Tiffany在冷风中挤进人潮，现场数百支持者沿著行人道一路排开，只为向选举车上挥手致意的台北市长候选人沈伯洋说声「加油」。不少人背包绑上「洋流」飘带，齐声高喊「冻蒜」。刚从大学毕业的她，这辈子从未在香港选举中投过票，也未曾体会选票会如何影响自己的生活，今次赴台观选，只为「看选举究竟是怎样一回事」。",
+        "body": [
+          "23岁的Tiffany从来没有在香港投过票。11月台北街头，香港人Tiffany在冷风中挤进人潮，现场数百支持者沿著行人道一路排开，只为向选举车上挥手致意的台北市长候选人沈伯洋说声「加油」。不少人背包绑上「洋流」飘带，齐声高喊「冻蒜」。刚从大学毕业的她，这辈子从未在香港选举中投过票，也未曾体会选票会如何影响自己的生活，今次赴台观选，只为「看选举究竟是怎样一回事」。",
+          "像Tiffany这样单人匹马混迹在造势场边缘的香港人，是2026年台北选战的风景。2020年以前，每逢台湾选举，香港大小政党、大专学生会、工会乃至传媒机构，无不浩浩荡荡组团赴台观选。到2026年，随著香港政党相继解散、选举制度改写，《香港国安法》与《维护国家安全条例》划下红线，香港赴台的官方或半官方观选团已几近蒸发。这一年，台湾九合一地方选举两岸议题的色彩淡化，「香港议题」在造势场上销声匿迹，取而代之的，是都市更新、市政治理与食品安全。",
+          "酣战之际，长期研究中国认知作战、曾任黑熊学院院长的民进党立委沈伯洋参选台北市长，挑战寻求连任的国民党籍市长蒋万安。起初，沈伯洋的民调支持度明显落后，但随著选战推进，两人差距不断收窄，沈伯洋甚至掀起「洋流」热潮，令原本聚焦市政的地方选举，增添两岸关系与国家安全的张力。在这场与香港命运不再挂勾的选战里，一些香港人仍买机票赴台。当昔日观选传统走入历史，他们到底想看见什么，又能带走什么？"
+        ],
+        "source": "端傳媒",
+        "group": "端傳媒",
+        "link": "https://theinitium.com/20261201-hongkong-taiwan-election-observation/",
+        "category": "culture",
+        "categoryLabel": "文化",
+        "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/11/_CT_0218-copy-1.jpg"
+      },
+      "stats": {
+        "visible": 38,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 16,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "紐約時報×4",
+          "BBC×3",
+          "華爾街見聞×3",
+          "端傳媒×3",
+          "cnBeta×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 3,
+        "groupCap": 8
+      }
+    },
+    "en": {
+      "lang": "en",
+      "headline": {
+        "title": "India’s annual pollution season is a public health crisis. Will it ever be tackled?",
+        "lead": "An acrid haze has enveloped Delhi and for those who can afford it, there are ways to mitigate its effects.",
+        "body": [
+          "An acrid haze has enveloped Delhi and for those who can afford it, there are ways to mitigate its effects. But this is an emergency that authorities have repeatedly failed to address • Don’t get This is India delivered to your inbox?",
+          "Sign up here Every year, pollution season arrives in Delhi like clockwork, just before Diwali. An acrid haze envelops the city, as if a Mordor-esque filter has been laid over the sky.",
+          "Emergency measures (the Graded Response Action Plan, or Grap in technocratic-speak) are imposed: construction sites are shut, coal-based tandoors are banned, the use of diesel generators is curbed, schools move online. Those who can escape the dystopian smog leave until visibility improves. The rest have no choice but to carry on."
+        ],
+        "source": "Guardian World",
+        "group": "Guardian",
+        "link": "https://www.theguardian.com/world/2026/nov/30/india-annual-pollution-season-public-health-crisis-delhi",
+        "category": "world",
+        "categoryLabel": "World",
+        "image": "https://i.guim.co.uk/img/media/a5bfa206190fd60915d1264fe88fd91047c29d7c/204_0_2054_1643/master/2054.jpg?width=140&quality=85&auto=format&fit=max&s=5240fe1a3848e44e6fb610e2deebb494",
+        "consensus": 5
+      },
+      "secondary": {
+        "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+        "lead": "They are trying to prevent attacks on Palestinians harvesting olives after a surge in settler violence this year.",
+        "source": "BBC News",
+        "group": "BBC",
+        "link": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "categoryLabel": "Top News",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18fb/live/36cfa290-ece1-11f1-bea7-dbdff43ac2cf.jpg",
+        "consensus": 5
+      },
+      "sections": [
+        {
+          "key": "world",
+          "label": "World",
+          "articles": [
+            {
+              "title": "British factories boosted by spending on AI and defence, survey shows - business live",
+              "lead": "British manufacturing upturn gathers pace in November, while eurozone factories expand at fastest rate in 4 1/2 years In the eurozone, manufacturing activity grew at its fastest rate in four-and-a-half years in November",
+              "source": "Guardian World",
+              "group": "Guardian",
+              "link": "https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://i.guim.co.uk/img/media/25e6b3a950e21074c3cb2af221b46e5b4edfd8a0/677_0_6567_5256/master/6567.jpg?width=140&quality=85&auto=format&fit=max&s=2acc37f9c6b173df6691a3e786ec9ba8",
+              "consensus": 5
+            },
+            {
+              "title": "Ukraine Tests Limits of Law With Strikes on Distant Russian Ships",
+              "lead": "Allies have expressed concern as attacks in the Mediterranean and Baltic Seas have risked affecting European countries.",
+              "source": "NYT World",
+              "group": "紐約時報",
+              "link": "https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with-strikes-on-distant-russian-ships.html",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://static01.nyt.com/images/2026/11/28/multimedia/01int-ukraine-strikes-legality-000002/01int-ukraine-strikes-legality-000002-mediumSquareAt3X.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Israeli parliament takes first step to overturn Netanyahu's judicial reforms",
+              "lead": "Israeli lawmakers Monday took a first step to repeal Prime Minister Benjamin Netanyahu's controversial judicial reforms, as the new parliament moves to undo key parts of his legacy.",
+              "source": "France24",
+              "group": "France24",
+              "link": "https://www.france24.com/en/video/20261201-israeli-parliament-takes-first-step-to-overturn-netanyahu-s-judicial-reforms",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://s.france24.com/media/display/59f11514-ed69-11f1-855b-f3f429403790/w:1024/p:16x9/EN-20261201-100709-100901-CS.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "Business",
+          "articles": [
+            {
+              "title": "Anthropic discovers theoretical way to solve complex maths used in encryption",
+              "lead": "AI start-up’s announcement sparks security concerns from global cryptographers",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7?syn-25a6b1a6=1",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F66b1f12a-a5bb-4cb4-938d-7294c62913ff.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+              "consensus": 5
+            },
+            {
+              "title": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
+              "lead": "From U.S. President Donald Trump resigning to humans not being allowed to drive on the road, Saxo Bank laid out its most outrageous 2027 predictions on Monday.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/01/saxo-outrageous-2027-predictions.html",
+              "category": "business",
+              "categoryLabel": "Business",
+              "consensus": 5
+            },
+            {
+              "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+              "lead": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+              "source": "BBC Business",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c9e/live/cd15f170-ec67-11f1-a094-5fdc692f3e33.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Eurozone inflation eases to 3.7% in November",
+              "lead": "Consumer price growth remains far above the ECB’s 2% target",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128?syn-25a6b1a6=1",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F3cc0d273-c2a2-4dde-8772-9c5fe4bbad52.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+              "consensus": 2
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "Technology",
+          "articles": [
+            {
+              "title": "Robots, chips, EVs: China’s Xpeng lays out its AI strategy",
+              "lead": "Xpeng President Brian Gu joins Arjun Kharpal to discuss how Chinese EV makers are expanding beyond cars into AI, robotaxis and humanoid robots.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/video/2026/12/01/xpeng-president-brian-gu-china-ev-ai-robotaxis.html",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            },
+            {
+              "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
+              "lead": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
+              "source": "TechCrunch",
+              "group": "TechCrunch",
+              "link": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            },
+            {
+              "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+              "lead": "In September, Anthropic chief executive Dario Amodei insisted that the AI industry may need to slow down its frontier model development to address safety and \"alignment\" concerns.",
+              "source": "Ars Technica",
+              "group": "Ars Technica",
+              "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-1024x648.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "articles": [
+            {
+              "title": "Champions Warwickshire begin title defence at Somerset",
+              "lead": "County Champions Warwickshire launch their title defence with a trip to Somerset on 2 April - the earliest-ever start to a season.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/cricket/articles/cvglrg661jp2o?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/975a/live/8b11c180-ecd2-11f1-9bde-a990e3a760d4.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "After yet more VAR controversy - is a challenge system the answer?",
+              "lead": "After yet more VAR controversy, the EFL Trophy might be about to offer a solution - manager challenges. Could it be the answer?",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/articles/cw782zm8erkpo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c317/live/35c6ade0-ed6c-11f1-ae3c-8f16736f1535.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Nicholson denies Desmond has 'undue influence' at Celtic",
+              "lead": "Celtic chief executive Michael Nicholson refutes claims that principal shareholder Dermot Desmond has \"undue influence\" on the day-to-day running of the club and claims comments by the principal shareholder's son at",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/articles/ckjwj9zwd4d5o?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bcf3/live/b7a22490-ecf7-11f1-acab-11ae6ecdc5c2.jpg"
+            },
+            {
+              "title": "Who am I? Plus today's other quizzes",
+              "lead": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/articles/cke893pq901no?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "Culture",
+          "articles": [
+            {
+              "title": "Raindance Film Festival Backs India’s Platoon One Horror Lab for New Screenwriters (EXCLUSIVE)",
+              "lead": "The U.K.’s Raindance Film Festival has come on board as a supporter of the Platoon One Horror Lab, a three-month online screenwriting program from Mumbai-based Platoon One Films that will develop original horror scripts.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/film/news/raindance-india-platoon-one-horror-lab-1236961692/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/11/Raindance-horror.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Microdrama Gets an AI Script Doctor as Singapore’s Gengis AI Opens Writer’s Room Beta",
+              "lead": "An AI script tool aimed squarely at microdrama writers has gone into private beta in Singapore, the first piece of a platform designed to turn a screenplay into a finished AI film.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/global/markets-festivals/microdrama-ai-script-tool-yam-writers-room-beta-singapore-1236961707/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/GengisAI.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "science",
+          "label": "Science",
+          "articles": [
+            {
+              "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+              "lead": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "More than 250 scientists call for U.N. climate reports to be released urgently",
+              "lead": "There will be a crucial stocktake of carbon-cutting efforts at a 2028 summit, but Saudi Arabia, India and Russia are pushing for a delay to 2029.",
+              "source": "Japan Times",
+              "group": "Japan Times",
+              "link": "https://www.japantimes.co.jp/environment/2026/12/01/climate-change/scientists-un-climate-reports/",
+              "category": "science",
+              "categoryLabel": "Science",
+              "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/01/576910.JPG",
+              "consensus": 3
+            },
+            {
+              "title": "A single injection could help stop osteoarthritis in its tracks",
+              "lead": "Researchers have identified a powerful natural defender of cartilage that could open the door to new treatments for osteoarthritis. The protein, called SHP",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/11/261130004230.htm",
+              "category": "science",
+              "categoryLabel": "Science"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Albanese distances himself from Victorian Labor and says election disaster a ‘referendum’ on state government",
+          "lead": "Last federal election showed Victorian government ‘was not a positive",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Guardian World",
+          "link": "https://www.theguardian.com/australia-news/2026/dec/01/albanese-distances-himself-from-labor-loss-and-says-victorian-defeat-a-referendum-on-state-government"
+        },
+        {
+          "title": "A Japanese Journalist Who Loved Russia Is Now Being Held on Spy Charges",
+          "lead": "Colleagues describe Yuki Imai as a dedicated reporter with a deep",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "NYT World",
+          "link": "https://www.nytimes.com/2026/12/01/world/asia/japan-journalist-detained-russia-yuki-imai.html"
+        },
+        {
+          "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+          "lead": "Nidal Hasan was scheduled to be executed Thursday for the 2009 attack",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers",
+          "lead": "Xpeng is opening its Turing chips, AI models and autonomous-driving",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html"
+        },
+        {
+          "title": "Israeli settlers vandalise, set fire to churches in occupied West Bank",
+          "lead": "Israeli settlers vandalised and set fire to churches and a priest's",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "France24",
+          "link": "https://www.france24.com/en/middle-east/20261201-israeli-settlers-vandalise-set-fire-churches-occupied-west-bank"
+        },
+        {
+          "title": "Angry India coach Gambhir attacks ex-cricketers criticising Siraj exclusion",
+          "lead": "'Their opinions don't hold any value' and 'neither have they anything",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/sports/2026/12/1/angry-india-coach-gambhir-attacks-ex-cricketers-criticising-siraj-exclusion?traffic_source=rss"
+        },
+        {
+          "title": "Modi pushes ahead with historic expansion of India’s parliament",
+          "lead": "Prime Minister Narendra Modi's government wants to overhaul",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2026/12/01/asia-pacific/politics/modi-expand-india-parliament/"
+        },
+        {
+          "title": "How AI became the biggest threat to global finance",
+          "lead": "The technology could cause bank runs, market meltdowns and major",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Google announces expansion of SMS verification to unlock suspended accounts",
+          "lead": "For people who have built their digital lives around a single",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/"
+        },
+        {
+          "title": "Matt Johnson Criticizes Christopher Nolan Movies for Being ‘Cold and Dead’: ‘They All Have No Soul’",
+          "lead": "Christopher Nolan’s “The Odyssey” might be a frontrunner for this",
+          "category": "culture",
+          "categoryLabel": "Culture",
+          "source": "Variety",
+          "link": "https://variety.com/2026/film/news/matt-johnson-criticizes-christopher-nolan-movies-cold-dead-1236961675/"
+        },
+        {
+          "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+          "lead": "Google and Molecule.one used AI to discover a commercially relevant",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+        },
+        {
+          "title": "One of the most widely used food additives may trigger gut inflammation",
+          "lead": "A common food additive found in countless everyday products may have",
+          "category": "science",
+          "categoryLabel": "Science",
+          "source": "ScienceDaily",
+          "link": "https://www.sciencedaily.com/releases/2026/11/261128014312.htm"
+        },
+        {
+          "title": "Some of the best Sony, LG, and TCL TVs are still over 50 percent off for Cyber Monday",
+          "lead": "During Cyber Monday, you can get the award-winning Sony Bravia 8 II",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026"
+        },
+        {
+          "title": "Morgan Stanley calls the bottom in Chinese stocks after Beijing’s market support pledge",
+          "lead": "Chinese stocks have bottomed and are poised to rebound in the near",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/01/morgan-stanley-china-stocks-market-bottom.html"
+        },
+        {
+          "title": "Trump is making his tariff wall impossible to dismantle",
+          "lead": "Restrictive trade policies are notoriously tricky to lift once vested",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/bb3d3992-33df-416d-bc63-4e610983a55f"
+        },
+        {
+          "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+          "lead": "One major challenge companies face when moving from VMware's",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/"
+        }
+      ],
+      "supplement": {
+        "title": "Michael Palin Collects Rose d’Or Honor Weeks After Breaking His Ribs: ‘One of the Worst Injuries of My Life’",
+        "lead": "British comedy hero Michael Palin received the Rose d’Or lifetime achievement award at a ceremony on Monday night in celebration of more than six decades of TV work of which he said: “Some of it good",
+        "body": [
+          "British comedy hero Michael Palin received the Rose d’Or lifetime achievement award at a ceremony on Monday night in celebration of more than six decades of TV work of which he said: “Some of it good, some of it bad and most of it quite funny, especially the travel.” But the 83-year-old Monty Python icon […]"
+        ],
+        "source": "Variety",
+        "group": "Variety",
+        "link": "https://variety.com/2026/tv/global/michael-palin-rose-dor-award-worst-injuries-of-my-life-1236961472/",
+        "category": "culture",
+        "categoryLabel": "Culture",
+        "image": "https://variety.com/wp-content/uploads/2026/12/Sir-Michael-Palin-Lifetime-Achiever-Rose-dOr-Awards.jpg",
+        "consensus": 5
+      },
+      "stats": {
+        "visible": 38,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 18,
+        "maxGroupShare": 16,
+        "categories": 7,
+        "topGroups": [
+          "BBC×6",
+          "Variety×4",
+          "Ars Technica×3",
+          "ScienceDaily×3",
+          "Guardian×2",
+          "France24×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  },
+  "meta": {
+    "generatedAt": "2026-12-01T10:28:57.245Z",
+    "sources": {
+      "configured": 36,
+      "ok": 36,
+      "zhSources": 20,
+      "enSources": 16,
+      "failed": []
+    },
+    "funnels": {
+      "zh": {
+        "fetched": 797,
+        "lang": 455,
+        "fresh": 405,
+        "denoised": 405,
+        "deduped": 394
+      },
+      "en": {
+        "fetched": 797,
+        "lang": 342,
+        "fresh": 322,
+        "denoised": 319,
+        "deduped": 309
+      }
+    },
+    "layout": {
+      "zh": {
+        "visible": 38,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 16,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "紐約時報×4",
+          "BBC×3",
+          "華爾街見聞×3",
+          "端傳媒×3",
+          "cnBeta×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 3,
+        "groupCap": 8
+      },
+      "en": {
+        "visible": 38,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 18,
+        "maxGroupShare": 16,
+        "categories": 7,
+        "topGroups": [
+          "BBC×6",
+          "Variety×4",
+          "Ars Technica×3",
+          "ScienceDaily×3",
+          "Guardian×2",
+          "France24×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  }
+}

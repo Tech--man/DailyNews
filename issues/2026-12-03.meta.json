@@ -1,0 +1,66 @@
+{
+  "generatedAt": "2026-12-02T17:18:04.824Z",
+  "sources": {
+    "configured": 36,
+    "ok": 36,
+    "zhSources": 20,
+    "enSources": 16,
+    "failed": []
+  },
+  "funnels": {
+    "zh": {
+      "fetched": 802,
+      "lang": 455,
+      "fresh": 393,
+      "denoised": 392,
+      "deduped": 371
+    },
+    "en": {
+      "fetched": 802,
+      "lang": 347,
+      "fresh": 337,
+      "denoised": 335,
+      "deduped": 327
+    }
+  },
+  "layout": {
+    "zh": {
+      "visible": 37,
+      "sections": 7,
+      "briefs": 16,
+      "groups": 16,
+      "maxGroupShare": 22,
+      "categories": 7,
+      "topGroups": [
+        "中新社×8",
+        "紐約時報×4",
+        "華爾街見聞×3",
+        "端傳媒×3",
+        "BBC×2",
+        "IT之家×2"
+      ],
+      "headlineTier": "consensus+lead",
+      "headlineConsensus": 2,
+      "groupCap": 8
+    },
+    "en": {
+      "visible": 37,
+      "sections": 6,
+      "briefs": 16,
+      "groups": 18,
+      "maxGroupShare": 16,
+      "categories": 7,
+      "topGroups": [
+        "BBC×6",
+        "TechCrunch×4",
+        "ScienceDaily×4",
+        "France24×3",
+        "Variety×3",
+        "Guardian×2"
+      ],
+      "headlineTier": "consensus+lead",
+      "headlineConsensus": 5,
+      "groupCap": 7
+    }
+  }
+}

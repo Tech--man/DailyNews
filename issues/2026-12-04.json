@@ -1,0 +1,912 @@
+{
+  "issue": 80,
+  "date": "2026-12-04",
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "lunar": {
+    "zh": "农历十月廿六 · 小雪",
+    "en": "26th day of the 10th lunar month · Minor Snow"
+  },
+  "editions": {
+    "zh": {
+      "lang": "zh",
+      "headline": {
+        "title": "流感病毒检测阳性率继续上升 转发收藏这份健康提示",
+        "lead": "中国疾控中心今天(3日)发布的11月23日—11月29日全国急性呼吸道传染病哨点监测情况显示，南、北方省份流感病毒检测阳性率继续上升，全国流感活动整体处于中流行水平。全国检出流感阳性样本中，甲型H1N1亚型占比继续上升，占到73.8%，甲型H3N2占比6.4%，乙型Victoria系占比19.8%。",
+        "body": [
+          "中国疾控中心今天(3日)发布的11月23日—11月29日全国急性呼吸道传染病哨点监测情况显示，南、北方省份流感病毒检测阳性率继续上升，全国流感活动整体处于中流行水平。",
+          "全国检出流感阳性样本中，甲型H1N1亚型占比继续上升，占到73.8%，甲型H3N2占比6.4%，乙型Victoria系占比19.8%。"
+        ],
+        "source": "中國新聞網",
+        "group": "中新社",
+        "link": "https://www.chinanews.com.cn/jk/2026/12-03/10742396.shtml",
+        "category": "top",
+        "categoryLabel": "要闻",
+        "consensus": 2
+      },
+      "secondary": {
+        "title": "Meta或面临巨额罚款：欧盟指控其未能有效打击诈骗广告",
+        "lead": "欧盟委员会周四公布初步调查结果，指控Meta未能采取充分措施，打击Facebook和Instagram平台上的诈骗广告及虚假账户，涉嫌违反欧盟《数字服务法》（DSA）。 如果最终认定违规，Meta最高可能面临相当于其全球年度营业额6%的罚款。 此次指控源于欧盟委员会2024年4月启动的一项调查。",
+        "source": "華爾街見聞",
+        "group": "華爾街見聞",
+        "link": "https://wallstreetcn.com/articles/3787319",
+        "category": "business",
+        "categoryLabel": "财经",
+        "consensus": 2
+      },
+      "sections": [
+        {
+          "key": "top",
+          "label": "要闻",
+          "articles": [
+            {
+              "title": "广西公立医院改革全域提质 梧州示范项目带动就医负担稳步下降",
+              "lead": "中新网南宁12月3日电(黄艳梅 杨彩虹)广西壮族自治区卫生健康委员会3日举行新闻发布会介绍，广西已形成示范引领、多点拓展、梯次推进、全域提质的公立医院改革发展新格局，改革覆盖面、影响力持续扩大，更好地满足民众就近享有优质医疗服务的美好期盼。",
+              "source": "中國新聞網",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gn/2026/12-03/10742383.shtml",
+              "category": "top",
+              "categoryLabel": "要闻"
+            },
+            {
+              "title": "美国国防部称中国测试新型太空武器，可击中卫星",
+              "lead": "路透社稍早引述匿名消息人士报导称，中国测试的是一种动能武器系统（kinetic weapon system），可利用飞弹或其他投射物击中卫星。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cw3dg0nl3ym0o/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ae7e/live/b483fd50-edf7-11f1-a33e-c34faf513a6e.jpg"
+            },
+            {
+              "title": "黄仁勋质询细节曝光：称自己对Megaspeed知之甚少",
+              "lead": "黄仁勋承认曾与黄乐发生性关系，称不知其与中国安全部门有联系。他还表示，自己对Megaspeed知之甚少，这与此前英伟达坚称已对该公司进行合规审查相矛盾。 Kenny Holston/The New York Times 周二，黄仁勋在接受众议院外交事务委员会和中国问题特设委员会的问询后，离开了美国国会大厦。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/business/20261203/jensen-huang-testimony-contradiction/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "财经",
+          "articles": [
+            {
+              "title": "浙江成立首个特种机器人安全与创新联合体",
+              "lead": "中新网杭州12月3日电(奚金燕)12月3日，浙江省特种设备安全发展与创新服务大会暨特种机器人安全与创新联合体成立大会在杭州召开。来自国家市场监管总局特设局、中国特检院、省级有关部门，以及高校、企业代表齐聚一堂，共商安全发展与创新服务大计。",
+              "source": "中新網財經",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cj/2026/12-03/10742316.shtml",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "Anthropic股价上涨6.3%，创上市以来新高",
+              "lead": "",
+              "source": "界面新聞",
+              "group": "界面",
+              "link": "https://www.jiemian.com/article/15406776.html",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 2
+            },
+            {
+              "title": "获逾百亿美元资金认购，CoreWeave下调其43亿美元贷款的融资成本",
+              "lead": "受投资者强劲认购需求推动，人工智能云服务商CoreWeave下调了一笔43亿美元投资级贷款的借贷成本 ，凸显出资本市场对绑定科技巨头合约的AI基础设施资产依然抱有高度热情。 12月3日，据彭博援引知情人士消息称， 投资者为这笔六年期融资提交了超过100亿美元的认购订单，使交易获得超额认购。 在此背景下， CoreWeave将贷款利率下调了25个基点，发行价格定为每美元面值98.75美分。",
+              "source": "華爾街見聞",
+              "group": "華爾街見聞",
+              "link": "https://wallstreetcn.com/articles/3787321",
+              "category": "business",
+              "categoryLabel": "财经"
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "科技",
+          "articles": [
+            {
+              "title": "黄仁勋出席美国参议院听证会：承认芯片可能流入中国 否认知情参与违规转运",
+              "lead": "英伟达首席执行官黄仁勋于12月3日出席美国参议院银行委员会公开听证会，围绕英伟达先进人工智能芯片流入中国、公司出口管制合规机制，以及他与一家涉嫌协助芯片转运企业负责人之间的关系接受议员质询。这是黄仁勋复任英伟达CEO之后首次公开接受美国国会听证，也是围绕英伟达与中国业务争议持续发酵以来，最受关注的一次国会问询。 阅读全文",
+              "source": "cnBeta",
+              "group": "cnBeta",
+              "link": "https://www.cnbeta.com.tw/articles/tech/1589196.htm",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 2
+            },
+            {
+              "title": "欧盟指控 Meta 未能有效打击诈骗广告，涉嫌违反《数字服务法》",
+              "lead": "IT之家 12 月 3 日消息，据《卫报》今天报道，欧盟指控 Meta 公司未能有效打击诈骗广告，导致 Facebook、Instagram 等平台的用户面临严重经济损失风险。 欧盟委员会认为，Meta 在保护用户免受诈骗侵害方面存在失职行为， 涉嫌违反《数字服务法》 （IT之家注：DSA）。",
+              "source": "IT之家",
+              "group": "IT之家",
+              "link": "https://www.ithome.com/1/036/648.htm",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 2
+            },
+            {
+              "title": "水熊虫如何在无水条件下存活 30 年",
+              "lead": "微生物水熊虫以在极端环境下生存的能力著称，它是已知唯一一种能在太空真空环境生存下来的动物。在缺水或极端温度下，水熊虫能进入被称为 tun 的状态——这是一种假死状态，新陈代谢停滞。在这种状态下，水熊虫能没有水生存数十年。为了解其生存策略，研究人员细致观察了水熊虫负责储存能量、运输养分的储存细胞，分析了细胞的蛋白质组。他们发现，无论细胞处于干燥还是复水状态，其蛋白质水平相近，说明细胞对极端干燥的耐受并不依赖于降解和更换蛋白质。",
+              "source": "Solidot",
+              "group": "Solidot",
+              "link": "https://www.solidot.org/story?sid=86071",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 2
+            }
+          ]
+        },
+        {
+          "key": "world",
+          "label": "国际",
+          "articles": [
+            {
+              "title": "沙特一海军营地发生意外事故 多名叙利亚军官身亡",
+              "lead": "中新社北京12月3日电 据叙利亚过渡政府国防部3日通报，沙特阿拉伯一处海军营地当天上午举行军事演习期间发生意外事故，造成多名叙利亚军官丧生。叙方未公布具体伤亡人数。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-03/10742332.shtml",
+              "category": "world",
+              "categoryLabel": "国际",
+              "consensus": 2
+            },
+            {
+              "title": "俄罗斯袭乌克兰多处25人死亡，德国驻基辅大使馆受损",
+              "lead": "乌克兰总统泽连斯基形容，这次的无人机攻击是「绝对蓄意、肆无忌惮且卑劣的俄罗斯恐怖行径」。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cq8j43l3ge3xo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg"
+            },
+            {
+              "title": "就英法领导人通话内容，俄外交部召见两国驻俄大使",
+              "lead": "",
+              "source": "界面新聞",
+              "group": "界面",
+              "link": "https://www.jiemian.com/article/15406873.html",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "币安如何成为毒贩、伊朗军方和朝鲜特工的资金通道",
+              "lead": "2023年承认违反美国反洗钱规定时，币安曾承诺与官方密切合作以根除金融犯罪。但时报调查发现，此后三年里，币安为毒贩、伊朗军方和朝鲜特工提供了便利。 Darrin Zammit Lupi/Reuters 在2023年与美国政府达成的和解协议中，币安承诺与美国官员密切合作，以根除金融犯罪。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/business/20261203/binance-drug-traffickers-iran-north-korea/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "巴菲特的西装，中国制造",
+              "lead": "在一次中国之行中，服装制造商大连大杨创世的裁缝曾为巴菲特量体裁衣。巴菲特自此对这一价格相对低廉的定制西装爱不释手。他声称自己拥有大约20套西装，全部出自创世。 Bill Pugliano/Getty Images 在一次中国之行中，由李桂莲创立的大型服装制造商大连大杨创世的裁缝为巴菲特量体裁衣，他从此迷上了这个品牌。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/style/20261203/warren-buffett-suits/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "文化",
+          "articles": [
+            {
+              "title": "梨园戏《董生与李氏》亮相联合国教科文组织第21届非遗大会",
+              "lead": "中新网厦门12月3日电 (舒佳丽 吴冠标)有“宋元南戏活化石”之誉的梨园戏，其经典剧目《董生与李氏》12月2日晚在厦门歌舞剧院上演。",
+              "source": "中新網文化",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cul/2026/12-03/10741958.shtml",
+              "category": "culture",
+              "categoryLabel": "文化"
+            },
+            {
+              "title": "十月香港法庭：宏福报告公开、蔡天凤案控方举证、自媒体「爆炸头」创办人被捕后获释",
+              "lead": "港府公开宏福苑独立委员会报告，房屋局长承担政治责任请辞 港府于10月29日公开宏福苑大火独立委员会报告 。报告指出有四大因素导致是次大火造成严重人命伤亡 —— 工人吸烟、使用不安全的建筑物料、采用不安全的建筑工序，以及不合资格人士不当操作消防装置。 报告指出，负责宏福苑大维修工程的总承建商宏业的董事侯华建和何建业、工程顾问鸿毅的董事黄侠然及鸿毅的注册检验人员吴跃是罪魁祸首，必须为造成这场火灾和严重伤亡负责，应该受到委员会最严厉的批评。",
+              "source": "端傳媒",
+              "group": "端傳媒",
+              "link": "https://theinitium.com/20261203-whatsnew-hongkong-october-trial-summary/",
+              "category": "culture",
+              "categoryLabel": "文化",
+              "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/RC2UCOAZ4K4K.jpg"
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "体育",
+          "articles": [
+            {
+              "title": "滑雪大跳台世界杯北京站：中国队刘梦婷等3人晋级决赛",
+              "lead": "中新社北京12月3日电 (刘梦青)2026-2027赛季国际雪联单板及自由式滑雪大跳台世界杯北京站3日在首钢滑雪大跳台开赛。自由式滑雪大跳台女子组预赛中，中国队选手刘梦婷以总分172分拿下第一名，张家颖、程家慧分列第四、第十位，三人携手晋级决赛。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-03/10742337.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            },
+            {
+              "title": "唐钱婷：苦尽甘来，“潜艇”游向更远处",
+              "lead": "中新社北京12月3日电 题：唐钱婷：苦尽甘来，“潜艇”游向更远处",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-03/10742336.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            }
+          ]
+        },
+        {
+          "key": "society",
+          "label": "民生",
+          "articles": [
+            {
+              "title": "银川兴庆黄河诗会收官 诗歌进校园上活思政课",
+              "lead": "中新网银川12月3日电 (记者 李佩珊)12月3日，以“听见黄河·诗韵兴庆”为主题的2026年兴庆区黄河诗会收官专场演出在宁夏银川市实验中学举办。活动将浓郁的黄河文化氛围搬进校园，以沉浸式文艺演绎打造“行走的思政课”，为系列诗会活动画上圆满句号。",
+              "source": "中新網社會",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/sh/2026/12-03/10742368.shtml",
+              "category": "society",
+              "categoryLabel": "民生"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "中国微短剧热潮下的监管风暴：「霸道总裁」、穿越剧等常见套路遭整治",
+          "lead": "中国当局表示，已下架约50万部被认定为粗俗、内容重复或情节套路化的微短剧。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/cwm2my7v3j56o/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "欧盟成员国同意收紧对俄签证政策",
+          "lead": "",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15406861.html"
+        },
+        {
+          "title": "从兵工厂小镇到英伟达核心圈：黄乐的人生轨迹与间谍疑云",
+          "lead": "通过走访黄乐的故乡、查阅公司文件和公开资料，并采访十余名熟悉她的人士，时报还原了黄乐的成长背景与人生轨迹。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/china/20261125/nvidia-alice-huang-china/?utm_source=RSS"
+        },
+        {
+          "title": "Cloudflare宣布2027年全面实现后量子加密",
+          "lead": "12月3日，Cloudflare发布博客文章宣布，公司将把原定于2029年完成的全面后量子加密计划提前两年，于2027年全面实现。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "cnBeta",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1589180.htm"
+        },
+        {
+          "title": "黄仁勋国会听证称不知SEC调查细节，否认白宫承诺“保护”英伟达",
+          "lead": "12月3日周四举行的美国参议院银行委员会听证会上，英伟达CEO黄仁勋被问及美国证券交易委员会（SEC）对英伟达会计处理的调查。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3787318"
+        },
+        {
+          "title": "Cloudflare 计划 2027 年全面转向后量子加密，比原计划提前两年",
+          "lead": "IT之家 12 月 3 日消息，据科技媒体 MacObserver 今天报道，Cloudflare 宣布加速后量子密码技术转型",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "IT之家",
+          "link": "https://www.ithome.com/1/036/643.htm"
+        },
+        {
+          "title": "科学家发现能抑制食欲的新物质",
+          "lead": "肥胖已成为全球性的慢性健康挑战，预计到 2035 年将影响全球超过 25% 的人口。尽管 GLP-1",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "Solidot",
+          "link": "https://www.solidot.org/story?sid=86065"
+        },
+        {
+          "title": "2026 苹果年度 App 发布：AI 退居幕后，「古法手搓」获大奖",
+          "lead": "又到了一年一度、苹果给 App 颁奖的时候。 刚刚，苹果公布了 2026 年 App Store Awards（App Store",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "愛范兒",
+          "link": "https://www.ifanr.com/1698237?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "title": "特斯拉据悉与SpaceX加速合并谈判 目标圣诞节前宣布交易",
+          "lead": "特斯拉 与 SpaceX 之间的合并谈判正显著提速。据媒体援引知情人士消息报道，马斯克旗下这两家公司正加紧敲定合并条款",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "http://stock.eastmoney.com/news/11228,202612043946965763.html"
+        },
+        {
+          "title": "【华尔街日报】巴菲特的经典手笔：那些成就「奥马哈先知」的标志性投资",
+          "lead": "编按：《华尔街日报》是全球最具影响力的财经媒体之一，每日产出大量深度报导，涵盖国际政治、商业财经与科技趋势。",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261203-wsj-warren-buffett-iconic-investments/"
+        },
+        {
+          "title": "[硬件] 在家配置一个流畅运行大模型的机器多少钱?可以编程可以制作短剧",
+          "lead": "有什么硬件方案吗/?",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "V2EX",
+          "link": "https://www.v2ex.com/t/1262023#reply0"
+        },
+        {
+          "title": "十三姨首季观感：凡人、谜题、寓言 (评论: 神秘博士 第十一季)",
+          "lead": "Protostell_ 评论: 神秘博士 第十一季 评价: 推荐",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17937226/"
+        },
+        {
+          "title": "中国男子将一位日本女子推落东京铁轨，将被控谋杀",
+          "lead": "该男子表示，他锁定这名女子，是为了让自己被判处死刑。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/cx7v2053zm0eo/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "中国疾控中心：流感病毒检测阳性率继续上升",
+          "lead": "",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15406783.html"
+        },
+        {
+          "title": "英伟达丑闻的最大受害者是中国",
+          "lead": "黄仁勋事件后，美国商务部发布新规，彻底堵住了中国企业远程获取算力的漏洞。黄仁勋对中国人工智能雄心的支持会随着他的回归恢复吗？",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/opinion/20261203/china-ai-jensen-huang-nvidia/?utm_source=RSS"
+        },
+        {
+          "title": "Nscale据报将IPO推迟至2027年，融资压力加剧：Anthropic合同需筹资300亿美元",
+          "lead": "英国新型云服务商Nscale Plc已将其首次公开募股（IPO）推迟至明年，该公司正面临更大压力",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3787315"
+        }
+      ],
+      "supplement": {
+        "title": "一道十年间「从未实施过」的限韩令，要解除了吗？",
+        "lead": "编者按：11月18日，习近平在深圳会见韩国总统李在明，双方宣布中韩自贸协定第二阶段谈判实质性完成。韩方随后表示，中国将在电影和游戏领域给予韩国最惠国待遇，外界视之为「限韩令」松动的信号。与此同时，自日本首相高市早苗去年11月发表涉台言论后，一批日本电影在华暂缓上映，今年的北京、上海两大电影节也均不再放映日本影片。 然而，中国外交部发言人早在2022年便曾表示，中方「从来没有实施过所谓『限韩令』」。",
+        "body": [
+          "编者按：11月18日，习近平在深圳会见韩国总统李在明，双方宣布中韩自贸协定第二阶段谈判实质性完成。韩方随后表示，中国将在电影和游戏领域给予韩国最惠国待遇，外界视之为「限韩令」松动的信号。与此同时，自日本首相高市早苗去年11月发表涉台言论后，一批日本电影在华暂缓上映，今年的北京、上海两大电影节也均不再放映日本影片。然而，中国外交部发言人早在2022年便曾表示，中方「从来没有实施过所谓『限韩令』」。从昔日的「限韩」到如今颇有几分「限日」意味的局面，本文回溯「萨德」风波后的十年，梳理这道从未见诸公开文件的禁令究竟如何运作。",
+          "若将其置于中国电影三十年来开放与管控的拉锯之中，被挡在文化交流门外的，似乎从来不只是韩国⋯⋯ 十年前，韩国流行文化在中国如日中天。EXO、BIGBANG等韩国偶像团体在中国拥有大批粉丝，演唱会、见面会和商业代言活动极为活跃。《太阳的后裔》里的宋仲基是被追捧的「国民老公」，《来自星星的你》让金秀贤和全智贤红遍中国，《继承者们》则让李敏镐成为家喻户晓的韩国明星，甚至登上了2014年的央视春晚。韩国电影更是通过影院和网络平台收获了大量中国观众。但突然之间，这股席卷中国的韩流却几乎被拦腰斩断：韩国艺人难以在中国举行演出或参加节目，韩剧从主流平台消失，韩国电影也基本退出中国院线。这一切，都是因为「限韩令」。",
+          "如今，持续十年的限韩令似乎终于出现了松动的迹象。在11月18日亚太经合组织（APEC）领导人非正式会议期间，中韩双方宣布，中韩自由贸易协定第二阶段谈判实质性完成。这项历时八年多的谈判，为两国文化产业合作带来了新的可能。中国承诺在电影和游戏领域给予韩国企业最惠国待遇，同时在内容的预审中贯彻非歧视原则。双方还同意扩大视听节目的合拍范围，从电影扩展至电视剧、动画、综艺和纪录片。对于被排除在中国市场之外十年的韩国文化产业而言，这无疑是一个重要信号。"
+        ],
+        "source": "端傳媒",
+        "group": "端傳媒",
+        "link": "https://theinitium.com/20261203-mainland-ten-years-of-hallyu-ban-and-film-control/",
+        "category": "culture",
+        "categoryLabel": "文化",
+        "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/GettyImages-2267329693.jpg"
+      },
+      "stats": {
+        "visible": 38,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 16,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "華爾街見聞×4",
+          "紐約時報×3",
+          "端傳媒×3",
+          "BBC×2",
+          "界面×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 2,
+        "groupCap": 8
+      }
+    },
+    "en": {
+      "lang": "en",
+      "headline": {
+        "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+        "lead": "The Nvidia boss faces an intense grilling from US lawmakers over AI chip smuggling, his extramarital affair with an alleged Chinese spy",
+        "body": [
+          "The Nvidia boss faces an intense grilling from US lawmakers over AI chip smuggling, his extramarital affair with an alleged Chinese spy, and national security concerns."
+        ],
+        "source": "BBC News",
+        "group": "BBC",
+        "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+        "category": "tech",
+        "categoryLabel": "Technology",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
+        "consensus": 5
+      },
+      "secondary": {
+        "title": "Huang hammered by Senators over AI chip smuggling and national security",
+        "lead": "Nvidia CEO grilled in fiery hearing over relationship with a woman suspected to be a Chinese spy",
+        "source": "Financial Times",
+        "group": "FT",
+        "link": "https://www.ft.com/content/e0407c02-32b8-4974-9b20-6172fe6587a3?syn-25a6b1a6=1",
+        "category": "tech",
+        "categoryLabel": "Technology",
+        "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F9f7e1914-a895-4c58-81c5-ccd91a27abf0.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+        "consensus": 5
+      },
+      "sections": [
+        {
+          "key": "world",
+          "label": "World",
+          "articles": [
+            {
+              "title": "Bipartisan fury as senators grill Jensen Huang over affair with alleged Chinese spy and Nvidia chip smuggling – live",
+              "lead": "Both Republican and Democratic senators attacked Nvidia CEO while he dodged questions about security risks, his affairs, and his relationship with Donald Trump Jensen Huang accused of having ‘sold out’ US during tense",
+              "source": "Guardian World",
+              "group": "Guardian",
+              "link": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://i.guim.co.uk/img/media/40875d0d753d3e73a99f8b4a89eacc0a56d3257c/183_0_3446_2759/master/3446.jpg?width=140&quality=85&auto=format&fit=max&s=2c8930b862316dc119662970232dcc17",
+              "consensus": 5
+            },
+            {
+              "title": "Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee",
+              "lead": "The rare upheaval threatens to embroil the normally staid committee in politics and tarnish its reputation.",
+              "source": "NYT World",
+              "group": "紐約時報",
+              "link": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-norway-nobels-01-qmcj/02int-norway-nobels-01-qmcj-mediumSquareAt3X.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
+              "lead": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
+              "source": "BBC News",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/83ce/live/ff1c0300-ef3f-11f1-be65-512cd77945b3.jpg",
+              "consensus": 2
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "Business",
+          "articles": [
+            {
+              "title": "Banks brace for multibillion-dollar bill to accelerate cyber security overhaul",
+              "lead": "Regulators have urged lenders to move faster on encryption technology before it is undermined by rapid advances in AI",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/be0d5e23-34eb-475b-aa24-fe9092d4145b?syn-25a6b1a6=1",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fcdd4f660-49f1-43a9-b510-45dd1ec19805.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+              "consensus": 5
+            },
+            {
+              "title": "Electricity grid operator boss resigns as government backs fresh leadership",
+              "lead": "The government says it supports the decision by Neso's board that fresh leadership was needed",
+              "source": "BBC Business",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fd4/live/f96925a0-ef17-11f1-8cfa-0705f7da6c54.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Tech companies give markets a scare about encryption. What investors need to know",
+              "lead": "A leak from Anthropic is posing theoretical threats to next-gen cryptographic standards",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+              "category": "business",
+              "categoryLabel": "Business",
+              "consensus": 5
+            },
+            {
+              "title": "The Briefing Room",
+              "lead": "David Aaronovitch looks at what's wrong with the UK's rental sector.",
+              "source": "BBC Business",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sounds/play/m0034z78?at_medium=RSS&at_campaign=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pr010r.jpg"
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "Technology",
+          "articles": [
+            {
+              "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+              "lead": "The US National Security Agency on Wednesday issued a statement advising the immediate transition to post-quantum cryptography. The world has known for decades that once quantum computers reach a certain maturity",
+              "source": "Ars Technica",
+              "group": "Ars Technica",
+              "link": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-1952157610-1152x648-1753386930.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "AI, quantum computing and encryption security explained",
+              "lead": "Cryptography, encryption, post-quantum cryptography — these are all terms you may have come across. Let's break down what's happened and what it all means.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            },
+            {
+              "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+              "lead": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+              "source": "TechCrunch",
+              "group": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "articles": [
+            {
+              "title": "Champions Wakefield kick off Super League season against Leeds",
+              "lead": "Wakefield Trinity begin the defence of their title with a home match against Leeds Rhinos in the opening fixture of Super League 2027.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/rugby-league/articles/c3ly7ngwegxgo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51d5/live/a2a83290-eefb-11f1-a5b4-fff2d6983830.jpg"
+            },
+            {
+              "title": "McNabney starts as Ulster's Ireland players return",
+              "lead": "Back row James McNabney is named to start in Cardiff on Saturday as Ulster welcome back five Ireland players for the United Rugby Championship encounter.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cky97yvq2l0xo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62ee/live/3ab13110-ef27-11f1-9997-39ed46de714d.jpg"
+            },
+            {
+              "title": "Ferdinand, Hegerberg join stars telling Fifa: Let players be game's guardians",
+              "lead": "More than 40 current and former footballers call for a Players' Council to have permanent voting rights within the Fifa Council to allow the \"voices of players and fans\" to help shape the future of football.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/articles/c6kgdn7d4le5o?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7607/live/a88e79d0-ef14-11f1-a094-5fdc692f3e33.png"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "Culture",
+          "articles": [
+            {
+              "title": "‘Angry Birds’ Sets New Games, Platform Expansions Ahead of Third Film Debut (Gaming News Roundup)",
+              "lead": "The Angry Birds franchise is expanding to new experiences across mobile, Fortnite, NEX Playground, Roblox and Imagine Island. The expansion comes ahead of the release of “The Angry Birds Movie 3,” which hits theaters Dec.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/gaming/news/gaming-news-roundup-november-30-1236962075/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/The-Angry-Birds-Movie-3-Trailer-001.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Emma Watson Makes Rare Public Appearance to Honor Original ‘Harry Potter’ Director and Fights Back Tears: ‘I Am Who I Am as an Actor Because of You’",
+              "lead": "Emma Watson made a surprise and ultra-rare public appearance at the Hollywood walk of fame ceremony for Chris Columbus, who directed her in “Harry Potter and the Sorcerer Stone” and “Harry Potter and the Chamber of",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/film/news/emma-watson-harry-potter-director-walk-of-fame-ceremony-1236964369/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2308123960.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "science",
+          "label": "Science",
+          "articles": [
+            {
+              "title": "Popular brain-boosting supplement ingredient linked to shorter lifespan in men",
+              "lead": "Higher levels of tyrosine, an amino acid found in protein-rich foods and popular brain-boosting supplements, may shorten men's lifespan by nearly one year.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/11/261130220504.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "Heart stents may not prevent heart attacks or help patients live longer",
+              "lead": "Researchers following nearly 1,000 heart disease patients for up to 25 years uncovered a surprising finding: opening blocked arteries did not significantly reduce the risk of heart attack or death compared with medical",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/11/261128014252.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "Lab-grown human embryo models have a surprising problem",
+              "lead": "Researchers have created a detailed molecular map of early human development, revealing surprising differences between lab-grown embryo models and real human embryos.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/11/261128193133.htm",
+              "category": "science",
+              "categoryLabel": "Science"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Head of Canada’s human rights museum resigns over Palestine exhibit controversy",
+          "lead": "Isha Khan told staff of her departure after Nakba exhibition drew",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Guardian World",
+          "link": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine"
+        },
+        {
+          "title": "OpenAI and Anthropic disclosures triggered US encryption warning",
+          "lead": "Discoveries signalled that the technology would come under threat",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Chinese Man Accused of Pushing Student to Her Death at Tokyo Train Station",
+          "lead": "The attack on Haruka Yanase, 19, has shocked Japan and prompted some",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "NYT World",
+          "link": "https://www.nytimes.com/2026/12/03/world/asia/japan-tokyo-train-bakurocho-station-arrest.html"
+        },
+        {
+          "title": "Heavy rain floods tents, schools, hospitals in war-battered Gaza",
+          "lead": "Displaced ⁠Palestinians in devastated Gaza ​spent Tuesday night",
+          "category": "society",
+          "categoryLabel": "Society",
+          "source": "France24",
+          "link": "https://www.france24.com/en/video/20261203-heavy-rain-floods-tents-schools-hospitals-in-war-battered-gaza"
+        },
+        {
+          "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
+          "lead": "It’s the latest move by the Commodity Futures Trading Commission to",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html"
+        },
+        {
+          "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+          "lead": "Ukraine’s efforts to deploy more battlefield robots instead of human",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/"
+        },
+        {
+          "title": "Millions in US skip essentials to afford healthcare, survey finds",
+          "lead": "The financial burden of household healthcare is a routine source of",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/3/millions-in-us-skip-essentials-to-afford-healthcare-survey-finds?traffic_source=rss"
+        },
+        {
+          "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+          "lead": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/"
+        },
+        {
+          "title": "Trump cheers ousting of Nobel committee chief, says it proves award is ‘highly political’",
+          "lead": "US President Donald Trump said on Thursday that the axing of the",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "SCMP",
+          "link": "https://www.scmp.com/news/world/europe/article/3376781/trump-cheers-ousting-nobel-committee-chief-says-it-proves-award-highly-political"
+        },
+        {
+          "title": "Baz Luhrmann, Erin Foster, Bear Grylls and More Celebrated at Faith and Spirituality Honors: This ‘Is Bigger Than All of Us’",
+          "lead": "A packed house gathered to celebrate the Variety Faith & Spirituality",
+          "category": "culture",
+          "categoryLabel": "Culture",
+          "source": "Variety",
+          "link": "https://variety.com/2026/awards/news/baz-luhrmann-erin-foster-bear-grylls-faith-honors-1236964501/"
+        },
+        {
+          "title": "Education minister admits to holding more fundraising parties, deepening scandal",
+          "lead": "The revelation comes a week after a nonbinding censure motion against",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2026/12/03/japan/politics/seki-diet-extension/"
+        },
+        {
+          "title": "My AI shopping agent failed me on Black Friday",
+          "lead": "Leading up to the holiday shopping season, tech companies have",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
+        },
+        {
+          "title": "NASA’s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
+          "lead": "NASA’s Europa Clipper is preparing for a high-speed flyby of Earth",
+          "category": "science",
+          "categoryLabel": "Science",
+          "source": "ScienceDaily",
+          "link": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm"
+        },
+        {
+          "title": "Syrian navy chief and military officers killed in Saudi Arabia",
+          "lead": "Incident comes weeks after Damascus began military co-operation with",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/548b7671-c538-45f9-b4c2-95eddf118b21?syn-25a6b1a6=1"
+        },
+        {
+          "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+          "lead": "Tech giants issued a call on Thursday for firms to adopt stronger",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+        },
+        {
+          "title": "Ford issues massive recall after exhaust leaks kill two",
+          "lead": "Ford has issued its 90th recall of the year.",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/"
+        }
+      ],
+      "supplement": {
+        "title": "National Lampoon Sets One-Night, Live Anniversary Arena Show With Bill Murray, Chevy Chase and Rip Micheals (EXCLUSIVE)",
+        "lead": "National Lampoon is hosting a one-night-only, live arena show featuring stars including Chevy Chase and Bill Murray to celebrate more than 50 years of the comedy brand.",
+        "body": [
+          "National Lampoon is hosting a one-night-only, live arena show featuring stars including Chevy Chase and Bill Murray to celebrate more than 50 years of the comedy brand.",
+          "Organized by Kate Simmons, daughter of National Lampoon co-founder Matty Simmons, the event will take place Jan.",
+          "2 at UBS Arena in Belmont Park, New York. Hosted by […]"
+        ],
+        "source": "Variety",
+        "group": "Variety",
+        "link": "https://variety.com/2026/film/news/national-lampoon-live-show-chevy-chase-bill-murray-1236964650/",
+        "category": "culture",
+        "categoryLabel": "Culture",
+        "image": "https://variety.com/wp-content/uploads/2026/12/National-Lampoon.jpg",
+        "consensus": 5
+      },
+      "stats": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 18,
+        "maxGroupShare": 19,
+        "categories": 7,
+        "topGroups": [
+          "BBC×7",
+          "Variety×4",
+          "ScienceDaily×4",
+          "Ars Technica×3",
+          "FT×2",
+          "CNBC×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  },
+  "meta": {
+    "generatedAt": "2026-12-03T21:24:03.076Z",
+    "sources": {
+      "configured": 36,
+      "ok": 36,
+      "zhSources": 20,
+      "enSources": 16,
+      "failed": []
+    },
+    "funnels": {
+      "zh": {
+        "fetched": 800,
+        "lang": 455,
+        "fresh": 370,
+        "denoised": 369,
+        "deduped": 349
+      },
+      "en": {
+        "fetched": 800,
+        "lang": 345,
+        "fresh": 339,
+        "denoised": 338,
+        "deduped": 333
+      }
+    },
+    "layout": {
+      "zh": {
+        "visible": 38,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 16,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "華爾街見聞×4",
+          "紐約時報×3",
+          "端傳媒×3",
+          "BBC×2",
+          "界面×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 2,
+        "groupCap": 8
+      },
+      "en": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 18,
+        "maxGroupShare": 19,
+        "categories": 7,
+        "topGroups": [
+          "BBC×7",
+          "Variety×4",
+          "ScienceDaily×4",
+          "Ars Technica×3",
+          "FT×2",
+          "CNBC×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  }
+}

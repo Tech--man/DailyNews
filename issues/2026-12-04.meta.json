@@ -1,26 +1,31 @@
 {
-  "generatedAt": "2026-12-03T21:24:03.076Z",
+  "generatedAt": "2026-12-04T10:57:55.164Z",
   "sources": {
     "configured": 36,
-    "ok": 36,
+    "ok": 35,
     "zhSources": 20,
     "enSources": 16,
-    "failed": []
+    "failed": [
+      {
+        "name": "France24",
+        "reason": "HTTP 403"
+      }
+    ]
   },
   "funnels": {
     "zh": {
-      "fetched": 800,
+      "fetched": 776,
       "lang": 455,
-      "fresh": 370,
-      "denoised": 369,
-      "deduped": 349
+      "fresh": 402,
+      "denoised": 402,
+      "deduped": 384
     },
     "en": {
-      "fetched": 800,
-      "lang": 345,
-      "fresh": 339,
-      "denoised": 338,
-      "deduped": 333
+      "fetched": 776,
+      "lang": 321,
+      "fresh": 310,
+      "denoised": 308,
+      "deduped": 301
     }
   },
   "layout": {
@@ -33,30 +38,30 @@
       "categories": 7,
       "topGroups": [
         "中新社×8",
-        "華爾街見聞×4",
-        "紐約時報×3",
+        "BBC×4",
+        "界面×3",
+        "華爾街見聞×3",
         "端傳媒×3",
-        "BBC×2",
-        "界面×2"
+        "紐約時報×2"
       ],
       "headlineTier": "consensus+lead",
       "headlineConsensus": 2,
       "groupCap": 8
     },
     "en": {
-      "visible": 37,
+      "visible": 36,
       "sections": 6,
       "briefs": 16,
       "groups": 18,
-      "maxGroupShare": 19,
+      "maxGroupShare": 14,
       "categories": 7,
       "topGroups": [
-        "BBC×7",
-        "Variety×4",
-        "ScienceDaily×4",
-        "Ars Technica×3",
+        "ScienceDaily×5",
+        "BBC×4",
+        "Al Jazeera×3",
+        "Variety×3",
         "FT×2",
-        "CNBC×2"
+        "Ars Technica×2"
       ],
       "headlineTier": "consensus+lead",
       "headlineConsensus": 5,

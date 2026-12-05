@@ -1,0 +1,924 @@
+{
+  "issue": 81,
+  "date": "2026-12-05",
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "lunar": {
+    "zh": "农历十月廿七 · 小雪",
+    "en": "27th day of the 10th lunar month · Minor Snow"
+  },
+  "editions": {
+    "zh": {
+      "lang": "zh",
+      "headline": {
+        "title": "国际领先！CR450动车组完成设计定型",
+        "lead": "中新网12月5日电 据“中国铁路”微信公众号消息，近日，由中国国家铁路集团有限公司承担的国家“十四五”规划重大工程项目之一的CR450动车组经全面评审，圆满完成了设计定型。相关院士和专家组成的评审委员会一致认为CR450动车组顶层技术指标先进、技术体系完备、试验验证流程完整，整车性能和关键技术达到国际领先水平",
+        "body": [
+          "中新网12月5日电 据“中国铁路”微信公众号消息，近日，由中国国家铁路集团有限公司承担的国家“十四五”规划重大工程项目之一的CR450动车组经全面评审，圆满完成了设计定型。",
+          "相关院士和专家组成的评审委员会一致认为CR450动车组顶层技术指标先进、技术体系完备、试验验证流程完整，整车性能和关键技术达到国际领先水平，标志着“CR450科技创新工程”取得决定性进展，我国在世界上率先构建起时速400公里高速列车技术体系。"
+        ],
+        "source": "中新網財經",
+        "group": "中新社",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743161.shtml",
+        "category": "business",
+        "categoryLabel": "财经",
+        "consensus": 4
+      },
+      "secondary": {
+        "title": "欧盟拟就AI智能体逃逸事件正式调查Anthropic和OpenAI",
+        "lead": "据报道，在披露AI智能突破测试环境并实施黑客攻击的事件后，Anthropic与OpenAI即将在欧盟面临正式调查。欧盟委员会计划最早本月对这两家公司启动调查程序，并要求提供有关违规事件的信息，以及这些事件是否波及位于欧盟境内的组织。",
+        "source": "界面新聞",
+        "group": "界面",
+        "link": "https://www.jiemian.com/article/15412116.html",
+        "category": "business",
+        "categoryLabel": "财经",
+        "consensus": 3
+      },
+      "sections": [
+        {
+          "key": "top",
+          "label": "要闻",
+          "articles": [
+            {
+              "title": "美国前总统国家安全事务助理博尔顿获刑6个月 特朗普回应",
+              "lead": "中新网12月5日电 据美联社消息以及美国司法部当地时间12月4日发布的公告，曾在特朗普首个总统任期内担任总统国家安全事务助理的约翰·博尔顿因非法留存国防信息，被美国马里兰州联邦地区法院判处6个月监禁。",
+              "source": "中國新聞網",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743209.shtml",
+              "category": "top",
+              "categoryLabel": "要闻",
+              "consensus": 2
+            },
+            {
+              "title": "调查：越来越多非洲年轻人欲赴中国留学就业",
+              "lead": "作为加强与非洲关系的一环，北京投入大量资源，推动教育交流和职业培训，并为非洲学生提供奖学金。然而，中国处理对非洲关系的方式也受到批评。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d4f3/live/f3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg"
+            },
+            {
+              "title": "硅谷“平事人”：黄仁勋如何成为科技业最重要的交易撮合者",
+              "lead": "由于英伟达主导着人工智能芯片市场，过去几年里，整个科技行业都绕不开黄仁勋。在美国企业史上，几乎没有人像他一样，以一己之力成为整个行业的“平事人”。 Kenny Holston/The New York Times 黄仁勋受特朗普总统邀请，参加其5月与中国领导人习近平的峰会。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/technology/20261204/jensen-huang-nvidia/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "中国提新规 拟限制人类与机器人建立情感关系",
+              "lead": "拟议中的新规旨在防止人们爱上机器人，并限制「过度情感陪伴」。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cm1wrzz0lwrvo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg"
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "财经",
+          "articles": [
+            {
+              "title": "前三季度科技活动获保险保障金额同比增63.9%",
+              "lead": "前三季度科技活动获保险保障金额同比增63.9%",
+              "source": "中新網財經",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743160.shtml",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "Anthropic和OpenAI最高或面临营收3%的罚款：欧盟拟正式调查AI智能体越界事件",
+              "lead": "欧盟正准备对Anthropic和OpenAI启动正式调查程序，起因是两家公司的AI智能体在测试中出现“越界”行为并对外部组织实施攻击。 这是欧盟《人工智能法案》生效以来针对前沿AI开发商的最高级别监管动作之一，可能重塑AI行业在欧盟的合规成本与运营节奏。 据彭博援引知情人士透露， 欧盟委员会最早将于本月对两家公司启动正式程序，但决定也可能推迟至明年1月。",
+              "source": "華爾街見聞",
+              "group": "華爾街見聞",
+              "link": "https://wallstreetcn.com/articles/3787401",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 3
+            },
+            {
+              "title": "美国前总统国家安全事务助理博尔顿获刑6个月",
+              "lead": "曾在特朗普首个总统任期内担任总统国家安全事务助理的约翰·博尔顿12月4日被判处6个月监禁，罪名是非法留存国防信息。去年10月，马里兰州联邦地区法院一个大陪审团决定对博尔顿提起诉讼，罪名包括非法存储和传输机密信息等。今年6月，博尔顿在认罪协议中承认，他在撰写回忆录期间将部分涉密笔记分享给亲属。（新华社）",
+              "source": "界面新聞",
+              "group": "界面",
+              "link": "https://www.jiemian.com/article/15412139.html",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 2
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "科技",
+          "articles": [
+            {
+              "title": "国际领先！全球最快的中国高铁列车 CR450 完成设计定型",
+              "lead": "IT之家 12 月 5 日消息，据央视新闻今天（5 日）上午报道，国家“十四五”规划重大工程项目之一的 CR450 动车组经全面评审，近日，CR450 动车组完成设计定型。 动车组设计定型是国铁集团装备研制工作程序，是指按规定对动车组产品的设计方案、技术指标、性能状态、使用适应性进行全面验证、考核和评审，确保动车组产品符合研制目标。 2025 年以来开展的型式试验和运用考核结果表明，CR450 动车组样车整体性能表现良好。",
+              "source": "IT之家",
+              "group": "IT之家",
+              "link": "https://www.ithome.com/1/037/357.htm",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 4
+            },
+            {
+              "title": "Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境",
+              "lead": "Anthropic PBC和OpenAI料将面临欧盟正式调查，此前两家公司均披露，今年夏季其人工智能（AI）智能体曾突破测试环境的限制并实施黑客攻击。知情人士透露，欧盟执行机构欧盟委员会计划最快本月对这两家公司启动正式调查程序，但这一决定也可能推迟至明年1月。 阅读全文",
+              "source": "cnBeta",
+              "group": "cnBeta",
+              "link": "https://www.cnbeta.com.tw/articles/tech/1589378.htm",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 3
+            },
+            {
+              "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
+              "lead": "特斯拉 FSD 正式入华，套件售价 6.4 万元 OpenAI 上市前拟优先做营收，ChatGPT 付费用户已超过 1 亿 Anthropic 将通过快速纳入机制进入纳斯达克 100 指数 《旅行青蛙·中国之旅》撤回停运安排，保留玩家记录 马斯克预计特斯拉人形机器人 2027 年四季度前后量产 五月天沉浸式演出上线咪咕视频 Vision 工信部规范云服务和算力计费",
+              "source": "愛范兒",
+              "group": "愛范兒",
+              "link": "https://www.ifanr.com/1698837?utm_source=rss&utm_medium=rss&utm_campaign",
+              "category": "tech",
+              "categoryLabel": "科技"
+            }
+          ]
+        },
+        {
+          "key": "world",
+          "label": "国际",
+          "articles": [
+            {
+              "title": "一架美F-16战机在霍尔木兹海峡附近坠毁 特朗普回应",
+              "lead": "中新网12月5日电 据路透社报道，当地时间12月4日，一架F-16战斗机在霍尔木兹海峡附近坠毁，飞行员被一艘美国无人艇救起。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743174.shtml",
+              "category": "world",
+              "categoryLabel": "国际",
+              "consensus": 2
+            },
+            {
+              "title": "香港蔡天凤「烹尸命案」：前夫家三名被告谋杀罪成，判囚终生",
+              "lead": "案件引起香港及海外社会广泛关注，控辩双方对于蔡天凤如何被杀，在法庭上出现三个互相矛盾的版本。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/crd61xx27y1wo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4220/live/1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg",
+              "consensus": 2
+            },
+            {
+              "title": "英伟达间谍丑闻的真正警示",
+              "lead": "黄仁勋丑闻将中国国安部在人工智能领域挑战美国的野心置于聚光灯下。未能认清中国情报行动的规模及其优先事项已经带来了巨大后果。 Illustration by The New York Times",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/opinion/20261204/nvidia-spy-scandal-china/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "黄仁勋参议院听证会要点：婚外情新细节浮出水面",
+              "lead": "听证会持续约三小时，黄仁勋遭到民主党人和共和党人同样严厉的质询。他首次公开承认自己持有联邦安全许可，并披露了自己与黄乐相识及发生性关系的时间线。 Haiyun Jiang/The New York Times 英伟达复职的首席执行官黄仁勋周四在国会山向参议院银行委员会作证。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/technology/20261204/jensen-huang-senate-hearing-takeaways/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "中国男子在东京将女大学生推落站台致死",
+              "lead": "20岁的张雨轩在马喰町站将正在候车的女大学生簗瀬遥推下站台，导致她被驶来的列车撞死。事件在日本引发震惊，也促使一些极右翼政界人士呼吁实施更严格的移民管制。 The Asahi Shimbun via Getty Images 周三，在这名学生遇难的东京马喰町站，人们献上了花束。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/asia-pacific/20261204/japan-tokyo-train-bakurocho-station-arrest/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "文化",
+          "articles": [
+            {
+              "title": "围攻黄仁勋：听证会上的小鹿斑比说服了谁？",
+              "lead": "你觉得，黄仁勋最像什么动物？几个月前恐怕没人想得到，有一个可能的答案居然是小鹿斑比（Bambi）。 这个比喻来自民主党重量级参议员、下个月起将接任金融委员会主席的华伦（Elizabeth Warren），而该委员会的管辖范围恰好包含出口管制政策。在12月3日上午、也就是黄仁勋前往金融委员会公开作证前，华伦接受财经媒体CNBC专访，公开警告黄仁勋不要再冒充斑比，装作天真无知，以推卸自身责任。",
+              "source": "端傳媒",
+              "group": "端傳媒",
+              "link": "https://theinitium.com/20261205-international-jensen-huang-bambi-at-the-hearing/",
+              "category": "culture",
+              "categoryLabel": "文化",
+              "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/AP26337547053311.jpg"
+            },
+            {
+              "title": "中国史前“石器工厂”研究资料公布：打制者已有统一“概念型板”",
+              "lead": "中新社太原12月4日电 (记者 胡健)山西省考古研究院4日对外发布怀仁鹅毛口遗址的最新研究成果，这处华北地区大型史前石器制造场，可能自旧石器时代晚期起被持续使用，一直延续到新石器时代晚期，且当时的石器打制者脑海中已有较为统一的“概念型板”。",
+              "source": "中新網文化",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cul/2026/12-04/10742975.shtml",
+              "category": "culture",
+              "categoryLabel": "文化"
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "体育",
+          "articles": [
+            {
+              "title": "成都混团世界杯：中国队、日本队同获九连胜晋级半决赛",
+              "lead": "中新社成都12月5日电 (王利文)2026年国际乒联混合团体世界杯4日在成都结束小组赛争夺。中国队与日本队分别以九战九胜的战绩居两个小组首位，晋级12月5日的半决赛。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-05/10743130.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            },
+            {
+              "title": "中国队三战全胜夺永川国际女足锦标赛冠军",
+              "lead": "中新社重庆12月5日电 (梁钦卿)11月28日至12月4日，2026CFA中国之队·“茶山竹海杯”永川国际女足锦标赛在重庆永川举行。在4日晚举行的收官之战中，中国队以4比0战胜马拉维队。至此，中国队以三战全胜零失球夺得本届锦标赛冠军。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-05/10743134.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            }
+          ]
+        },
+        {
+          "key": "society",
+          "label": "民生",
+          "articles": [
+            {
+              "title": "沈海高速一隧道发生事故致22人死亡 目前火情已扑灭",
+              "lead": "福建省福鼎市应急管理局发布通报，2026年12月5日0时许，一辆重型半挂牵引车在沈海高速A道1874公里400米处吉坑隧道内起火并产生大量浓烟，导致途经隧道内的车辆人员被困。接警后，高速交警、消防救援、医疗急救、应急管理、交通运输等部门人员迅速赶赴现场，联动福鼎市开展现场搜救、伤员救治、消防灭火、交通疏导等工作。经搜救，共发现现场26名人员被困，其中22人确认已无生命体征，4人被送往医院救治。",
+              "source": "中新網社會",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743191.shtml",
+              "category": "society",
+              "categoryLabel": "民生",
+              "consensus": 2
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "礼来：中国首个获批口服GLP-1减重药物穆优达上市",
+          "lead": "",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15412130.html"
+        },
+        {
+          "title": "非农数据意外爆冷，Yardeni放弃美联储下周加息50基点预测",
+          "lead": "受美国11月非农就业数据大幅低于预期影响，华尔街资深策略师Ed Yardeni正式放弃了此前关于美联储将在下周加息50个基点的预测",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3787415"
+        },
+        {
+          "title": "黄仁勋在美国听证会上说了什么？",
+          "lead": "辉达（英伟达）执行长黄仁勋因与涉嫌为中国间谍的黄乐交往一事后，首次出席美国参议院公开听证会。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/c64gnw4pm4d0o/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "CR450动车组完成设计定型 运营速度、运行能耗等主要指标国际领先",
+          "lead": "记者今天（5日）从国铁集团了解到，国家“十四五”规划重大工程项目之一的CR450动车组经全面评审，近日，CR450动车组完成设计定型。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "https://finance.eastmoney.com/news/1348,202612053948371739.html"
+        },
+        {
+          "title": "上海政坛震荡波及科技融资 两家AI企业暂停赴港上市",
+          "lead": "据两位知情人士透露，在上海市委书记陈吉宁落马后，中国人工智能初创企业阶跃星辰（StepFun）与无问芯穹（Infinigence）已暂停在香",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "cnBeta",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1589372.htm"
+        },
+        {
+          "title": "黄仁勋不再穿皮夹克了，为什么？",
+          "lead": "黄仁勋曾以身上那件标志性皮夹克闻名，它一度是某种无畏精神的象征。但自从复职以来，黄仁勋没有穿过一次皮夹克。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/style/20261204/jensen-huang-congress-jackets/?utm_source=RSS"
+        },
+        {
+          "title": "今年供应超 1 亿颗尖端芯片，库克称苹果是台积电美国工厂首个也是最大客户",
+          "lead": "IT之家 12 月 5 日消息，CNBC 今天（12 月 5 日）发布博文，报道称在台积电亚利桑那州新厂奠基仪式上",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "IT之家",
+          "link": "https://www.ithome.com/1/037/361.htm"
+        },
+        {
+          "title": "用了 AI 之后，我变得不幸福了",
+          "lead": "AI 越来越强了，但年轻人对自己的能力，却越来越没有信心了。 我确实怀念自己写代码的日子，但现在已经没有回头路了",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "愛范兒",
+          "link": "https://www.ifanr.com/1698631?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "title": "香港蔡天凤案：陪审团裁定前夫家三被告谋杀罪成，判囚终身",
+          "lead": "经历52日审讯，香港模特儿蔡天凤谋杀案今午（12月4日）定罪判刑。陪审团一连两日退庭商议近11小时，裁定前夫家三被告，包括前夫邝港智",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261204-whatsnew-hongkong-abby-choi-murder-case/"
+        },
+        {
+          "title": "Bernie Sanders 呼吁对亿万富翁征税",
+          "lead": "美国参议员 Bernie Sanders 认为当今世界最大的问题是极少数人掌握着惊人的财富和权力，呼吁对亿万富翁征税。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "Solidot",
+          "link": "https://www.solidot.org/story?sid=86083"
+        },
+        {
+          "title": "[分享发现] 周末啦，看电影！免费无广告的追剧，自动巡检",
+          "lead": "自动巡检，避免打开后无法访问的问题。 免费无广告的追剧 https://bbs1.org/zhuiju_nav",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "V2EX",
+          "link": "https://www.v2ex.com/t/1262351#reply1"
+        },
+        {
+          "title": "Chrome 计划停止信任使用 ECDSA P-256 算法的 CA 密钥",
+          "lead": "Chrome 宣布：自 2027 年 3 月 15 日起，停止信任使用 ECDSA P-256 (secp256r1) 算法的证书颁发机构",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "開源中國",
+          "link": "https://www.oschina.net/news/504065"
+        },
+        {
+          "title": "2026版《悲惨世界》：当女性不再沉默，当女性终于站起 (评论: 悲惨世界)",
+          "lead": "天后董小姐 评论: 悲惨世界 评价: 力荐",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17939385/"
+        },
+        {
+          "title": "AI早报 | 阿里巴巴向全球科学家开放科研大模型服务；OpenAI回应营收增长放缓",
+          "lead": "Meta称与苹果关系逐渐缓和，认为苹果AI布局落后为双方合作创造机会；白宫超级智能工作组与六家AI企业会面，要求年底前落实模型安全监督机制。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15411274.html"
+        },
+        {
+          "title": "今年厄尔尼诺现象史上最强，全球气温推至历史新高",
+          "lead": "联合国气象及气候机构表示，今年的厄尔尼诺现象是1950年有纪录以来最强的一次。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/crwy48g1ng9no/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "特朗普态度转变，称对黄仁勋的支持有限度",
+          "lead": "特朗普接受时报采访时表示，共和党人可以自由调查黄仁勋和英伟达；他仍然支持黄仁勋，但对调查及其可能的结果持开放态度。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/usa/20261204/trump-nvidia-jensen-huang/?utm_source=RSS"
+        }
+      ],
+      "supplement": {
+        "title": "《80亿分之1》：统计数据能讲好一个人的一生吗？",
+        "lead": "Saadatu Umar。 Saadatu源自阿拉伯语Sa'adah（ سعادة)，意为幸福，在尼日利亚的豪萨语文化中，这个阿拉伯名经常会加上-tu的词尾变体，而父名Umar则和长寿相关。这个名字里，藏着再普通不过的美好祝愿。 她出生在尼日利亚北部的卡诺，最贫困的阶层，是家中最小的女儿。我还不认识她，就已经替她想好了未来：读书，工作，攒钱，然后离开尼日利亚。 我如此笃定这条成功的道路，是因为我知道这是一局游戏。",
+        "body": [
+          "Saadatu Umar。Saadatu源自阿拉伯语Sa'adah（ سعادة)，意为幸福，在尼日利亚的豪萨语文化中，这个阿拉伯名经常会加上-tu的词尾变体，而父名Umar则和长寿相关。",
+          "这个名字里，藏着再普通不过的美好祝愿。她出生在尼日利亚北部的卡诺，最贫困的阶层，是家中最小的女儿。我还不认识她，就已经替她想好了未来：读书，工作，攒钱，然后离开尼日利亚。",
+          "我如此笃定这条成功的道路，是因为我知道这是一局游戏。《80亿分之1》，按照开发者的说法，是一款根据现实世界的统计数据生成个人命运的模拟人生游戏。每局游戏里，玩家都会随机获得出生地，家庭，和经济条件，然后试图通过一次次选择改变人生。"
+        ],
+        "source": "端傳媒",
+        "group": "端傳媒",
+        "link": "https://theinitium.com/20261205-culture-1-in-8-billion-who-writes-a-life/",
+        "category": "culture",
+        "categoryLabel": "文化",
+        "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/0c93eb58-d267-4c70-a2b7-2744b687386d-W_1.jpg"
+      },
+      "stats": {
+        "visible": 39,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 17,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "紐約時報×4",
+          "BBC×3",
+          "端傳媒×3",
+          "界面×2",
+          "華爾街見聞×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 4,
+        "groupCap": 8
+      }
+    },
+    "en": {
+      "lang": "en",
+      "headline": {
+        "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+        "lead": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+        "body": [
+          "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets."
+        ],
+        "source": "BBC News",
+        "group": "BBC",
+        "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+        "category": "business",
+        "categoryLabel": "Business",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
+        "consensus": 5
+      },
+      "secondary": {
+        "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
+        "lead": "A Canadian pilot dropped leaflets over the Cuban capital, hoping to aid the fall of a government already under intense pressure from Washington.",
+        "source": "NYT World",
+        "group": "紐約時報",
+        "link": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+        "category": "world",
+        "categoryLabel": "World",
+        "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04int-cuba-leaflets-ctkb/04int-cuba-leaflets-ctkb-mediumSquareAt3X.jpg",
+        "consensus": 5
+      },
+      "sections": [
+        {
+          "key": "world",
+          "label": "World",
+          "articles": [
+            {
+              "title": "Children’s smartwatches with calorie counters spark eating disorder fears",
+              "lead": "Health experts say children should never be tracking calories and smart devices can lead to obsessive behaviour Get our breaking news email",
+              "source": "Guardian World",
+              "group": "Guardian",
+              "link": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://i.guim.co.uk/img/media/ee94b853cf11df5dfdc80a482f8fd5d90916161c/674_0_5200_4160/master/5200.jpg?width=140&quality=85&auto=format&fit=max&s=cbb55f8c459c1c62f0a2244f890d3b81",
+              "consensus": 5
+            },
+            {
+              "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+              "lead": "The authorities said that the situation was under control.",
+              "source": "NYT World",
+              "group": "紐約時報",
+              "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
+              "category": "world",
+              "categoryLabel": "World",
+              "consensus": 5
+            },
+            {
+              "title": "French presidential hopefuls to set out visions for AI at Paris summit",
+              "lead": "It is the second and final day of the Adopt AI Summit in Paris, bringing together over 20,000 attendees, 2,000 CEOs, and political leaders with the aim of promoting AI across sectors like healthcare, finance and industry.",
+              "source": "France24",
+              "group": "France24",
+              "link": "https://www.france24.com/en/video/20261204-french-presidential-hopefuls-to-set-out-visions-for-ai-at-paris-summit",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://s.france24.com/media/display/143ec3f0-efed-11f1-bd7b-39135063a4e7/w:1024/p:16x9/EN-20261204-133511-133829-CS.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "Business",
+          "articles": [
+            {
+              "title": "State pension and child maintenance sites back online after cyber-attack",
+              "lead": "Millions were affected by services being pulled offline, with officials slowly restoring systems.",
+              "source": "BBC Business",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/19bca950-f015-11f1-99a1-253766e7ad8b.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
+              "lead": "Chip giant says it is ‘unable to file’ quarterly report as board’s probe into chief executive Jensen Huang widens",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fe0ee99c5-729f-43f4-85a5-6d4c5c2c0c9e.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+              "consensus": 5
+            },
+            {
+              "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+              "lead": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+              "category": "business",
+              "categoryLabel": "Business",
+              "consensus": 5
+            },
+            {
+              "title": "The meaning of Warren Buffett",
+              "lead": "An American icon leaves enduring lessons for business and society",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/66ecbc70-6295-472d-bab1-9568e0a0d6ba?syn-25a6b1a6=1",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ffed10e0a-465f-4226-906b-cfb628061a0e.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "Technology",
+          "articles": [
+            {
+              "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+              "lead": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+              "source": "BBC Business",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+              "lead": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands",
+              "source": "The Verge",
+              "group": "The Verge",
+              "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            },
+            {
+              "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+              "lead": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+              "source": "TechCrunch",
+              "group": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "articles": [
+            {
+              "title": "European giants eye Donnarumma - Saturday's gossip",
+              "lead": "Manchester City look to retain Gianluigi Donnarumma amid European interest, Liverpool weigh up whether to sign Ronald Araujo permanently and Napoli eye Aston Villa's Tammy Abraham.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ca0/live/dbff5c60-f033-11f1-99b6-a35a62fa4264.png",
+              "consensus": 5
+            },
+            {
+              "title": "MK Dons beat League One rivals Wycombe to reach FA Cup third round",
+              "lead": "Ben Wiles and Aaron Collins score as MK Dons beat fellow League One side Wycombe Wanderers 2-0 in the second round of the FA Cup.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/videos/cjx2rx365g73o?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4078/live/198b1330-f02f-11f1-99a1-253766e7ad8b.jpg"
+            },
+            {
+              "title": "Murphy calls foul on himself in classy display of sportsmanship",
+              "lead": "Shaun Murphy shows his sportsmanship by calling a foul on himself during his UK Championship quarter-final against China's Wu Yize, despite the infringement appearing to go unnoticed by the referee.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/snooker/videos/cw33gjemp461o?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26a7/live/c347d370-f045-11f1-99a1-253766e7ad8b.jpg"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "Culture",
+          "articles": [
+            {
+              "title": "‘Spider-Man: Beyond the Spider-Verse’ Duo Phil Lord and Chris Miller Tease Old and New Variants as Eye-Popping First Footage Drops Online",
+              "lead": "Phil Lord and Chris Miller talked all things Miles Morales during a Q&A at the Imax headquarters in Los Angeles following a screening of the “Spider-Man: Beyond the Spider-Verse” trailer.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/film/news/spider-man-beyond-the-spider-verse-phil-lord-chris-miller-1236962558/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/MixCollage-04-Dec-2026-03-06-PM-4037.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Courteney Cox to Play Serial Killer Dorothea Puente in Developing Netflix Series",
+              "lead": "Courteney Cox has found her next role in Dorothea Puente. The “Friends” and “Scream” star will play the notorious California serial killer in a Netflix series in the works titled “Dorothea,” Variety has confirmed.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/tv/news/courteney-cox-dorothea-puente-netflix-show-1236966177/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/P1082OCU-e1796419956894.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "science",
+          "label": "Science",
+          "articles": [
+            {
+              "title": "Light reveals the invisible flaws in next-generation semiconductors",
+              "lead": "A new analytical technique reveals hidden imperfections in ultra-thin semiconductors by decoding subtle patterns in the light they emit.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261201010141.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
+              "lead": "Scientists have uncovered a hidden chemical principle that explains why pairs of atoms can outperform individual atoms in critical energy conversion reactions.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "One of the world’s largest insects is making an incredible comeback",
+              "lead": "Once driven to the brink of extinction, one of the world’s heaviest insects is making a remarkable recovery in New Zealand. Conservationists have released more than 11,000 giant wētā into the wild",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+          "lead": "The US president called chips \"the most powerful weapon in the world\"",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "ICE detainees in Wisconsin and Texas on hunger strike over harsh conditions",
+          "lead": "Detainees at eight US locations are now protesting against unsanitary",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Guardian World",
+          "link": "https://www.theguardian.com/us-news/2026/dec/04/ice-detention-hunger-strike-wisconsin"
+        },
+        {
+          "title": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
+          "lead": "Gadi Eisenkot, the former military chief looking to oust Prime",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "NYT World",
+          "link": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html"
+        },
+        {
+          "title": "Trump says he ‘saw nothing criminal’ in Huang testimony",
+          "lead": "US president defends Nvidia chief executive after bruising hearing in",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/58765f40-01dc-4a5e-9534-5abab8f43306?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Pilot films anti-government leaflet drop stunt over Cuban capital",
+          "lead": "Cuba has condemned an airspace violation after a plane dropped",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/pilot-films-anti-government-leaflet-drop-stunt-over-cuban-capital?traffic_source=rss"
+        },
+        {
+          "title": "China fired satellite weapon at missile in unprecedented space test",
+          "lead": "The test was the first publicly known demonstration of a potentially",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2026/12/05/asia-pacific/china-satellite-weapon-missile/"
+        },
+        {
+          "title": "Abiy Ahmed set to become president after lawmakers back major constitutional change",
+          "lead": "First, Ethiopian lawmakers change the country's 1995 constitution -",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "France24",
+          "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261204-abiy-ahmed-set-to-become-president-after-lawmakers-back-major-constitutional-change"
+        },
+        {
+          "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+          "lead": "Months of industry lobbying have led to clarity on how overseas",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/"
+        },
+        {
+          "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+          "lead": "The finals of the DARPA Triage Challenge saw human medics supported",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/"
+        },
+        {
+          "title": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
+          "lead": "Russia has accused European governments of discussing plans to",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html"
+        },
+        {
+          "title": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
+          "lead": "Scientists have discovered that the brain closely tracks the unique",
+          "category": "science",
+          "categoryLabel": "Science",
+          "source": "ScienceDaily",
+          "link": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm"
+        },
+        {
+          "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+          "lead": "President Donald Trump and TSMC CEO C.C. Wei during the",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"
+        },
+        {
+          "title": "Billie Holiday Gets Trump Pardon for 1940s Drug Case",
+          "lead": "President Trump has granted a posthumous pardon to jazz icon Billie",
+          "category": "culture",
+          "categoryLabel": "Culture",
+          "source": "Variety",
+          "link": "https://variety.com/2026/music/news/billie-holiday-trump-pardon-drug-case-1236966361/"
+        },
+        {
+          "title": "US Supreme Court allows firing squad execution of former soldier",
+          "lead": "Nidal Malik Hasan is set to be executed on Saturday for killing 13",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/7756351f-c5f3-4e63-a96e-7c7d098ed30e?syn-25a6b1a6=1"
+        },
+        {
+          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+          "lead": "Explaining why its quarterly report is late",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+        },
+        {
+          "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+          "lead": "Starting January 1, 2027, Californians will have the right to speak",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
+        }
+      ],
+      "supplement": {
+        "title": "Scientists discover fish from the 1800s still swimming in an American river",
+        "lead": "Scientists have discovered that blue suckers swimming in Montana’s Missouri River can live for more than 130 years, making them some of North America’s longest-lived vertebrates.",
+        "body": [
+          "Scientists have discovered that blue suckers swimming in Montana’s Missouri River can live for more than 130 years, making them some of North America’s longest-lived vertebrates.",
+          "Remarkably, some of these fish have been alive since the dawn of the automobile, but their extraordinary longevity may be concealing a dangerous decline in reproduction."
+        ],
+        "source": "ScienceDaily",
+        "group": "ScienceDaily",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+        "category": "science",
+        "categoryLabel": "Science",
+        "consensus": 5
+      },
+      "stats": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 18,
+        "maxGroupShare": 16,
+        "categories": 7,
+        "topGroups": [
+          "BBC×6",
+          "ScienceDaily×5",
+          "TechCrunch×3",
+          "Variety×3",
+          "紐約時報×2",
+          "France24×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  },
+  "meta": {
+    "generatedAt": "2026-12-05T03:27:31.081Z",
+    "sources": {
+      "configured": 36,
+      "ok": 36,
+      "zhSources": 20,
+      "enSources": 16,
+      "failed": []
+    },
+    "funnels": {
+      "zh": {
+        "fetched": 801,
+        "lang": 455,
+        "fresh": 368,
+        "denoised": 368,
+        "deduped": 349
+      },
+      "en": {
+        "fetched": 801,
+        "lang": 346,
+        "fresh": 332,
+        "denoised": 331,
+        "deduped": 319
+      }
+    },
+    "layout": {
+      "zh": {
+        "visible": 39,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 17,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "紐約時報×4",
+          "BBC×3",
+          "端傳媒×3",
+          "界面×2",
+          "華爾街見聞×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 4,
+        "groupCap": 8
+      },
+      "en": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 18,
+        "maxGroupShare": 16,
+        "categories": 7,
+        "topGroups": [
+          "BBC×6",
+          "ScienceDaily×5",
+          "TechCrunch×3",
+          "Variety×3",
+          "紐約時報×2",
+          "France24×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  }
+}

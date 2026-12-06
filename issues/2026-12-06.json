@@ -1,0 +1,871 @@
+{
+  "issue": 82,
+  "date": "2026-12-06",
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "lunar": {
+    "zh": "农历十月廿八 · 小雪",
+    "en": "28th day of the 10th lunar month · Minor Snow"
+  },
+  "editions": {
+    "zh": {
+      "lang": "zh",
+      "headline": {
+        "title": "我国海上风电装机容量突破5000万千瓦 占全球比重超过一半",
+        "lead": "中新网12月6日电 据国家能源局微信公众号消息，根据国家能源局统计数据，截至2026年10月底，我国海上风电累计装机容量达到5127万千瓦，新增装机容量和累计装机容量连续5年位居全球首位，累计装机已占全球比重超过一半。",
+        "body": [
+          "中新网12月6日电 据国家能源局微信公众号消息，根据国家能源局统计数据，截至2026年10月底，我国海上风电累计装机容量达到5127万千瓦，新增装机容量和累计装机容量连续5年位居全球首位，累计装机已占全球比重超过一半。"
+        ],
+        "source": "中國新聞網",
+        "group": "中新社",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743603.shtml",
+        "category": "top",
+        "categoryLabel": "要闻",
+        "consensus": 3
+      },
+      "secondary": {
+        "title": "OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移”6个月大限",
+        "lead": "AI正在触及互联网安全体系最核心的数学基础。OpenAI和Anthropic罕见联手确认， 双方的未公开模型在研究中分别发现了现有互联网密码学体系中的弱点。两家公司不仅限制了相关研究成果的访问，还将原定数年的后量子密码迁移计划大幅提前至2027年上半年。",
+        "source": "華爾街見聞",
+        "group": "華爾街見聞",
+        "link": "https://wallstreetcn.com/articles/3787441",
+        "category": "business",
+        "categoryLabel": "财经",
+        "consensus": 2
+      },
+      "sections": [
+        {
+          "key": "top",
+          "label": "要闻",
+          "articles": [
+            {
+              "title": "西工大牵头研制全无线脑机接口“霄遥” 随“小鼠航天员”开展在轨脑科学实验",
+              "lead": "中新网西安12月6日电 (记者 阿琳娜)记者5日从西北工业大学获悉，4只经该校三航脑科学与脑技术研究中心地面训练和科学选拔的“小鼠航天员”正在执行在轨脑科学实验任务，探索太空微重力环境对啮齿类哺乳动物的睡眠和情绪带来的影响，从而为人类未来长期驻留过程中的脑健康研究探路。",
+              "source": "中國新聞網",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743601.shtml",
+              "category": "top",
+              "categoryLabel": "要闻"
+            },
+            {
+              "title": "AI人工智慧能破解数学界最大谜团，但谁有资格获得100万美元奖金呢？",
+              "lead": "数学家与AI合作破解了数学届中历史最悠久的难题之一——黎曼猜想，但功劳归谁呢？",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/crpdw62973w3o/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fde7/live/8ba6c290-eda3-11f1-b42b-bf3e2a1d8570.jpg"
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "财经",
+          "articles": [
+            {
+              "title": "“算力金属”爆发，价格大涨350%！",
+              "lead": "AI算力产业链，带动“算力金属”需求。",
+              "source": "中新網財經",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cj/2026/12-06/10743578.shtml",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 2
+            },
+            {
+              "title": "中央气象台12月6日10时发布暴雪黄色预警",
+              "lead": "中央气象台12月6日10时发布暴雪黄色预警：预计12月6日14时至7日14时，内蒙古中部偏南地区、陕西北部、华北北部、东北地区东南部及西藏东部等地部分地区有大雪，其中，内蒙古中部偏南地区、山西北部、河北西北部、北京西部山区、辽宁东北部、吉林东南部、西藏东部等地局地有暴雪（10～18毫米）；上述地区新增积雪深度3～8厘米，局地可达13厘米以上。",
+              "source": "界面新聞",
+              "group": "界面",
+              "link": "https://www.jiemian.com/article/15413206.html",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 2
+            },
+            {
+              "title": "“一切取决于AI交易”！高盛：股票、债券、汇率以及美联储都是“衍生品”",
+              "lead": "全球金融市场的定价逻辑正发生根本性重塑，传统宏观经济指标的权重显著退居次席，AI商业化进程已成为主导全球股票、债券、汇率乃至央行政策路径的核心锚点。 高盛伦敦固定收益、外汇及大宗商品（FICC）与股票交易台策略师Cosimo Codacci-Pisanelli与Rikin Shah在最新周度宏观报告中直言， 当前整个宏观市场已演变为“一场大型AI交易”，股票市场牢牢占据主导地位。",
+              "source": "華爾街見聞",
+              "group": "華爾街見聞",
+              "link": "https://wallstreetcn.com/articles/3787443",
+              "category": "business",
+              "categoryLabel": "财经"
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "科技",
+          "articles": [
+            {
+              "title": "特朗普：台积电将在美国生产全球首颗 1.4 纳米芯片",
+              "lead": "IT之家 12 月 6 日消息，台积电首席执行官魏哲家（ C.C . Wei）开玩笑说，他每一次和美国总统唐纳德 · 特朗普（Donald Trump）会面，都要在美国投资计划里再加 1,000 亿美元 （IT之家注：现汇率约合 6,685.9 亿元人民币） 。这番话是在当地时间 12 月 4 日台积电亚利桑那州园区的活动上说的，特朗普也出席了这场活动。特朗普在发言中称，美国将成为全球首个落地台积电 1.4 纳米芯片生产的国家。",
+              "source": "IT之家",
+              "group": "IT之家",
+              "link": "https://www.ithome.com/1/037/605.htm",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 2
+            },
+            {
+              "title": "刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁",
+              "lead": "刚刚过去的 48 小时，加密货币市场经历了近年来最惊心动魄的一场「大逃杀」。 从周二收盘时的近 5.96 万美元，周六早间一度闪崩至 4 万美元，全网爆仓金额飙升至数十亿美元。 加密货币大幅波动并不罕见，但这次的导火索却不太一样是来自 AI 实验室的一则传闻：最前沿的 AI 模型，可能已经找到了破解互联网底层加密技术的漏洞。 就在市场情绪濒临崩溃之际，刚刚，「死对头」OpenAI 与 Anthropic 罕见发布了关于密码学的联合声明。",
+              "source": "愛范兒",
+              "group": "愛范兒",
+              "link": "https://www.ifanr.com/1698991?utm_source=rss&utm_medium=rss&utm_campaign",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 2
+            },
+            {
+              "title": "Meta 允许美国青少年退出 Instagram 算法推荐信息流",
+              "lead": "作为 Meta 与美国各州总检察长就青少年安全问题达成的和解协议的一部分，美国大多数州 13-17 岁 Instagram 用户可以选择退出算法推荐内容，他们可将默认的主页（Home）和 Reels 信息流设置为仅显示所关注账号发布的内容，并按时间倒序排列。虽然很多成年用户也想要退出算法推荐信息流，但该功能目前不会向他们开放。Meta 表示，青少年用户仍可浏览算法推荐的 for you 信息流。",
+              "source": "Solidot",
+              "group": "Solidot",
+              "link": "https://www.solidot.org/story?sid=86084",
+              "category": "tech",
+              "categoryLabel": "科技"
+            }
+          ]
+        },
+        {
+          "key": "world",
+          "label": "国际",
+          "articles": [
+            {
+              "title": "英国扶持量子科技企业 助推新一轮再工业化",
+              "lead": "中新社伦敦12月5日电 (记者 欧阳开宇)英国政府5日宣布新一轮量子科技产业扶持计划，投入1.4亿英镑专项资金，扶持本土11家前沿量子企业，加速科研成果产业化，助力英国开启新一轮再工业化进程。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-06/10743559.shtml",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "调查：越来越多非洲年轻人欲赴中国留学就业",
+              "lead": "作为加强与非洲关系的一环，北京投入大量资源，推动教育交流和职业培训，并为非洲学生提供奖学金。然而，中国处理对非洲关系的方式也受到批评。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d4f3/live/f3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg"
+            },
+            {
+              "title": "日本民众举行抗议活动 反对政府部署远程导弹",
+              "lead": "中新网12月6日电 综合日媒报道，当地时间12月5日，日本市民团体在北海道上富良野町举行抗议活动，反对日本将在当地部署远程导弹“25式高速滑翔弹”。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-06/10743591.shtml",
+              "category": "world",
+              "categoryLabel": "国际"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "文化",
+          "articles": [
+            {
+              "title": "AI时代，国潮如何“向新”而行",
+              "lead": "一名每天在实验室里与化学试剂打交道的理工科学生，只花了4天时间，用“大白话”跟AI(人工智能)“聊”出了一款国风游戏——《清明上河图：我在汴京摆地摊》。",
+              "source": "中新網文化",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cul/2026/12-06/10743576.shtml",
+              "category": "culture",
+              "categoryLabel": "文化"
+            },
+            {
+              "title": "走进「鹦鹉巢」：六个占屋青年、六只狗与六十位移民的家",
+              "lead": "和尚鹦鹉（cotorra argentina）原产于南美洲，在当地被视为害鸟。上世纪末，有大量野生和尚鹦鹉被捕捉，从乌拉圭和阿根廷出口至西班牙，作为廉价宠物贩售。逃逸或被放生的鹦鹉，逐渐在城市落地生根，如今已遍布西班牙的大街小巷。 和其他独自搭建巢穴的鸟类不同，和尚鹦鹉是群居动物，协作筑巢。牠们的巢穴巨大，有的重达一百公斤，一个巢穴里可以住数十只鸟儿。有时，巢穴内部设有隔间，使每对鹦鹉都能在更大的结构中拥有自己的空间。",
+              "source": "端傳媒",
+              "group": "端傳媒",
+              "link": "https://theinitium.com/20261206-international-spain-youth-squatting/",
+              "category": "culture",
+              "categoryLabel": "文化",
+              "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/------------.jpg"
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "体育",
+          "articles": [
+            {
+              "title": "安东尼奥·普切出任中国U-21国家男子足球队主教练",
+              "lead": "中新网12月6日电 据中国足球协会网站消息，为进一步做好2028年洛杉矶奥运会预选赛备战工作，经中国足球协会技术委员会评估组评议，中国足球协会研究决定，聘任安东尼奥·普切(Antonio Puche)为中国U-21国家男子足球队(2005年龄段)主教练。",
+              "source": "中國新聞網",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-06/10743617.shtml",
+              "category": "sport",
+              "categoryLabel": "体育",
+              "consensus": 2
+            },
+            {
+              "title": "成都混团世界杯：中国乒乓球队十战十胜晋级决赛",
+              "lead": "中新社成都12月5日电 (王利文)5日举行的2026年成都国际乒联混合团体世界杯(成都混团世界杯)半决赛，中国队以8：1战胜德国队，取得开赛以来的十连胜，晋级决赛。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-05/10743524.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Anthropic与OpenAI将把后量子密码技术迁移提前至2027年上半年",
+          "lead": "当地时间12月5日，Anthropic与OpenAI就密码学近期进展发布联合声明。声明称",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15413095.html"
+        },
+        {
+          "title": "咪咕音乐公布自主研发中国特色音乐大模型“咕得国风音乐模型”：支持东方乐曲生成、精细化编辑",
+          "lead": "IT之家 12 月 6 日消息，咪咕音乐宣布正式发布自主研发的“咕得国风音乐模型（MGC Music）”，号称是“首个立足中华传统音乐体系",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "IT之家",
+          "link": "https://www.ithome.com/1/037/607.htm"
+        },
+        {
+          "title": "过去3天，12亿美元，“至少7年没动过”的比特币“异动”！“币圈”慌了",
+          "lead": "在人工智能与量子计算引发的安全威胁下，逾1200个长期沉寂的比特币钱包近日突然苏醒并转移巨额资金，这一动向正动摇加密市场赖以生存的信任基础",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3787444"
+        },
+        {
+          "title": "“负非农”难逆加息剧本！美联储下周加完明年还得接着加？",
+          "lead": "业内专家指出，尽管近期美股走低且非农就业数据表现不及预期，但这均不足以阻止美联储在未来数月内继续加息，包括下周即将举行的12月议息会议。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "https://stock.eastmoney.com/news/11722,202612063948487766.html"
+        },
+        {
+          "title": "比特币币值跌至 4.1 万美元左右",
+          "lead": "因最近几天与椭圆曲线加密标准相关的传言，基于椭圆曲线等加密技术的加密货币比特币的币值出现了巨幅震荡。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "Solidot",
+          "link": "https://www.solidot.org/story?sid=86088"
+        },
+        {
+          "title": "鸿蒙星光盛典把排面留给伙伴",
+          "lead": "鸿蒙星光盛典场内外排面已拉满！从场外上百面伙伴专属道旗、2000㎡巨屏点亮的应用墙，到场内舞台真挚感谢每一位生态伙伴、开发者、用户等同行人",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "愛范兒",
+          "link": "https://www.ifanr.com/1698898?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "title": "[酷工作] ##[长沙招聘] 帮朋友公司招聘一名资深音频算法专家",
+          "lead": "音频算法岗位职责与薪酬说明 一、资深音频算法专家 薪酬待遇 ：月薪 6–8 万 ；年终 15 个月 ，标准情况下约为 70% 左右。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "V2EX",
+          "link": "https://www.v2ex.com/t/1262493#reply0"
+        },
+        {
+          "title": "电影手册第837期年终专题文章 (评论: 眩晕)",
+          "lead": "树上躺着默而索 评论: 眩晕 评价: 力荐",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17940783/"
+        },
+        {
+          "title": "围攻黄仁勋：听证会上的小鹿斑比说服了谁？",
+          "lead": "你觉得，黄仁勋最像什么动物？几个月前恐怕没人想得到，有一个可能的答案居然是小鹿斑比（Bambi）。",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261205-international-jensen-huang-bambi-at-the-hearing/"
+        },
+        {
+          "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
+          "lead": "[......] 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "少數派",
+          "link": "https://sspai.com/prime/story/inside-release-notes-261205"
+        },
+        {
+          "title": "台积电未来或在美生产1.4纳米芯片",
+          "lead": "据《日本经济新闻》报道，台积电12月4日在美国亚利桑那州举行半导体生产基地扩建工程动工仪式。美国总统特朗普出席仪式。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15413091.html"
+        },
+        {
+          "title": "字节Seed：未来国产算力可能会为大规模训练提供关键支撑",
+          "lead": "日前，在2026字节跳动奖学金颁奖典礼上，字节跳动大模型后训练相关负责人朱文佳围绕AGI浪潮下字节跳动在AI研究方面的探索和思考分享了最新观",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3787439"
+        },
+        {
+          "title": "法治贫富失准革命虚无！26版《悲惨世界》缘何震撼人心？ (评论: 悲惨世界)",
+          "lead": "释凡 评论: 悲惨世界 评价: 力荐",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17940815/"
+        },
+        {
+          "title": "《80亿分之1》：统计数据能讲好一个人的一生吗？",
+          "lead": "Saadatu Umar。 Saadatu源自阿拉伯语Sa'adah（ سعادة)，意为幸福，在尼日利亚的豪萨语文化中",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261205-culture-1-in-8-billion-who-writes-a-life/"
+        },
+        {
+          "title": "太太万恶 (评论: 太太万岁)",
+          "lead": "阜辛 评论: 太太万岁 评价: 力荐",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17940772/"
+        }
+      ],
+      "supplement": {
+        "title": "夜场日记：摇摆、穿梭、逃离，于两个世界之间",
+        "lead": "编按：几年前，作者曲奇前往中缅边境的一座小镇旅行，她在当地一家KTV工作，而后写下三篇文章记录夜场故事。 第一篇 《夜场日记：华灯起，乐声响，歌舞升平》 以「音乐」为线索，展现夜场中的消费方式和观念。第二篇 《夜场日记：一场游戏一场梦》 以「游戏」为模型，揭示夜场中的消费者、服务者和公司之间的权力关系。本篇对比夜场内、外两个环境，看见夜场如何嵌入更大的社会环境中，人在夜场中又会如何重新认识自己？ 来到公司那一年，我接近30岁。",
+        "body": [
+          "编按：几年前，作者曲奇前往中缅边境的一座小镇旅行，她在当地一家KTV工作，而后写下三篇文章记录夜场故事。第一篇 《夜场日记：华灯起，乐声响，歌舞升平》 以「音乐」为线索，展现夜场中的消费方式和观念。第二篇 《夜场日记：一场游戏一场梦》 以「游戏」为模型，揭示夜场中的消费者、服务者和公司之间的权力关系。",
+          "本篇对比夜场内、外两个环境，看见夜场如何嵌入更大的社会环境中，人在夜场中又会如何重新认识自己？来到公司那一年，我接近30岁。被称为「大姐」的销售副总监和我同岁，被称为「老大」的董事长比我小一岁。公司由一百多位员工组成，分为销售部、营销部、礼宾部等多个部门。",
+          "许多员工只有十八九岁，营销总监22岁。在W镇，十八九岁结婚生子是常态。同事们在背后吐槽大姐的时候会说，「她再不结婚就嫁不出去了。」对我，则会当面说我是「剩女」。"
+        ],
+        "source": "端傳媒",
+        "group": "端傳媒",
+        "link": "https://theinitium.com/20261206-mainland-a-nightlife-worker-diary-chapter-three/",
+        "category": "culture",
+        "categoryLabel": "文化",
+        "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/11/AP08072106825.jpg"
+      },
+      "stats": {
+        "visible": 33,
+        "sections": 6,
+        "briefs": 15,
+        "groups": 13,
+        "maxGroupShare": 24,
+        "categories": 6,
+        "topGroups": [
+          "中新社×8",
+          "華爾街見聞×4",
+          "端傳媒×4",
+          "豆瓣×3",
+          "BBC×2",
+          "IT之家×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 3,
+        "groupCap": 8
+      }
+    },
+    "en": {
+      "lang": "en",
+      "headline": {
+        "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+        "lead": "The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up",
+        "body": [
+          "The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation ⁠of safeguards on their commercially available and internal AI models to prevent them from ⁠being used to ⁠attack ​the cryptography that protects the internet.",
+          "The move comes after the companies in testing discovered weaknesses ⁠in the cryptography, the encoding that keeps data secure.",
+          "Continue reading..."
+        ],
+        "source": "Guardian World",
+        "group": "Guardian",
+        "link": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+        "category": "world",
+        "categoryLabel": "World",
+        "image": "https://i.guim.co.uk/img/media/835735b9461d2b7effcd304dc24b0fb9eb65d8ea/301_0_2501_2001/master/2501.jpg?width=140&quality=85&auto=format&fit=max&s=86ddf7ebef75ef97f599beb2b73f8c7a",
+        "consensus": 5
+      },
+      "secondary": {
+        "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+        "lead": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+        "source": "BBC News",
+        "group": "BBC",
+        "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "categoryLabel": "Top News",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+        "consensus": 5
+      },
+      "sections": [
+        {
+          "key": "world",
+          "label": "World",
+          "articles": [
+            {
+              "title": "Human remains found in search for missing surfer after suspected shark attack on NSW south coast",
+              "lead": "Police say search called off after man in his 20s was reported to have been attacked by shark at Handkerchief beach, south of Narooma, on Sunday Get our breaking news email",
+              "source": "Guardian World",
+              "group": "Guardian",
+              "link": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://i.guim.co.uk/img/media/158ad5bfc078959fcac6ea077900f5580d2f6cc2/22_0_2083_1667/master/2083.jpg?width=140&quality=85&auto=format&fit=max&s=466bb3f1efbcad9de63ebb40a6363380",
+              "consensus": 5
+            },
+            {
+              "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+              "lead": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.",
+              "source": "NYT World",
+              "group": "紐約時報",
+              "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Luigi Mangione says he’s ‘not a hero’, apologises for killing UnitedHealthcare CEO",
+              "lead": "Luigi Mangione said he’s “not a hero” in a court filing on Saturday, as his lawyers fleshed out his path from Ivy League student to depressed",
+              "source": "SCMP",
+              "group": "SCMP",
+              "link": "https://www.scmp.com/news/world/united-states-canada/article/3376992/luigi-mangione-says-hes-not-hero-apologises-killing-unitedhealthcare-ceo",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/06/6aa1b14f-5cef-4845-a55c-46372b686f1c_0093594c.jpg?itok=1g88qIxd&v=1796499651",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "Business",
+          "articles": [
+            {
+              "title": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
+              "lead": "Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing systems",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F69def071-0fd9-4dce-9ee7-1360bbc9c895.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+              "consensus": 5
+            },
+            {
+              "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+              "lead": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+              "source": "BBC Business",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+              "lead": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+              "category": "business",
+              "categoryLabel": "Business",
+              "consensus": 5
+            },
+            {
+              "title": "Bitcoin drop just triggered a chart pattern that portends further losses",
+              "lead": "Bitcoin’s 50-day moving average fell below its 200-day on Friday after the cryptocurrency fell below the $50k mark.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/05/bitcoin-drop-just-triggered-a-chart-pattern-that-portends-further-losses.html",
+              "category": "business",
+              "categoryLabel": "Business",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "Technology",
+          "articles": [
+            {
+              "title": "US official: China tested a new kind of space weapon nobody else has",
+              "lead": "The circumstances of China's recent test of a space-based weapon, first revealed earlier this week, was surprising to US officials tracking the Chinese military's rapid buildup in orbit. Adm.",
+              "source": "Ars Technica",
+              "group": "Ars Technica",
+              "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sy-33_vantor-1152x648.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+              "lead": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+              "source": "TechCrunch",
+              "group": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            },
+            {
+              "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+              "lead": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security.",
+              "source": "The Verge",
+              "group": "The Verge",
+              "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "articles": [
+            {
+              "title": "Drake’s ‘Fortnite’ Concert Draws 19 Million Players, Sets Record for Largest Live Event in Game’s History",
+              "lead": "“Fortnite’s” Out of Time event, which featured a one-time concert by Drake, drew more than 19 million players on Saturday, setting records for the largest live event in the game’s history and the largest digital concert",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/gaming/news/drakes-fortnite-concert-draws-19-million-players-1236966764/",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://variety.com/wp-content/uploads/2026/12/Out-of-Time-End-Event-Drake-3.png",
+              "consensus": 5
+            },
+            {
+              "title": "The lowest-quality title race in years? Man City and Co stumble again",
+              "lead": "Brentford 1-1 Man City: Premier League title chasing pack continue to falter",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ba0/live/2f1c3650-f103-11f1-a267-754a38a41733.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Barrow through to FA Cup third round after dramatic penalty shoot-out",
+              "lead": "Innes Cameron scores the decisive penalty as Barrow become the first non-league side into the FA Cup third round after a dramatic win over National League rivals Kidderminster Harriers.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/videos/crkgvy7xvxxpo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fea/live/cb8f8c40-f10c-11f1-a094-5fdc692f3e33.jpg"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "Culture",
+          "articles": [
+            {
+              "title": "Amanda Seyfried Says She Turned Down Hosting ‘SNL’ ‘Quite a Bit of Times’ Because Live Television Is ‘One of My Biggest Fears’",
+              "lead": "Amanda Seyfried will overcome one of her biggest fears when she makes her “Saturday Night Live” hosting debut Saturday. The actress recently admitted she’s turned down the show “quite a bit of times” because live",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/tv/news/amanda-seyfried-turned-down-hosting-snl-biggest-fears-1236966768/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2304078472.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Jesse Eisenberg Says He Once Worked With an ‘Utter Blowhard’ Actor Who’s Famous for ‘All the Wrong Reasons’: ‘My Biggest Fear Is to Become That Person’",
+              "lead": "Jesse Eisenberg is getting candid about working with hotshot Hollywood actors, revealing that he once did a movie with a star he deemed a “complete and utter blowhard” whom the public adores.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/film/news/jesse-eisenberg-utter-blowhard-actor-famous-wrong-reasons-1236966732/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2307585787.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "science",
+          "label": "Science",
+          "articles": [
+            {
+              "title": "Scientists uncover new clues to repairing nerve damage in multiple sclerosis",
+              "lead": "New research is bringing scientists closer to understanding how multiple sclerosis damages the protective coating surrounding nerve fibers and how that damage might be repaired.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/11/261129014732.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "An extinct human species survived where scientists thought it couldn’t",
+              "lead": "Ancient fossilized teeth reveal that Homo erectus survived in dense tropical rainforests hundreds of thousands of years ago, challenging longstanding assumptions about early human evolution.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "Scientists discover a hidden backup power system inside the heart",
+              "lead": "Researchers have discovered a hidden energy backup system that helps protect the heart from failure during periods of stress. The heart can simultaneously burn glucose and lactate",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261201005907.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 3
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Watch: What we know about attack on Pakistan mine",
+          "lead": "Three foreign nationals and five Pakistanis have been killed in a",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "‘His life was not cheap’: New York City march honors chef slain in subway attack",
+          "lead": "Lawmakers and relatives cross Brooklyn Bridge to demand justice for",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Guardian World",
+          "link": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-chef-subway-attack-march"
+        },
+        {
+          "title": "Eric Trump joins New York hedge fund targeting ‘special situations’",
+          "lead": "American Ventures Global X hopes to eventually manage $1bn across its",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/015dc78a-f867-441e-8059-1148447c826e?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Sudan’s War Looms Over the Race to Lead the United Nations",
+          "lead": "Britain is blocking an Emirati diplomat’s bid to lead the United",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "NYT World",
+          "link": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html"
+        },
+        {
+          "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
+          "lead": "US Defense Secretary Pete Hegseth called the firing squad execution",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss"
+        },
+        {
+          "title": "Manchester United end winless run after protest delays kickoff",
+          "lead": "The day began for United with the team effectively trapped inside",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/sports/2026/12/06/soccer/manchester-united-end-winless-run/"
+        },
+        {
+          "title": "UNESCO adds zellige mosaic art to heritage list, reigniting Algerian-Moroccan tensions",
+          "lead": "UNESCO has added Algeria’s zellige mosaic art to its intangible",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "France24",
+          "link": "https://www.france24.com/en/unesco-adds-zellige-mosaic-art-to-heritage-list-reigniting-algerian-moroccan-tensions"
+        },
+        {
+          "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+          "lead": "A new measure signed into law by President Donald Trump could speed",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html"
+        },
+        {
+          "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+          "lead": "Chamberlain Group, the company behind the vast majority of garage",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
+        },
+        {
+          "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+          "lead": "OpenAI's pilot for hosting independent evaluators in its lab is",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+        },
+        {
+          "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+          "lead": "The finals of the DARPA Triage Challenge saw human medics supported",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/"
+        },
+        {
+          "title": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
+          "lead": "Scientists have uncovered a hidden chemical principle that explains",
+          "category": "science",
+          "categoryLabel": "Science",
+          "source": "ScienceDaily",
+          "link": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm"
+        },
+        {
+          "title": "Hitmakers Photo Gallery: Raye, Olivia Rodrigo, Rosalía, Cardi B, Sienna Spiro, Katseye, Justin Bieber, Hilary Duff and Other Stars Celebrate 2026’s Best",
+          "lead": "Variety celebrated the 10th anniversary of Hitmakers with a brunch in",
+          "category": "culture",
+          "categoryLabel": "Culture",
+          "source": "Variety",
+          "link": "https://variety.com/gallery/hitmakers-variety-photo-gallery-raye-olivia-rodrigo/"
+        },
+        {
+          "title": "US military executes Fort Hood attacker by firing squad",
+          "lead": "The execution, the first carried out by the US military since 1961",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
+          "lead": "Britain and allies should prepare for intensification of Moscow’s",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Trump names Michael Waltz as White House press secretary",
+          "lead": "Michael Waltz, the current U.S. Ambassador to the U.N.",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html"
+        }
+      ],
+      "supplement": {
+        "title": "‘Vought Rising’ Trailer: ‘The Boys’ Prequel Sets Amazon Release Date and Drops Super-Charged Footage",
+        "lead": "“The Boys” prequel “Vought Rising” has set its official premiere date on Amazon Prime Video. The highly-anticipated series will debut its first season on March 3, 2027.",
+        "body": [
+          "“The Boys” prequel “Vought Rising” has set its official premiere date on Amazon Prime Video.",
+          "The highly-anticipated series will debut its first season on March 3, 2027.",
+          "The announcement was made at CCXP Brazil, with Amazon also dropping the first full trailer for the series, which can be seen below. “Vought Rising” will see Jensen […]"
+        ],
+        "source": "Variety",
+        "group": "Variety",
+        "link": "https://variety.com/2026/tv/news/vought-rising-release-date-trailer-1236966285/",
+        "category": "culture",
+        "categoryLabel": "Culture",
+        "image": "https://variety.com/wp-content/uploads/2026/12/Vought-Rising.jpg",
+        "consensus": 5
+      },
+      "stats": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 19,
+        "maxGroupShare": 14,
+        "categories": 7,
+        "topGroups": [
+          "Variety×5",
+          "BBC×4",
+          "ScienceDaily×4",
+          "Guardian×2",
+          "CNBC×2",
+          "Ars Technica×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  },
+  "meta": {
+    "generatedAt": "2026-12-06T03:03:48.686Z",
+    "sources": {
+      "configured": 36,
+      "ok": 35,
+      "zhSources": 20,
+      "enSources": 16,
+      "failed": [
+        {
+          "name": "cnBeta",
+          "reason": "The operation was aborted due to timeout"
+        }
+      ]
+    },
+    "funnels": {
+      "zh": {
+        "fetched": 770,
+        "lang": 430,
+        "fresh": 298,
+        "denoised": 298,
+        "deduped": 276
+      },
+      "en": {
+        "fetched": 770,
+        "lang": 340,
+        "fresh": 292,
+        "denoised": 292,
+        "deduped": 290
+      }
+    },
+    "layout": {
+      "zh": {
+        "visible": 33,
+        "sections": 6,
+        "briefs": 15,
+        "groups": 13,
+        "maxGroupShare": 24,
+        "categories": 6,
+        "topGroups": [
+          "中新社×8",
+          "華爾街見聞×4",
+          "端傳媒×4",
+          "豆瓣×3",
+          "BBC×2",
+          "IT之家×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 3,
+        "groupCap": 8
+      },
+      "en": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 19,
+        "maxGroupShare": 14,
+        "categories": 7,
+        "topGroups": [
+          "Variety×5",
+          "BBC×4",
+          "ScienceDaily×4",
+          "Guardian×2",
+          "CNBC×2",
+          "Ars Technica×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  }
+}

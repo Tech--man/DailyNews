@@ -1,0 +1,71 @@
+{
+  "generatedAt": "2026-12-06T03:03:48.686Z",
+  "sources": {
+    "configured": 36,
+    "ok": 35,
+    "zhSources": 20,
+    "enSources": 16,
+    "failed": [
+      {
+        "name": "cnBeta",
+        "reason": "The operation was aborted due to timeout"
+      }
+    ]
+  },
+  "funnels": {
+    "zh": {
+      "fetched": 770,
+      "lang": 430,
+      "fresh": 298,
+      "denoised": 298,
+      "deduped": 276
+    },
+    "en": {
+      "fetched": 770,
+      "lang": 340,
+      "fresh": 292,
+      "denoised": 292,
+      "deduped": 290
+    }
+  },
+  "layout": {
+    "zh": {
+      "visible": 33,
+      "sections": 6,
+      "briefs": 15,
+      "groups": 13,
+      "maxGroupShare": 24,
+      "categories": 6,
+      "topGroups": [
+        "中新社×8",
+        "華爾街見聞×4",
+        "端傳媒×4",
+        "豆瓣×3",
+        "BBC×2",
+        "IT之家×2"
+      ],
+      "headlineTier": "consensus+lead",
+      "headlineConsensus": 3,
+      "groupCap": 8
+    },
+    "en": {
+      "visible": 37,
+      "sections": 6,
+      "briefs": 16,
+      "groups": 19,
+      "maxGroupShare": 14,
+      "categories": 7,
+      "topGroups": [
+        "Variety×5",
+        "BBC×4",
+        "ScienceDaily×4",
+        "Guardian×2",
+        "CNBC×2",
+        "Ars Technica×2"
+      ],
+      "headlineTier": "consensus+lead",
+      "headlineConsensus": 5,
+      "groupCap": 7
+    }
+  }
+}

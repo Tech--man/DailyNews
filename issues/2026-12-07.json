@@ -1,0 +1,915 @@
+{
+  "issue": 83,
+  "date": "2026-12-07",
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "lunar": {
+    "zh": "农历十月廿九 · 大雪",
+    "en": "29th day of the 10th lunar month · Major Snow"
+  },
+  "editions": {
+    "zh": {
+      "lang": "zh",
+      "headline": {
+        "title": "速度滑冰世界杯荷兰海伦芬站：中国队1金1银2铜收官",
+        "lead": "中新社北京12月7日电 国际滑联官网消息，2026-2027赛季速度滑冰世界杯荷兰海伦芬站于当地时间6日收官。中国选手廉子文和高亭宇当日在男子500米比赛中分获银牌和铜牌，两人连续三站世界杯分站赛均有奖牌入账。加上米兰冬奥会冠军宁忠岩此前拿到的两枚奖牌，中国队以1金1银2铜结束本站赛事。",
+        "body": [
+          "中新社北京12月7日电 国际滑联官网消息，2026-2027赛季速度滑冰世界杯荷兰海伦芬站于当地时间6日收官。",
+          "中国选手廉子文和高亭宇当日在男子500米比赛中分获银牌和铜牌，两人连续三站世界杯分站赛均有奖牌入账。",
+          "加上米兰冬奥会冠军宁忠岩此前拿到的两枚奖牌，中国队以1金1银2铜结束本站赛事。"
+        ],
+        "source": "中國新聞網",
+        "group": "中新社",
+        "link": "https://www.chinanews.com.cn/ty/2026/12-07/10743999.shtml",
+        "category": "top",
+        "categoryLabel": "要闻"
+      },
+      "secondary": {
+        "title": "华裔厨师在纽约地铁被殴打致死：目前我们所知的",
+        "lead": "这位42岁的中国移民在下班回家途中遭到三名青少年袭击后不治身亡。检方称迄今未发现有证据表明事件是出于反亚裔偏见，警方表示此案目前未作为仇恨犯罪进行调查。 Ryan Murphy/Getty Images 示威者声援42岁的餐馆员工梁杰财（英文名杰基）。据警方称，他在地铁遇袭后于周五去世。",
+        "source": "紐約時報中文",
+        "group": "紐約時報",
+        "link": "https://cn.nytimes.com/usa/20261207/brooklyn-subway-attack-what-we-know/?utm_source=RSS",
+        "category": "world",
+        "categoryLabel": "国际"
+      },
+      "sections": [
+        {
+          "key": "top",
+          "label": "要闻",
+          "articles": [
+            {
+              "title": "教育部部署做好2027届全国普通高校毕业生就业工作",
+              "lead": "中新网12月7日电 据教育部网站消息，日前，教育部印发《关于做好2027届全国普通高校毕业生就业工作的通知》(以下简称《通知》)，部署各地各高校深入贯彻落实党中央、国务院决策部署要求，坚持扩容量与提质量并重，一体推进拓渠道、优服务、强帮困、促适配等重点任务，全力做好2027届高校毕业生就业工作。",
+              "source": "中國新聞網",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/edu/2026/12-07/10744026.shtml",
+              "category": "top",
+              "categoryLabel": "要闻"
+            },
+            {
+              "title": "中国公民必须向共产党报告一切吗？",
+              "lead": "习近平任内，中国强化安全机构，并颁布了两部要求公民配合情报部门的法律：《国家情报法》以及《反间谍法》。但这些法律并不意味着所有中国公民都会自动成为情报线人。 Greg Baker/Agence France-Presse — Getty Images 在中国领导人习近平执政期间，通过了两部要求中国公民配合情报部门工作人员工作的法律。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/china/20261207/nvidia-congress-communist-party-china/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "日本独自用餐的艺术 为何值得一个人细细品味？",
+              "lead": "日本独自用餐的文化「一人样」正流行：从一兰拉面隔间到寿司吧台，独自用餐不再尴尬反而是种享受。此外，随著单人家庭攀升，餐厅逐渐成拥抱独处的乐园。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/c6j9m8xl782yo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0386/live/334c4570-f145-11f1-99a1-253766e7ad8b.jpg"
+            },
+            {
+              "title": "政策底已明确 情绪与资金如何回应？关注两场重要会议",
+              "lead": "11 月下旬以来，稳市政策密集落地，市场在缩量调整之后出现反弹，12月是否延续成为市场关注重点。 券商12月策略观点普遍认为 政策底已经确立 ，情绪与资金面正在修复，跨年行情的条件初步具备，分歧则集中在幅度与节奏。配置上，科技成长成为共识，红利资产未被放弃，选股标准从股息率转向分红可持续性；时间点上，12月的验证窗口也相对明确，年底政治局会议与中央经济工作会议定调，月内美联储议息会议确认利率路径。 政策底已明确，情绪与资金如何回应？",
+              "source": "東方財富",
+              "group": "東方財富",
+              "link": "https://stock.eastmoney.com/news/11215,202612073948697044.html",
+              "category": "top",
+              "categoryLabel": "要闻"
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "财经",
+          "articles": [
+            {
+              "title": "A股周一开盘：超4400只个股飘绿，三大指数集体低开",
+              "lead": "A股周一开盘：超4400只个股飘绿，三大指数集体低开；通信设备、半导体下跌，贵金属上涨",
+              "source": "中新網財經",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cj/2026/12-07/10744008.shtml",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "张朝阳谈AI短剧：就是电子榨菜，看多了也有点烦",
+              "lead": "在2026搜狐视频关注流国风盛典上，搜狐创始人、董事局主席兼首席执行官张朝阳接受采访时谈及了AI短剧对真人影视剧的冲击。他表示，AI短剧火爆和参与的人数有关系，AI降低了制作门槛，平台可以从十几万人里面选出有创意、有故事的剧，几十万人里的聪明人肯定比几百人里的聪明人要多。 张朝阳表示，AI短剧制作是更大范围的市场选择，特别能够抓住人的爽点。“就是多巴胺、电子榨菜，看多了也有点烦。”",
+              "source": "界面新聞",
+              "group": "界面",
+              "link": "https://www.jiemian.com/article/15415384.html",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 2
+            },
+            {
+              "title": "美联储议息周市场最大悬念：明年究竟加息多少？降不降息？",
+              "lead": "随着市场步入美联储年内最后一个议息周，债券投资者对美国利率走势的 分歧达到了2023年以来的最高水平 ，这反映出人们对美联储能否在不破坏经济的前提下抑制通胀的疑虑正在加剧。 交易员目前普遍预计，美联储在周三加息25个基点已几无悬念——这将是凯文·沃什自5月出任美联储主席以来的第二次加息。",
+              "source": "東方財富",
+              "group": "東方財富",
+              "link": "https://futures.eastmoney.com/news/11233,202612073948681664.html",
+              "category": "business",
+              "categoryLabel": "财经"
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "科技",
+          "articles": [
+            {
+              "title": "参展装备超 3000 件！第十六届中国国际航空航天博览会在广东珠海开幕",
+              "lead": "IT之家 12 月 7 日消息，据央视新闻报道，第十六届中国国际航空航天博览会（中国航展）12 月 7 日上午在广东珠海开幕。 本届航展以“一展三区”的全新面貌登场，构建起全域联动的展示新格局。 吸引了来自近 50 个国家和地区的 1100 余家企业参加 ，参展装备超 3000 件。 此外， 一系列专业会议论坛、主题演出、发布活动也将同期登场 。",
+              "source": "IT之家",
+              "group": "IT之家",
+              "link": "https://www.ithome.com/1/037/879.htm",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 2
+            },
+            {
+              "title": "任天堂与索尼影视满意《塞尔达传说》电影 2027年4月上映",
+              "lead": "一份近期的行业报告称，任天堂和索尼影视娱乐对即将上映的《塞尔达传说》改编电影感到满意。报告认为，这部电影有望成为史上最出色的游戏改编作品之一。 阅读全文",
+              "source": "cnBeta",
+              "group": "cnBeta",
+              "link": "https://www.cnbeta.com.tw/articles/movie/1589614.htm",
+              "category": "tech",
+              "categoryLabel": "科技"
+            },
+            {
+              "title": "Linux 5.x 系列内核终止支持",
+              "lead": "稳定版内核维护者 Greg Kroah-Hartman 宣布释出了 Linux 5.x 系列长期支持内核的最后两个版本 5.15.227 和 5.10.276。Linux 5.x 系列于 2019 年 3 月释出，该系列的最后两个长期支持版本 Linux 5.10 LTS 于 2020 年 12 月释出，引入了 ARMv8.5 内存标记扩展、SM2 数字签名算法、ISO 15765-2:2016 CAN 传输协议",
+              "source": "Solidot",
+              "group": "Solidot",
+              "link": "https://www.solidot.org/story?sid=86089",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 2
+            }
+          ]
+        },
+        {
+          "key": "world",
+          "label": "国际",
+          "articles": [
+            {
+              "title": "华人厨师于纽约地铁遇袭身亡，特朗普发声",
+              "lead": "中新网12月7日电 综合报道，近日，华人厨师在纽约地铁遇袭身亡事件引发广泛关注，美国总统特朗普当地时间6日发文称，联邦政府可帮助纽约市根除犯罪。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-07/10744031.shtml",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "CIA局长大致证实黄乐与中国情报部门的联系",
+              "lead": "拉特克利夫描述了多个情报机构追踪黄乐以及中国获取芯片的行动，称拥有相关安全权限的黄仁勋有义务报告两人的关系。他还表示，此事曝光并引发关注和讨论对美国有益。 Kenny Holston/The New York Times 中央情报局局长约翰·拉特克利夫。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/usa/20261207/ratcliffe-cia-alice-huang-chinese-intelligence/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "「星球大战」：太空竞赛若演变成军备竞赛，对人类意味著什么？",
+              "lead": "美国、中国、俄罗斯和印度都曾从地面发射导弹，摧毁本国老化或已停用的卫星，完成破坏性动能反卫星试验。另外九个国家也正在研发类似的「反太空」系统，包括伊朗、朝鲜及韩国。如今，美国声称美中两国均已在太空部署武器，能够直接从太空发射反卫星导弹。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cq98xk4y9dpro/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bff0/live/3e047350-efee-11f1-99b6-a35a62fa4264.png"
+            },
+            {
+              "title": "中国人如何如何看待黄仁勋遭严厉质询：同情与关切",
+              "lead": "黄仁勋在中国广受欢迎。一些中国评论人士表示，国会议员对黄仁勋严厉质询证明美国对中国以及任何华裔人士抱有极端敌意，还有一些人邀请他来中国工作。 Haiyun Jiang/The New York Times 周四，黄仁勋在国会山参议院银行委员会听证会上作证后。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/china/20261207/sympathy-china-huang-congress/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "文化",
+          "articles": [
+            {
+              "title": "第八届海南岛国际电影节在三亚开幕",
+              "lead": "中新社三亚12月7日电 (记者 张茜翼)第八届海南岛国际电影节6日晚在三亚开幕，本届电影节的主题为“海生万象 影领未来”。",
+              "source": "中新網文化",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cul/2026/12-07/10743952.shtml",
+              "category": "culture",
+              "categoryLabel": "文化"
+            },
+            {
+              "title": "东京推人落轨案：边缘人、沉默的官媒与无可避免的撕裂",
+              "lead": "一、朋友圈子里的边缘人 看到新闻的时候，李鹏第一反应是不敢相信，自己认识的人竟然出现在日本的命案中。日本当地时间11月30日傍晚，年仅19岁的日本女大学生簗濑遥在马喰町的站台候车时，被人从身后推下站台，遭进站列车撞击身亡，嫌犯20岁的中国籍男子张雨轩当场被逮捕。张雨轩在事发前两个月才抵达日本，在东京一所语言学校留学。 在张雨轩来日本留学前，李鹏和张雨轩在国内见过两面。",
+              "source": "端傳媒",
+              "group": "端傳媒",
+              "link": "https://theinitium.com/20261207-mainland-japan-tokyo-station-fatal-pushing-incident/",
+              "category": "culture",
+              "categoryLabel": "文化",
+              "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/AP26337296671534.jpg"
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "体育",
+          "articles": [
+            {
+              "title": "2026-2027赛季中国女子冰球职业联赛齐齐哈尔站开幕",
+              "lead": "中新网齐齐哈尔12月7日电(记者 王妮娜)2026-2027赛季中国女子冰球职业联赛齐齐哈尔站开幕式5日在齐齐哈尔市冬季运动项目中心冰球馆举行，当晚进行了两场比赛。",
+              "source": "中國新聞網",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-07/10744056.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            },
+            {
+              "title": "国乒11战全胜收获混团世界杯四连冠",
+              "lead": "中新社成都12月6日电 (王利文)6日晚举行的2026年成都国际乒联混合团体世界杯决赛，中国队8:1战胜日本队，以11战全胜实现混团世界杯四连冠。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-07/10743953.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            }
+          ]
+        },
+        {
+          "key": "society",
+          "label": "民生",
+          "articles": [
+            {
+              "title": "中央气象台：中东部有大范围雨雪和强降温天气 江南东部等地有大雾天气",
+              "lead": "中新网12月7日电 据中央气象台网站消息，昨日，西北地区、华北、东北地区、内蒙古等地部分地区出现较强降雪，江苏、安徽、湖北等地出现大到暴雨，局地大暴雨，伴有强对流天气。预计7日至8日，强冷空气继续影响中东部地区，带来大范围大风降温天气；西北、华北南部、黄淮、东北等地部分地区有明显降雪天气，南方多降雨，局地伴有短时强降水、雷暴大风或冰雹等强对流天气；需关注大风降温雨雪对交通、人体健康、城市运行、能源保供等方面的影响，防范局地次生灾害。",
+              "source": "中新網社會",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/sh/2026/12-07/10743989.shtml",
+              "category": "society",
+              "categoryLabel": "民生"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "黄仁勋对中美科技战的“无知”是天真还是故意视而不见",
+          "lead": "黄仁勋在听证会上称自己现在才意识到英伟达是一家卷入地缘政治的公司，这难以令人信服。对于硅谷精英来说",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/usa/20261207/jensen-huang-china-blind-spot/?utm_source=RSS"
+        },
+        {
+          "title": "黄仁勋遭参议院严厉质询 美国科技巨头的考验或才刚开始",
+          "lead": "从靠拢特朗普到面对民主党即将掌控国会的政治新局，美国科技巨头正重新审视自身策略，准备应对可能接踵而来的国会质询与调查。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/cqr7g3dxy3kyo/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "科创50ETF汇添富(588870)标的指数震荡，半导体设备需求持续强劲",
+          "lead": "12月7日，三大指数集体下跌，上证科创板50成份指数震荡。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15415463.html"
+        },
+        {
+          "title": "身高 2.05 米，全球最高全尺寸双足人形机器人“鸿鹄贰号”发布",
+          "lead": "IT之家 12 月 7 日消息，成都人形机器人创新中心（以下简称创新中心）今日宣布推出面向工业、工程级的全尺寸人形机器人 —— 鸿鹄贰号 。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "IT之家",
+          "link": "https://www.ithome.com/1/037/853.htm"
+        },
+        {
+          "title": "英国商业大臣认为专门规范人工智能的新法律出台不应过于仓促",
+          "lead": "英国商业大臣乔纳森·雷诺兹日前表示，英国不应仓促出台一部专门规范人工智能的新法律。他认为，若因此失去接触国外最前沿人工智能模型的机会",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "cnBeta",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1589604.htm"
+        },
+        {
+          "title": "ESA 寻求启动自己的载人航天计划",
+          "lead": "ESA 将于 12 月 15 日在罗马召集 23 个成员国的政府部长，寻求批准启动欧洲自主载人航天计划的早期工作。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "Solidot",
+          "link": "https://www.solidot.org/story?sid=86091"
+        },
+        {
+          "title": "体量直逼 ET7！全新 ET5T 越级归来，旅行车正在成为主流",
+          "lead": "还是有很多人喜欢小一点的车。 11 月下旬的用户活动上，蔚来创始人李斌用这句话，解释了为什么 ET5 轿车与 EC6 在明年没有改款计划。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "愛范兒",
+          "link": "https://www.ifanr.com/1699139?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "title": "12月7日投资日历 | 第十六届中国国际航空航天博览会举办",
+          "lead": "（1）12月7日有2230亿元隔夜逆回购、5000亿元3个月期买断式逆回购到期。 （2）国家卫生健康委于12月7日15时在委机关2号楼新闻发",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "https://finance.eastmoney.com/news/11848,202612073948668249.html"
+        },
+        {
+          "title": "[分享创造] 借助 Gemini 把自己构思很久的一部科幻现实主义小说落地了",
+          "lead": "用两个 Gemini Pro 账号，有一说一，新模型 Neon 真不错。断断续续写了半个多月，发布到豆瓣上了，可以直接看完整内容",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "V2EX",
+          "link": "https://www.v2ex.com/t/1262695#reply0"
+        },
+        {
+          "title": "《峡湾》：制度化冷漠与孩童视角的缺失，权力介入家庭后儿童保护的边界 (评论: 峡湾)",
+          "lead": "齐马不很蓝 评论: 峡湾 评价: 推荐",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17942590/"
+        },
+        {
+          "title": "夜场日记：摇摆、穿梭、逃离，于两个世界之间",
+          "lead": "编按：几年前，作者曲奇前往中缅边境的一座小镇旅行，她在当地一家KTV工作，而后写下三篇文章记录夜场故事。",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261206-mainland-a-nightlife-worker-diary-chapter-three/"
+        },
+        {
+          "title": "OpenAI与Anthropic表示，其研究发现促使美国发布加密技术警告",
+          "lead": "这两家公司表示，他们发现了安全系统中的漏洞，并已将此情况揭露给美国国家安全局。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/cr5y14z96pgeo/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "欧美深耕多年的深海机器人赛道，中国公司想借AI换条路走",
+          "lead": "随着AI进入水下作业场景，中国企业开始探索海洋通用机器人这一技术路线。在这一领域，世航智能创始人陈晓博认为",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15410368.html"
+        },
+        {
+          "title": "A股热点前瞻丨字节Seed明确国产卡训练路线；国家航天局发布重复使用火箭标准体系",
+          "lead": "①摩尔线程2万卡点亮，国产算力供给迈上新台阶； ②国家航天局发布重复使用火箭标准体系， 商业航天 加速规范化；",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "https://finance.eastmoney.com/news/11822,202612073948675777.html"
+        },
+        {
+          "title": "比起悬浮的剧本，唐嫣跌入东非大裂谷的演技才是劝退的根本 (评论: 此刻的生活)",
+          "lead": "叮咚叮咚 评论: 此刻的生活 评价: 较差",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17942587/"
+        },
+        {
+          "title": "华裔厨师在纽约地铁遭殴打后身亡 数千民众游行悼念",
+          "lead": "纽约数千人5日走上街头，悼念遇袭身亡的华裔厨师梁杰财（Liang Jiecai；音译），并要求当局为其伸张正义、遏制暴力行为。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/c6j9m8d9gmk0o/trad?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "supplement": {
+        "title": "走进「鹦鹉巢」：六个占屋青年、六只狗与六十位移民的家",
+        "lead": "和尚鹦鹉（cotorra argentina）原产于南美洲，在当地被视为害鸟。上世纪末，有大量野生和尚鹦鹉被捕捉，从乌拉圭和阿根廷出口至西班牙，作为廉价宠物贩售。逃逸或被放生的鹦鹉，逐渐在城市落地生根，如今已遍布西班牙的大街小巷。 和其他独自搭建巢穴的鸟类不同，和尚鹦鹉是群居动物，协作筑巢。牠们的巢穴巨大，有的重达一百公斤，一个巢穴里可以住数十只鸟儿。有时，巢穴内部设有隔间，使每对鹦鹉都能在更大的结构中拥有自己的空间。",
+        "body": [
+          "和尚鹦鹉（cotorra argentina）原产于南美洲，在当地被视为害鸟。上世纪末，有大量野生和尚鹦鹉被捕捉，从乌拉圭和阿根廷出口至西班牙，作为廉价宠物贩售。逃逸或被放生的鹦鹉，逐渐在城市落地生根，如今已遍布西班牙的大街小巷。和其他独自搭建巢穴的鸟类不同，和尚鹦鹉是群居动物，协作筑巢。牠们的巢穴巨大，有的重达一百公斤，一个巢穴里可以住数十只鸟儿。有时，巢穴内部设有隔间，使每对鹦鹉都能在更大的结构中拥有自己的空间。这个占屋空间就叫「鹦鹉巢」，大门边画著一副巨型绿色和尚鹦鹉墙绘，可爱的鹦鹉张着嘴，仿佛在叽哩呱啦的说话。",
+          "这儿原本是一个废弃纺织厂，有三层，大概一千平方米。2008年金融危机后，西班牙大型商业银行 BBVA 出于地产投资的目的，买下这座工厂，但任其荒废。直到2022年，鹦鹉巢的朋友们占领了这个空间，一点一点改造了它。鹦鹉巢现在住著六位伙伴。曾经是厂房的一楼，如今被改造成各种空间：共享免费衣橱、音乐排练室、机械工作坊，还有一个像模像样的舞台。这个区域会出借给没有自己空间的其他团体，让他们开会或者办活动。二楼是曾经的工厂办公室，现在是常住成员的家。",
+          "一进门是餐厅和厨房，吊顶被凿出一个一个的大洞——是自行拉电线、布置电路的痕迹。然后是客厅，靠墙有两个摆满桌游的电视柜，电视上是暂停了的游戏界面，两个手柄散落在茶几上，电视对面是一圈十人坐的沙发，上面躺著五只大狗，一只小狗。「要继续对抗大地产持有者和压迫人的富人，是我们让这个地方重新有了生气。」占屋者之一 Laura 告诉我。然而，自占屋第一年开始，鹦鹉巢的伙伴便面临业主 BBVA 银行的起诉与驱逐威胁。去年，BBVA 将工厂出售给了一家投资公司，新业主再次开启驱逐程序。今年九月，鹦鹉巢的伙伴收到了执行驱逐的确切日期，订在十月初。"
+        ],
+        "source": "端傳媒",
+        "group": "端傳媒",
+        "link": "https://theinitium.com/20261206-international-spain-youth-squatting/",
+        "category": "culture",
+        "categoryLabel": "文化",
+        "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/------------.jpg"
+      },
+      "stats": {
+        "visible": 38,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 15,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "紐約時報×4",
+          "東方財富×4",
+          "端傳媒×3",
+          "BBC中文×3",
+          "BBC×2"
+        ],
+        "headlineTier": "lead",
+        "headlineConsensus": 1,
+        "groupCap": 8
+      }
+    },
+    "en": {
+      "lang": "en",
+      "headline": {
+        "title": "Gambian president wins third term in tight election",
+        "lead": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
+        "body": [
+          "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show."
+        ],
+        "source": "BBC News",
+        "group": "BBC",
+        "link": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "categoryLabel": "World",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f076/live/6c6ddc00-f19b-11f1-83d1-754153def42c.jpg",
+        "consensus": 5
+      },
+      "secondary": {
+        "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+        "lead": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.",
+        "source": "NYT World",
+        "group": "紐約時報",
+        "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+        "category": "world",
+        "categoryLabel": "World",
+        "image": "https://static01.nyt.com/images/2026/12/01/multimedia/06int-eisenkot-ledeall/06int-eisenkot-ledeall-mediumSquareAt3X-v2.jpg",
+        "consensus": 5
+      },
+      "sections": [
+        {
+          "key": "world",
+          "label": "World",
+          "articles": [
+            {
+              "title": "I See Buildings Fall Like Lightning named best British independent film",
+              "lead": "Winning film takes home five prizes at British independent film awards as top contender Elsinore and its star, Andrew Scott, miss out The social realist drama I See Buildings Fall Like Lightning has been named the best",
+              "source": "Guardian World",
+              "group": "Guardian",
+              "link": "https://www.theguardian.com/film/2026/dec/06/i-see-buildings-fall-like-lightning-named-best-british-independent-film",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://i.guim.co.uk/img/media/ec2b31c7696df50efa90c299a97ee95622eb06cd/643_57_2357_1886/master/2357.jpg?width=140&quality=85&auto=format&fit=max&s=461a85aa7aea3f3b22ca6df5e57a7701",
+              "consensus": 5
+            },
+            {
+              "title": "Eisenkot still has work to do before he can become prime minister.",
+              "lead": "",
+              "source": "NYT World",
+              "group": "紐約時報",
+              "link": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/eisenkot-still-has-work-to-do-before-he-can-become-prime-minister",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://static01.nyt.com/images/2026/12/02/multimedia/00israel-blog-process-vwbm/00israel-blog-process-vwbm-mediumSquareAt3X.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Pro-reunification opposition tops Northern Cyprus parliamentary election",
+              "lead": "Northern Cyprus’s pro-reunification opposition won Sunday’s parliamentary election, near-complete results showed, boosting prospects for renewed talks with Greek Cypriots.",
+              "source": "France24",
+              "group": "France24",
+              "link": "https://www.france24.com/en/europe/20261207-pro-reunification-opposition-tops-northern-cyprus-parliamentary-election",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://s.france24.com/media/display/fd310832-f1d4-11f1-8986-6f4f4903fd92/w:1024/p:16x9/aa577967b42db19629f973cfb27a21d1878f7467.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "Business",
+          "articles": [
+            {
+              "title": "Israel’s Eisenkot says he can form government",
+              "lead": "Former military chief’s plan to be put to Knesset vote in a move that could herald end of Benjamin Netanyahu’s long tenure",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fc0b4299f-4383-4b4b-9e25-7ef5b26897a1.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+              "consensus": 5
+            },
+            {
+              "title": "Israel's Eisenkot says he has formed a new government for parliament approval",
+              "lead": "Eisenkot's language suggested the new government would rely in part on the outside support of Arab-led parties, a risky move after three years of wars.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/06/israels-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval.html",
+              "category": "business",
+              "categoryLabel": "Business",
+              "consensus": 5
+            },
+            {
+              "title": "Wall Street's new 23-hour-a-day trading kicks off in Asia",
+              "lead": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
+              "source": "BBC Business",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f6e/live/6cc57340-f1da-11f1-ba81-03201ef9990f.jpg",
+              "consensus": 2
+            },
+            {
+              "title": "How Poland caught up with Japan and Britain",
+              "lead": "Economic liberalisation has underpinned the nation’s quiet ascent",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/246093b5-dd81-4a2b-ad96-4284ddbbb29e?syn-25a6b1a6=1",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F204db73a-34f0-45b0-a584-b3cbcf6579d6.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "Technology",
+          "articles": [
+            {
+              "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+              "lead": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+              "source": "TechCrunch",
+              "group": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 3
+            },
+            {
+              "title": "YouTube is demonetizing AI music",
+              "lead": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools.",
+              "source": "The Verge",
+              "group": "The Verge",
+              "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+              "category": "tech",
+              "categoryLabel": "Technology"
+            },
+            {
+              "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+              "lead": "After years of work on Encave , the four-person Lithuanian development studio Imagination Port was counting on Steam’s Next Fest to provide the final visibility boost ahead of an Early Access release in May.",
+              "source": "Ars Technica",
+              "group": "Ars Technica",
+              "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/steam.jpeg",
+              "consensus": 2
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "articles": [
+            {
+              "title": "Late Gabriel header rescues point for Arsenal against Spurs",
+              "lead": "Gabriel's 74th-minute header from a superb Declan Rice delivery earns Arsenal a draw in the north London derby at Tottenham.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7a1/live/dbe451a0-f1a4-11f1-99b6-a35a62fa4264.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Can anyone catch Arsenal in Premier League title race?",
+              "lead": "Danny Murphy and Toby Alderweireld discuss whether the Premier League title is \"Arsenal's to lose\" this season, with other teams unable to take advantage of their slip in form.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/videos/cqx2edx53p8mo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d02c/live/76bbf2c0-f1cb-11f1-99b6-a35a62fa4264.jpg",
+              "consensus": 2
+            },
+            {
+              "title": "Extraordinary era is over - but Arsenal set pace in throwback season",
+              "lead": "An element of normality is returning to the Premier League after an extraordinary era of entertainment - but Arsenal's draw at Tottenham proves the Gunners remain the team to beat.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10ab/live/0b0cea90-f1b0-11f1-9389-99c9e5c3e7dd.jpg"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "Culture",
+          "articles": [
+            {
+              "title": "Taylor Swift Shares Her Takeaway From ‘Toy Story 5′ in Filmmakers’ Panel: ‘You Can Matter to Someone for Just a Time in Their Life, and That Can Be What It Needed to Be’",
+              "lead": "Taylor Swift was one of seven panelists at a “Toy Story 5” event Sunday morning at the Directors Guild, but more eyes were upon the pop superstar than any of the other participants there to represent the film for FYC",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/music/news/taylor-swift-panel-fyc-toy-story-song-1236967294/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/P1054400.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "British Independent Film Awards: ‘I See Buildings Fall Like Lightning’ Claims Top Honor as Newcomer Jonathan Jules Wins Best Lead Performance",
+              "lead": "“I See Buildings Fall Like Lightning,” Clio Barnard’s drama about a group of disillusioned working-class friends navigating adulthood and inequality, has claimed the top honor at the British Independent Film Awards.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/film/global/bifa-winners-announced-i-see-buildings-top-award-1236967048/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/05/I-SEE-BUILDINGS-FALL-LIKE-LIGHTNING-First-Look.webp",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "science",
+          "label": "Science",
+          "articles": [
+            {
+              "title": "Popular dairy alternatives could leave you short on four essential nutrients",
+              "lead": "Swapping dairy products for plant-based alternatives may come with an overlooked nutritional cost. Researchers from the University of Surrey and Queen’s University Belfast found that even partially replacing milk, yogurt",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261201200723.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "One in five cancers may share the same hidden weakness",
+              "lead": "Researchers have uncovered a previously hidden mechanism behind genetic mutations found in roughly one in five human cancers. These mutations allow a protein to reorganize the physical structure of DNA",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 2
+            },
+            {
+              "title": "People who live to 100 share a surprising gut bacteria trait",
+              "lead": "Scientists have uncovered a potentially protective function of gut bacteria associated with exceptional human longevity. Enhancing this activity with engineered bacteria improved metabolic health in aged mice",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261202080902.htm",
+              "category": "science",
+              "categoryLabel": "Science"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Eisenkot says he's ready to form Israeli government",
+          "lead": "His declaration puts him a step closer to replacing Benjamin",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
+          "lead": "Adama Barrow, the leader of Gambia, once said he would be a",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "NYT World",
+          "link": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html"
+        },
+        {
+          "title": "Southern California beaches close after storm-related sewage spills into ocean",
+          "lead": "Closure affects beaches in Los Angeles and Ventura as discharge poses",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Guardian World",
+          "link": "https://www.theguardian.com/us-news/2026/dec/06/southern-california-beaches-close-sewage-storm-runoff"
+        },
+        {
+          "title": "Crashed US F-16 was mistakenly shot down by American aircraft",
+          "lead": "Military says pilot is in good condition after friendly fire incident",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/f5070568-0569-49c6-b226-f4d19dd751e6?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Clean-tech bets backfire as investors navigate AI ‘recalibration’",
+          "lead": "Much of the clean-tech slump is due to AI, and the fact that",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/business/2026/12/07/tech/clean-tech-investors-ai/"
+        },
+        {
+          "title": "Eisenkot announces new government in Israel",
+          "lead": "Israeli opposition leader and Yashar party chief Gadi Eisenkot has",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss"
+        },
+        {
+          "title": "Israel’s Eisenkot announces new government, set to unseat Netanyahu",
+          "lead": "Gadi ⁠Eisenkot, the ex-military chief seeking to oust ‌Prime Minister",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "SCMP",
+          "link": "https://www.scmp.com/news/world/middle-east/article/3377043/israels-eisenkot-announces-new-government-set-unseat-netanyahu"
+        },
+        {
+          "title": "🔴 Israel's Eisenkot announces he has enough votes to form a government",
+          "lead": "",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "France24",
+          "link": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu"
+        },
+        {
+          "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+          "lead": "Modern China's first generation of entrepreneurs face a business",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html"
+        },
+        {
+          "title": "David Corenswet Addresses His Future as Superman After James Gunn’s DC Exit: I’ll ‘Accept the Call’ If They Decide I’m ‘Who Should Be Doing It’",
+          "lead": "David Corenswet is addressing his future as Superman following the",
+          "category": "culture",
+          "categoryLabel": "Culture",
+          "source": "Variety",
+          "link": "https://variety.com/2026/film/news/david-corenswet-superman-james-gunns-dc-exit-1236967126/"
+        },
+        {
+          "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+          "lead": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+        },
+        {
+          "title": "Apple could build an App Store for AI agents",
+          "lead": "We know Apple is racing to turn Siri into a fully agentic AI chatbot",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+        },
+        {
+          "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+          "lead": "Prime Video's The Boys ended its five-season run in May and just a",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/"
+        },
+        {
+          "title": "The same physics that holds matter together could be driving the universe apart",
+          "lead": "One of the greatest mysteries in modern physics may have an",
+          "category": "science",
+          "categoryLabel": "Science",
+          "source": "ScienceDaily",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm"
+        },
+        {
+          "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+          "lead": "Le Pen, a one-time ally of Meloni, met privately with the Italian",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+          "lead": "The authorities reported no injuries in the attack by the",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "NYT World",
+          "link": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html"
+        }
+      ],
+      "supplement": {
+        "title": "Zendaya Stuns at ‘Dune: Part Three’ Premiere in Berlin, Amanda Seyfried Celebrates Hosting ‘SNL’ and More Celeb Red Carpet Photos: December 2026",
+        "lead": "December started with a rain day in Los Angeles. The world premiere of “Dune: Part Three” was postponed from Dec. 1 to the following day due to the storm that clobbered much of the area with rain and high winds.",
+        "body": [
+          "December started with a rain day in Los Angeles.",
+          "The world premiere of “Dune: Part Three” was postponed from Dec.",
+          "1 to the following day due to the storm that clobbered much of the area with rain and high winds. When the (dry) carpet was eventually rolled out, Zendaya, Timothée Chalamet, Anya Taylor-Joy and Florence […]"
+        ],
+        "source": "Variety",
+        "group": "Variety",
+        "link": "https://variety.com/gallery/best-red-carpet-photos-celeb-december-2026/",
+        "category": "culture",
+        "categoryLabel": "Culture",
+        "image": "https://variety.com/wp-content/uploads/2026/12/Dune-Part-Three-Berlin-Celebration-Red-Carpet-Arrivals-Celebrity-Sightings-In-New-York-City-December-6-2026-1000.jpg",
+        "consensus": 5
+      },
+      "stats": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 19,
+        "maxGroupShare": 14,
+        "categories": 7,
+        "topGroups": [
+          "BBC×5",
+          "Variety×4",
+          "ScienceDaily×4",
+          "紐約時報×2",
+          "France24×2",
+          "FT×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  },
+  "meta": {
+    "generatedAt": "2026-12-07T03:06:47.095Z",
+    "sources": {
+      "configured": 36,
+      "ok": 35,
+      "zhSources": 20,
+      "enSources": 16,
+      "failed": [
+        {
+          "name": "華爾街見聞",
+          "reason": "The operation was aborted due to timeout"
+        }
+      ]
+    },
+    "funnels": {
+      "zh": {
+        "fetched": 773,
+        "lang": 429,
+        "fresh": 318,
+        "denoised": 317,
+        "deduped": 301
+      },
+      "en": {
+        "fetched": 773,
+        "lang": 344,
+        "fresh": 283,
+        "denoised": 282,
+        "deduped": 271
+      }
+    },
+    "layout": {
+      "zh": {
+        "visible": 38,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 15,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "紐約時報×4",
+          "東方財富×4",
+          "端傳媒×3",
+          "BBC中文×3",
+          "BBC×2"
+        ],
+        "headlineTier": "lead",
+        "headlineConsensus": 1,
+        "groupCap": 8
+      },
+      "en": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 19,
+        "maxGroupShare": 14,
+        "categories": 7,
+        "topGroups": [
+          "BBC×5",
+          "Variety×4",
+          "ScienceDaily×4",
+          "紐約時報×2",
+          "France24×2",
+          "FT×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  }
+}

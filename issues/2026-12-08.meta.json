@@ -1,0 +1,71 @@
+{
+  "generatedAt": "2026-12-08T07:27:50.582Z",
+  "sources": {
+    "configured": 36,
+    "ok": 35,
+    "zhSources": 20,
+    "enSources": 16,
+    "failed": [
+      {
+        "name": "華爾街見聞",
+        "reason": "The operation was aborted due to timeout"
+      }
+    ]
+  },
+  "funnels": {
+    "zh": {
+      "fetched": 772,
+      "lang": 430,
+      "fresh": 368,
+      "denoised": 368,
+      "deduped": 356
+    },
+    "en": {
+      "fetched": 772,
+      "lang": 342,
+      "fresh": 315,
+      "denoised": 311,
+      "deduped": 302
+    }
+  },
+  "layout": {
+    "zh": {
+      "visible": 38,
+      "sections": 7,
+      "briefs": 16,
+      "groups": 15,
+      "maxGroupShare": 21,
+      "categories": 7,
+      "topGroups": [
+        "中新社×8",
+        "紐約時報×4",
+        "端傳媒×4",
+        "BBC×3",
+        "東方財富×3",
+        "界面×2"
+      ],
+      "headlineTier": "consensus+lead",
+      "headlineConsensus": 3,
+      "groupCap": 8
+    },
+    "en": {
+      "visible": 37,
+      "sections": 6,
+      "briefs": 16,
+      "groups": 19,
+      "maxGroupShare": 8,
+      "categories": 7,
+      "topGroups": [
+        "Al Jazeera×3",
+        "BBC×3",
+        "The Verge×3",
+        "Variety×3",
+        "FT×2",
+        "Guardian×2"
+      ],
+      "headlineTier": "consensus+lead",
+      "headlineConsensus": 5,
+      "groupCap": 7
+    }
+  }
+}

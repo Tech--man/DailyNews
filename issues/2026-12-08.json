@@ -1,0 +1,917 @@
+{
+  "issue": 84,
+  "date": "2026-12-08",
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "lunar": {
+    "zh": "农历十月三十 · 大雪",
+    "en": "30th day of the 10th lunar month · Major Snow"
+  },
+  "editions": {
+    "zh": {
+      "lang": "zh",
+      "headline": {
+        "title": "MiniMax开源MFlashKV：用国产SSD将KV Cache成本降低约99%",
+        "lead": "12月7日，MiniMax开源MiniMax M4依赖的高性能加速基础组件MFlashKV，可以实现加速器直接发起的远端NVMe SSD中 KVBlock异步读写能力。",
+        "body": [
+          "12月7日，MiniMax开源MiniMax M4依赖的高性能加速基础组件MFlashKV，可以实现加速器直接发起的远端NVMe SSD中 KVBlock异步读写能力。"
+        ],
+        "source": "中國新聞網",
+        "group": "中新社",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-08/10744861.shtml",
+        "category": "top",
+        "categoryLabel": "要闻",
+        "consensus": 3
+      },
+      "secondary": {
+        "title": "英伟达芯片与华尔街资金：东南亚成为中国AI“灰色枢纽”",
+        "lead": "时报调查发现，东南亚数十家大型数据中心正在为中国科技企业提供庞大算力。这些数据中心不受美国出口管制的限制，许多项目获得了数十亿美元的美国投资支持。",
+        "source": "紐約時報中文",
+        "group": "紐約時報",
+        "link": "https://cn.nytimes.com/business/20261208/nvidia-chips-wall-street-china-southeast-asia/?utm_source=RSS",
+        "category": "world",
+        "categoryLabel": "国际"
+      },
+      "sections": [
+        {
+          "key": "top",
+          "label": "要闻",
+          "articles": [
+            {
+              "title": "A股收评：三大指数集体涨超1%，超5200只个股飘红",
+              "lead": "A股收评：三大指数集体涨超1%，超5200只个股飘红；航天军工爆发，贵金属、半导体、通信设备上涨；白酒、银行下跌",
+              "source": "中國新聞網",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cj/2026/12-08/10744846.shtml",
+              "category": "top",
+              "categoryLabel": "要闻",
+              "consensus": 2
+            },
+            {
+              "title": "天问二号探测器首次成功进行小行星采样",
+              "lead": "中国成为继日本和美国后第三个做到这一点的国家。中国航天局称天问二号首次尝试便成功获取了样本，探测器的相机捕捉到这一操作，呈现了这颗小行星崎岖、碎裂的表面。 China National Space Administration",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/science/20261208/china-asteroid-sample-tianwen/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "「星球大战」：太空竞赛若演变成军备竞赛，对人类意味著什么？",
+              "lead": "美国、中国、俄罗斯和印度都曾从地面发射导弹，摧毁本国老化或已停用的卫星，完成破坏性动能反卫星试验。另外九个国家也正在研发类似的「反太空」系统，包括伊朗、朝鲜及韩国。如今，美国声称美中两国均已在太空部署武器，能够直接从太空发射反卫星导弹。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cq98xk4y9dpro/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bff0/live/3e047350-efee-11f1-99b6-a35a62fa4264.png"
+            },
+            {
+              "title": "马航MH370搜索重启，家属表示「仍抱希望」",
+              "lead": "马来西亚航空客机于2014年失踪，机上239人失联。马来西亚交通部证实，今次搜寻行动在南印度洋指定海域进行，预计总搜寻时间合共60天。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cqp83dyz36mko/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8c3d/live/d0809f00-f1de-11f1-be28-a7c392c6bd17.jpg"
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "财经",
+          "articles": [
+            {
+              "title": "新股上市，中一签最高赚20万",
+              "lead": "12月8日，猎奇智能上市首日，开盘报450元/股，盘中一度涨超412%触及499.98元。该股发行价为97.53元/股，若按盘中目前最高价计算，投资者中一签(500股)最高浮盈约20万元。",
+              "source": "中新網財經",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cj/2026/12-08/10744767.shtml",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 2
+            },
+            {
+              "title": "高层会议释放哪些信号？把扩内需、促就业放在首要任务！消费ETF汇添富(159928)昨日大举揽金超2.2亿元，今日继续吸金！",
+              "lead": "在高层会议催化下，资金青睐大消费！消费ETF汇添富（159928）昨日大举揽金超2.2亿元，今日盘中再度净流入近5000万元。",
+              "source": "界面新聞",
+              "group": "界面",
+              "link": "https://www.jiemian.com/article/15421946.html",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "A股三大指数集体收涨 逾5200只个股上涨 航天装备板块涨幅居前",
+              "lead": "A股三大指数今日集体上涨，截止收盘，沪指涨1.08%， 收报3639.59点； 深证成指涨1.59%， 收报10768.18点； 创业板指涨1.51%， 收报2335 .84 点 。沪深京三市成交额15687亿，较上一交易日缩量165亿。 行业板块大部分上涨，航天装备、 贵金属 、 机器人 、 半导体 板块涨幅居前，仅有 白酒 、 银行 、 核力发电 板块下跌。 个股方面，上涨股票数量超过5200只，110只股票涨停。",
+              "source": "東方財富",
+              "group": "東方財富",
+              "link": "https://finance.eastmoney.com/news/1345,202612083949996979.html",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 2
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "科技",
+          "articles": [
+            {
+              "title": "不用连网不花算力费 开源工具Strata带火“本地跑大模型”",
+              "lead": "据GitHub趋势榜及各项目主页，让普通电脑在本地运行大模型的开源工具，正在GitHub上集中走红。 截至发稿，当日趋势榜前九位中有五个是这类项目，其中名为Strata的项目排第二，已获得约5.6万个星标（用户对项目的收藏，可理解为点赞），当日新增2847个。 阅读全文",
+              "source": "cnBeta",
+              "group": "cnBeta",
+              "link": "https://www.cnbeta.com.tw/articles/tech/1589824.htm",
+              "category": "tech",
+              "categoryLabel": "科技"
+            },
+            {
+              "title": "半导体ETF鹏华(159813)标的指数涨超2.7%，机构预计2027年全球AI芯片出货量维持双位数成长",
+              "lead": "消息面上，根据TrendForce集邦咨询最新分析，尽管2026年末市场出现一些变化，但是考虑到云端服务供应商（CSP）等对于Agentic AI、大语言模型训练及AI推理等需求仍有一定支撑。",
+              "source": "界面新聞",
+              "group": "界面",
+              "link": "https://www.jiemian.com/article/15421930.html",
+              "category": "tech",
+              "categoryLabel": "科技"
+            },
+            {
+              "title": "早报｜特斯拉与SpaceX终止合并谈判/卢伟冰：手机还会继续涨价/高德为iPhone Duo推出分屏导航",
+              "lead": "特斯拉与 SpaceX 终止合并谈判 《富爸爸穷爸爸》作者称已清仓加密货币 DeepSeek 入股机器人研发公司温宇瓦力 英伟达、OpenAI 等四家公司联手推动 AI 智能体共享上下文 蓝色起源首轮外部融资超 100 亿美元，亚马逊、英伟达和 OpenAI 参投 特斯拉上海超级工厂第 500 万辆整车下线 纽约时报公司拟以 3.3 亿美元收购电影社区 Letterboxd 乘联分会负责人：建议设 C7 驾照",
+              "source": "愛范兒",
+              "group": "愛范兒",
+              "link": "https://www.ifanr.com/1699340?utm_source=rss&utm_medium=rss&utm_campaign",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 3
+            }
+          ]
+        },
+        {
+          "key": "world",
+          "label": "国际",
+          "articles": [
+            {
+              "title": "法国央行行长呼吁议会能够通过削减赤字的预算法案",
+              "lead": "中新网巴黎12月8日电 (龚梦婷)法国央行行长穆兰当地时间6日晚通过社交媒体发文，呼吁法国议会能够通过“一份削减赤字的预算”。他同时认为法国“并未陷入金融危机”。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-08/10744644.shtml",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "特朗普误判黄仁勋事件政治形势，在华盛顿陷入孤立",
+              "lead": "特朗普曾挺过多场政治风波，但英伟达事件让他陷入孤立。两党人士均对黄仁勋大力施压，反对特朗普助其复职，甚至连总统的政治盟友也对他表现出违抗态度。 Alex Kent/The New York Times 周五，特朗普总统离开白宫，前往安德鲁斯联合基地。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/usa/20261208/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "朝鲜统治家族不为人知的秘密",
+              "lead": "韩国情报部门相信，朝鲜领导人金正恩已选定13岁女儿金主爱作为接班人。但金氏家族数十年来经历过谋杀、背叛和权力斗争。有朝鲜专家认为，除了金主爱，还有其他人可能成为下一任领导人的人选。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cm5y19lv475ko/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f486/live/90e5e4d0-f2d4-11f1-a094-5fdc692f3e33.jpg"
+            },
+            {
+              "title": "官员称中国借助AI技术攻击多个美国机构",
+              "lead": "受到攻击的包括中央情报局和联邦调查局使用的敏感网络。官员和专家表示，众多地点同时遭到成功入侵显得非同寻常，这表明人工智能正让中国黑客更容易进入这些网络。 Hector Retamal/Agence France-Presse — Getty Images 据美国官员、西方安全公司和法庭文件称，至少在过去15年里，北京的情报机构投入了大量资源，入侵美国政府敏感网络，以窃取国家安全机密等诸多方面的信息。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/usa/20261207/ai-china-computer-security/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "文化",
+          "articles": [
+            {
+              "title": "埃及电影人三亚谈埃中光影情缘：“让遥远的地方变得亲近”",
+              "lead": "中新网三亚12月8日电 题：埃及电影人三亚谈埃中光影情缘：“让遥远的地方变得亲近”",
+              "source": "中新網文化",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cul/2026/12-08/10744709.shtml",
+              "category": "culture",
+              "categoryLabel": "文化"
+            },
+            {
+              "title": "「谁能在警察面前保护我们?」——法国警察为何对高中生下重手？",
+              "lead": "编按：进入12月，法国高中生的封校潮渐渐退去，但有学生组织表示，圣诞前若没有新承诺，1月还会继续上街。 这场运动留下的伤痕难以消弭。到10月中旬，近八千人被拘留，八成五是未成年人；16岁的Maël被防卫弹打瞎右眼，15岁的Evan被震爆弹炸断左手。11月20日，国会又通过法律认定警察开枪被先默认为合法行为。 法国是目前欧洲唯一在防暴行动中使用爆炸性手榴弹的国家。一个以上街抗议闻名的民主国家，为什么会用它们对付高中生？",
+              "source": "端傳媒",
+              "group": "端傳媒",
+              "link": "https://theinitium.com/20261208-international-france-police-violence-high-school-protests/",
+              "category": "culture",
+              "categoryLabel": "文化",
+              "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/GettyImages-2304021245.jpg"
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "体育",
+          "articles": [
+            {
+              "title": "射击世界杯总决赛：中国队斩获4金4银5铜",
+              "lead": "中新社北京12月8日电 北京时间8日，2026年射击世界杯总决赛在意大利罗马落幕。最终，中国队以4金4银5铜的成绩位居奖牌榜首位。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-08/10744700.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            },
+            {
+              "title": "CBA常规赛第10轮：山西破北京“不败金身” 终结对手9连胜",
+              "lead": "中新社太原12月7日电 (记者 李庭耀 杨静)2026-2027赛季中国男子篮球职业联赛(CBA)常规赛第10轮，山西汾酒男篮7日晚在太原主场以91:84战胜北京首钢男篮，收获5连胜的同时终结对手9连胜，使北京队遭遇本赛季首败。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-08/10744588.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            }
+          ]
+        },
+        {
+          "key": "society",
+          "label": "民生",
+          "articles": [
+            {
+              "title": "突破3亿！手机地震预警构筑全民“随身防线”",
+              "lead": "中新网12月8日电 今年以来，我国手机地震预警公众服务持续拓展，覆盖人群快速增长。这项内置于手机系统的地震预警功能，正走进越来越多普通人的生活。根据实时数据统计，截至12月6日，全国已有超过3.0亿手机用户开启地震预警功能，手机移动终端已成为我国地震预警体系中最重要、最便民、最有效的预警途径，为人民群众构筑起随身的地震安全守护。",
+              "source": "中新網社會",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/sh/2026/12-08/10744772.shtml",
+              "category": "society",
+              "categoryLabel": "民生"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "随着财富飙升，黄仁勋避税手段也更为隐秘",
+          "lead": "黄仁勋财富飙升后，他暴涨的身家以及随之而来的审视让他此前的避税策略更难实施。于是，他转向了一种更难被察觉的手法",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/business/20261208/jensen-huang-nvidia-taxes/?utm_source=RSS"
+        },
+        {
+          "title": "家长陪孩子阅读，为何能提升下一代的人生机遇？",
+          "lead": "儿童发展专家说，年轻父母与孩子一起阅读，不但能培养自己的技能和信心，也能为孩子的人生建立良好的起点。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/cm4gnxgnew04o/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "特斯拉与SpaceX合并谈判破裂：控制权价码谈不拢 股价分化加剧分歧",
+          "lead": "12月8日， 特斯拉、SpaceX在周一宣布终止双方的合并谈判，令人意外。彭博社等外媒发文，披露了背后的内幕。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "cnBeta",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1589836.htm"
+        },
+        {
+          "title": "创业板算力ETF鹏华(158057)标的指数涨超2.1%，中国大模型周调用量持续领跑全球",
+          "lead": "消息面上，根据OpenRouter最新数据测算，上周(11月30日至12月6日)全球AI大模型总调用量为235万亿Token",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15421974.html"
+        },
+        {
+          "title": "消息称台积电、三星暂停部分中国客户的先进制程车规芯片项目",
+          "lead": "IT之家 12 月 8 日消息，据《晚点 LatePost》今日报道，多位汽车供应链人士透露， 台积电",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "IT之家",
+          "link": "https://www.ithome.com/1/038/595.htm"
+        },
+        {
+          "title": "MiniMax 开源 MFlashKV，全国产 SSD 方案可降低约 99.4% 的成本",
+          "lead": "MiniMax M4 推理时最占显存的不是模型权重，是 KV Cache。上下文越长，这块内存涨得越凶，而且它得一直待在 HBM 里—",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "開源中國",
+          "link": "https://www.oschina.net/news/504123/minimax-mflashkv"
+        },
+        {
+          "title": "KV缓存成本大砍99%！Minimax开源MFlashKV 国产SSD成关键角色",
+          "lead": "12月3日发布模型Minimax M4之后，Minimax又在12月7日晚间宣布正式开源M4依赖的高性能加速基础组件MFlashKV",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "https://finance.eastmoney.com/news/1344,202612083949830312.html"
+        },
+        {
+          "title": "纽约时报收购 Letterboxd，承诺保持免费",
+          "lead": "纽约时报以 3.3 亿美元从加拿大科技控股公司 Tiny 收购了电影社交目录应用 Letterboxd。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "Solidot",
+          "link": "https://www.solidot.org/story?sid=86107"
+        },
+        {
+          "title": "【华尔街日报】辉达丑闻令对华鹰派更有底气，川普对华休战面临考验",
+          "lead": "编按：《华尔街日报》是全球最具影响力的财经媒体之一，每日产出大量深度报导，涵盖国际政治、商业财经与科技趋势。",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261208-wsj-the-nvidia-scandal-is-emboldening-china-hawks-and-testing-trumps-truce/"
+        },
+        {
+          "title": "当所有人的目标都是钱和好处的时候，精神何处寄托？ (评论: 香火)",
+          "lead": "长风 评论: 香火 评价: 还行",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17944331/"
+        },
+        {
+          "title": "芯片之争日益激烈，特朗普参观台积电菲尼克斯工厂",
+          "lead": "台积电为英伟达等代工芯片，尖端芯片制造业务大部分集中在台湾，但美国生产基地有望帮助实现供应链多元化。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/technology/20261208/taiwan-tsmc-ai-chips-arizona-trump/?utm_source=RSS"
+        },
+        {
+          "title": "「洋流」掀「造神」争议：台湾选民和学者怎么看？",
+          "lead": "沈伯洋落败，但「洋流」引发的「造神」争议未止。BBC中文访问了选民与学者，探讨台湾政治为何反复出现对政治人物的热烈拥戴与失望，「造神、失望",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/c98r747662jgo/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "国防部介绍中国军队多型装备全域联动亮相中国航展",
+          "lead": "国防部新闻发言人蒋斌介绍，今年是中国国际航空航天博览会创办30周年，中国军队多型装备全域联动亮相给大家带来更多惊喜。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15422033.html"
+        },
+        {
+          "title": "全球央行持续购买黄金 板块修复有望 多只绩优股市盈率不到10倍",
+          "lead": "短期金价或维持震荡反复，机构普遍将2027年加息预期消退、央行购金延续视为 黄金 上行的核心线索。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "https://stock.eastmoney.com/news/11215,202612083949907122.html"
+        },
+        {
+          "title": "补看周末：东京与纽约的华人身影",
+          "lead": "这一周，从东京的月台到纽约的长桥，异乡华人低头悼念也上街发声，在他乡的个人命运，不免成为族群的注脚。",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/202061207-weekly/"
+        },
+        {
+          "title": "僭越上帝 (评论: 狗镇)",
+          "lead": "MaΙkοΙm 评论: 狗镇 评价: 推荐",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17943683/"
+        }
+      ],
+      "supplement": {
+        "title": "错怪塔利班？从「塔利班抹去女性姓名」的不准确报道说起",
+        "lead": "11月12日，阿富汗独立媒体「赞时代」（Zan Times）与英国《卫报》（The Guardian）联合发表 调查报道 ，揭示阿富汗女性在医疗过程中面临的困境。报道最后指出，阿富汗北部巴尔赫省（Balkh）的部分地方官员曾通过口头指令，要求医疗机构在患者记录与处方中以「Bibi」代替女性患者的真实姓名。这一做法被认为进一步限制了女性在医疗体系中的身份识别。",
+        "body": [
+          "11月12日，阿富汗独立媒体「赞时代」（Zan Times）与英国《卫报》（The Guardian）联合发表 调查报道 ，揭示阿富汗女性在医疗过程中面临的困境。报道最后指出，阿富汗北部巴尔赫省（Balkh）的部分地方官员曾通过口头指令，要求医疗机构在患者记录与处方中以「Bibi」代替女性患者的真实姓名。这一做法被认为进一步限制了女性在医疗体系中的身份识别。",
+          "此后，随着其他媒体的转述，原本关于地方医疗机构的调查逐渐演变成「塔利班全面抹去女性姓名」。西班牙《国家报》在报道 中将「山羊」和「母牛」等称谓与阿富汗女性权益活动人士拉蕾·奥斯曼尼（Laleh Osmany）的观点联系起来，称阿富汗官员在很多情况下会用这些词称呼女性。然而，这些消息中存在几个需要厘清的概念。",
+          "「Bibi」是阿富汗及周边地区使用的一种女性尊称，可以理解为「女士」或「夫人」，在某些语境中也指年长女性或祖母，本身并不具有侮辱性。而原始调查所涉及的是地方医疗机构的具体实践，并未证明塔利班颁布了禁止全国女性使用自己姓名的统一法令。11月28日， 奥斯曼尼专门发表声明 ，澄清自己从未声称塔利班官方下令称女性为「山羊」或「母牛」，也没有说这些称谓被用于官方文件。她此前谈论的是阿富汗长期存在的文化习俗：在部分地区，公开提及女性的真实姓名被视为不合适，因此有些人会使用与动物有关的贬称代替女性姓名。"
+        ],
+        "source": "端傳媒",
+        "group": "端傳媒",
+        "link": "https://theinitium.com/20261208-international-women-name-under-taliban/",
+        "category": "culture",
+        "categoryLabel": "文化",
+        "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/GettyImages-2263260038-W_2.jpg"
+      },
+      "stats": {
+        "visible": 38,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 15,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "紐約時報×4",
+          "端傳媒×4",
+          "BBC×3",
+          "東方財富×3",
+          "界面×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 3,
+        "groupCap": 8
+      }
+    },
+    "en": {
+      "lang": "en",
+      "headline": {
+        "title": "Chinese smugglers reroute AI chips through Europe",
+        "lead": "US crackdown on illegal trading through south-east Asia has left Beijing’s technology sector racing to shore up AI computing power",
+        "body": [
+          "US crackdown on illegal trading through south-east Asia has left Beijing’s technology sector racing to shore up AI computing power"
+        ],
+        "source": "Financial Times",
+        "group": "FT",
+        "link": "https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0?syn-25a6b1a6=1",
+        "category": "tech",
+        "categoryLabel": "Technology",
+        "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fcd734d76-b258-4988-933a-53cc251bb2b8.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+        "consensus": 5
+      },
+      "secondary": {
+        "title": "A presidential serenade in a sports arena: Trump appears at a Kennedy Center Honors like no other",
+        "lead": "Paul Anka, David Foster, Andy Garcia, David Mamet and Barbara Mandrell receive their congratulations while the Kennedy Center itself lies empty and fenced off",
+        "source": "Guardian World",
+        "group": "Guardian",
+        "link": "https://www.theguardian.com/culture/2026/dec/08/a-presidential-serenade-in-a-sports-arena-trump-appears-at-a-kennedy-center-honors-like-no-other",
+        "category": "world",
+        "categoryLabel": "World",
+        "image": "https://i.guim.co.uk/img/media/3592e5b509063ec9b41e1521dc29eb25f09b98ce/395_0_3195_2557/master/3195.jpg?width=140&quality=85&auto=format&fit=max&s=e76d3434c92285a4c32b82c0f78ac3cd",
+        "consensus": 5
+      },
+      "sections": [
+        {
+          "key": "world",
+          "label": "World",
+          "articles": [
+            {
+              "title": "RBA interest rates: pre-Christmas relief for mortgage holders as Reserve Bank leaves cash rate on hold",
+              "lead": "At final meeting of 2026, Reserve Bank of Australia board held its official cash rate at 4.85%, avoiding a sixth rate hike in a year Get our breaking news email",
+              "source": "Guardian World",
+              "group": "Guardian",
+              "link": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://i.guim.co.uk/img/media/7f08ebe6f2af548ddb9a0368768e6341aef05ec5/125_0_3749_3000/master/3749.jpg?width=140&quality=85&auto=format&fit=max&s=44d75d32546e8ce2018c91e3f7031e2a",
+              "consensus": 5
+            },
+            {
+              "title": "Australian Arrested on Suspicion of Collecting Information for China",
+              "lead": "The police said the 40-year-old man arrested in Sydney had assembled dossiers on Hong Kong democracy activists, religious leaders and Australian officials for China’s top spy agency.",
+              "source": "NYT World",
+              "group": "紐約時報",
+              "link": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-Oz-spying-fkvj/08int-Oz-spying-fkvj-mediumSquareAt3X.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Brazilian scientists discover world’s largest tropical marine forest",
+              "lead": "Scientists say they have mapped the world's largest tropical marine forest off Brazil's coast.",
+              "source": "Al Jazeera",
+              "group": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest?traffic_source=rss",
+              "category": "world",
+              "categoryLabel": "World",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "Business",
+          "articles": [
+            {
+              "title": "Trump threatens to cut military aid to Ukraine",
+              "lead": "The Republican-led Congress must pass bills funding the government by the end of the week",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/b0d9f9c6-db6e-4fe2-9c12-2397f9d3859a?syn-25a6b1a6=1",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F1d700545-be0d-4f69-9589-481b3185e20b.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+              "consensus": 5
+            },
+            {
+              "title": "Moment French billionaire is slapped in the face as he arrives at court",
+              "lead": "French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.",
+              "source": "BBC Business",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e99c/live/2f235bf0-f2a8-11f1-a094-5fdc692f3e33.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
+              "lead": "Nvidia blocked several deals involving Supermicro after looking into who would buy the servers, general counsel Tim Teter told two House committees.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
+              "category": "business",
+              "categoryLabel": "Business",
+              "consensus": 5
+            },
+            {
+              "title": "Business Daily",
+              "lead": "What does Jensen Huang's return at Nvidia reveal about the tech sector's star founders?",
+              "source": "BBC Business",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sounds/play/w3ct8ggw?at_medium=RSS&at_campaign=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pr901j.jpg"
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "Technology",
+          "articles": [
+            {
+              "title": "Kindle books are getting author commentaries",
+              "lead": "Amazon's new Author Notes feature shows comments from the author in your Kindle books, like their favorite quotes or their inspiration for a scene.",
+              "source": "The Verge",
+              "group": "The Verge",
+              "link": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            },
+            {
+              "title": "Kindle books are getting their own version of a director’s commentary with ‘Author Notes’",
+              "lead": "Colleen Hoover is among the authors embracing Kindle’s new Author Notes feature, which offers readers insights into their favorite books.",
+              "source": "TechCrunch",
+              "group": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            },
+            {
+              "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
+              "lead": "In a regulatory filing posted on Monday morning, Tesla disclosed that plans to merge with SpaceX have been abandoned. Approximately two months ago, the pair of publicly traded companies—both led by Elon Musk",
+              "source": "Ars Technica",
+              "group": "Ars Technica",
+              "link": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/tesla-in-space-1152x648.jpg",
+              "consensus": 4
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "articles": [
+            {
+              "title": "Champions League: Paris Saint-Germain and Aston Villa set for rematch",
+              "lead": "Paris Saint-Germain visit Aston Villa in Champions League matchday 6. The two teams had met in August for the European Super Cup, with Paris winning (2-1).",
+              "source": "France24",
+              "group": "France24",
+              "link": "https://www.france24.com/en/tv-shows/sports/20261208-champions-league-paris-saint-germain-and-aston-villa-set-for-rematch",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://s.france24.com/media/display/2130a454-f2ac-11f1-985a-dbc46eed09f8/w:1024/p:16x9/psg-6.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Watkins hits late winner to hand Al-Ain first Asian Champions League loss",
+              "lead": "The decision prompted fury among the Al-Ain players as the club from the United Arab Emirates saw its unbeaten record in the western league phase end.",
+              "source": "Japan Times",
+              "group": "Japan Times",
+              "link": "https://www.japantimes.co.jp/sports/2026/12/08/soccer/ollie-watkins-al-hilal-acl/",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/08/578048.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Years of internet beef, now it's about to get real - Joshua",
+              "lead": "Anthony Joshua tells BBC Sport that after years of internet beef with Tyson Fury, things are \"about to get real\" as they enter fight week for their highly anticipated bout in Cardiff on Friday night.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/boxing/videos/cm3rg3y2e7l2o?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cbe2/live/2ff658a0-f282-11f1-8165-b54a730d8d42.jpg",
+              "consensus": 2
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "Culture",
+          "articles": [
+            {
+              "title": "Jon Stewart Slams Nvidia CEO Jensen Huang and Performs ‘Oppenheimer’-Inspired AI Monologue: It May ‘Destroy the World,’ But We ‘Have Quarterly Earnings Reports to Think About’",
+              "lead": "On Monday night’s episode of “The Daily Show,” Jon Stewart once again took aim at Nvidia CEO Jensen Huang, this time focusing on the ousted-then-reinstated exec’s recent congressional hearing.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/tv/news/jon-stewart-daily-show-jensen-huang-nvidia-oppenheimer-1236968472/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-8.52.33-PM.png",
+              "consensus": 5
+            },
+            {
+              "title": "Mariah Carey to Sing National Anthem at Super Bowl; John Legend and Lainey Wilson Also Set to Perform",
+              "lead": "Mariah Carey will perform the National Anthem at Super Bowl LXI, taking place on February 14, 2027, at SoFi Stadium in Inglewood, California.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/music/news/mariah-carey-to-perform-national-anthem-super-bowl-lxi-1236968376/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/sb-opener.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "science",
+          "label": "Science",
+          "articles": [
+            {
+              "title": "The universe, supersized: Nasa releases first images from new Roman Space Telescope",
+              "lead": "Nasa threw open an extra-wide window on the cosmos Monday, unveiling the first pictures from its Nancy Grace Roman Space Telescope, which scientists hope will usher in a new era of astronomy.",
+              "source": "SCMP",
+              "group": "SCMP",
+              "link": "https://www.scmp.com/news/world/united-states-canada/article/3377212/universe-supersized-nasa-releases-first-images-new-roman-space-telescope",
+              "category": "science",
+              "categoryLabel": "Science",
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/08/aae1f93f-16a4-4598-8b73-fc4b33d3087c_352e13b3.jpg?itok=GLcR5tKa&v=1796696297",
+              "consensus": 5
+            },
+            {
+              "title": "NASA reveals breathtaking first images from Roman Space Telescope",
+              "lead": "NASA has released the first images from its Roman Space Telescope, showing the Milky Way's heart and distant galaxies.",
+              "source": "Al Jazeera",
+              "group": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "Stretching diamonds unlocks a hidden quantum power",
+              "lead": "Tiny imperfections in diamonds could become the foundation for a new generation of ultra-sensitive quantum sensors. Researchers discovered that stretching or compressing diamond predictably alters the light emitted by",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
+              "category": "science",
+              "categoryLabel": "Science"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "‘Like a giant sponge’: restoring UK temperate rainforests may reduce downstream flood risk",
+          "lead": "Study highlights role of mosses and lichens in slowly releasing",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Guardian World",
+          "link": "https://www.theguardian.com/environment/2026/dec/08/restoring-uk-temperate-rainforests-reduce-downstream-flood-risk"
+        },
+        {
+          "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+          "lead": "The move is intended to pressure Democrats and Republicans to come to",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Spasms of Political Violence Test Venezuelan Claims of New Era",
+          "lead": "An attack on striking miners came only days after the country’s",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "NYT World",
+          "link": "https://www.nytimes.com/2026/12/07/world/americas/venezuela-human-rights.html"
+        },
+        {
+          "title": "NASA's new Roman telescope reveals the vast beauty of the universe",
+          "lead": "NASA released the first images from its Nancy Grace Roman Space",
+          "category": "science",
+          "categoryLabel": "Science",
+          "source": "France24",
+          "link": "https://www.france24.com/en/americas/20261207-nasa-roman-space-telescope-universe-images"
+        },
+        {
+          "title": "Why China plays down immediate threat from AI’s ability to crack encryption",
+          "lead": "Recent AI breakthroughs capable of exposing cracks in next-generation",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "SCMP",
+          "link": "https://www.scmp.com/tech/tech-trends/article/3377149/why-china-plays-down-immediate-threat-ais-ability-crack-encryption"
+        },
+        {
+          "title": "Trump threatens troop and Ukraine aid cuts if government shuts down",
+          "lead": "The U.S. president's message is his latest attempt at brinkmanship",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2026/12/08/world/politics/trump-ukraine-aid-government-shutdown/"
+        },
+        {
+          "title": "California sentences Park Fire arsonist to 34 years to life in prison",
+          "lead": "Judge hands down one of the harshest sentences in a state wildfire",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss"
+        },
+        {
+          "title": "Australia charges man who allegedly hired private investigator to spy for China",
+          "lead": "Australian authorities charged a 40-year-old man accused of",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html"
+        },
+        {
+          "title": "The book industry is riven with Pangram angst",
+          "lead": "Controversies arising from the use of an AI detection tool are",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/9fdd10ca-c93a-4065-829b-ee0460829aaa?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Instinct and DoorDash team up for agent-led deliveries",
+          "lead": "Want AI to order a burrito for you? A new partnership between",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+        },
+        {
+          "title": "Sinclair Promotes Adam Ware to Executive VP of Programming and Content Strategy",
+          "lead": "Adam Ware has been promoted to executive VP of programming and",
+          "category": "culture",
+          "categoryLabel": "Culture",
+          "source": "Variety",
+          "link": "https://variety.com/2026/tv/news/adam-ware-sinclair-promote-executive-vp-content-stategy-1236968355/"
+        },
+        {
+          "title": "Diabetes study reveals the hidden cost of keeping blood sugar too steady",
+          "lead": "People with diabetes may enjoy a better quality of life when they",
+          "category": "science",
+          "categoryLabel": "Science",
+          "source": "ScienceDaily",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261203012936.htm"
+        },
+        {
+          "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+          "lead": "NASA released the first seven images from the new Nancy Grace Roman",
+          "category": "science",
+          "categoryLabel": "Science",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/"
+        },
+        {
+          "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+          "lead": "The clock’s arms turn at different rates. | Image",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox"
+        },
+        {
+          "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+          "lead": "Nvidia's top lawyer Tim Teter made a series of revelations when he",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "China expands space diplomacy with first foreign astronaut mission into orbit. The Moon could be next",
+          "lead": "China's first foreign astronaut mission underscores Beijing's growing",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/08/china-us-space-diplomacy-moon.html"
+        }
+      ],
+      "supplement": {
+        "title": "Here are the first photos from NASA’s new Roman Space Telescope",
+        "lead": "NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy.",
+        "body": [
+          "NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy.",
+          "They include a 10-gigapixel image of the center of the Milky Way, a \"billion-pixel image\" of the Carina Nebula Complex, and the \"first-ever high-resolution, panoramic view\" of the Fornax A (NGC 1316) galaxy.",
+          "There are also wallpaper-worthy views of the Large Magellanic Cloud, the Abell 3128 galaxy cluster, the Orion Nebula, and a video of the star Beta Carinae. You can view all the images on NASA's website , which has a fullscreen mode with \"points of interest\" describ … Read the full story at The Verge."
+        ],
+        "source": "The Verge",
+        "group": "The Verge",
+        "link": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+        "category": "science",
+        "categoryLabel": "Science",
+        "consensus": 5
+      },
+      "stats": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 19,
+        "maxGroupShare": 8,
+        "categories": 7,
+        "topGroups": [
+          "Al Jazeera×3",
+          "BBC×3",
+          "The Verge×3",
+          "Variety×3",
+          "FT×2",
+          "Guardian×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  },
+  "meta": {
+    "generatedAt": "2026-12-08T07:27:50.582Z",
+    "sources": {
+      "configured": 36,
+      "ok": 35,
+      "zhSources": 20,
+      "enSources": 16,
+      "failed": [
+        {
+          "name": "華爾街見聞",
+          "reason": "The operation was aborted due to timeout"
+        }
+      ]
+    },
+    "funnels": {
+      "zh": {
+        "fetched": 772,
+        "lang": 430,
+        "fresh": 368,
+        "denoised": 368,
+        "deduped": 356
+      },
+      "en": {
+        "fetched": 772,
+        "lang": 342,
+        "fresh": 315,
+        "denoised": 311,
+        "deduped": 302
+      }
+    },
+    "layout": {
+      "zh": {
+        "visible": 38,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 15,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "紐約時報×4",
+          "端傳媒×4",
+          "BBC×3",
+          "東方財富×3",
+          "界面×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 3,
+        "groupCap": 8
+      },
+      "en": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 19,
+        "maxGroupShare": 8,
+        "categories": 7,
+        "topGroups": [
+          "Al Jazeera×3",
+          "BBC×3",
+          "The Verge×3",
+          "Variety×3",
+          "FT×2",
+          "Guardian×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  }
+}

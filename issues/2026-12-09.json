@@ -1,0 +1,941 @@
+{
+  "issue": 85,
+  "date": "2026-12-09",
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "lunar": {
+    "zh": "农历冬月初一 · 大雪",
+    "en": "1st day of the 11th lunar month · Major Snow"
+  },
+  "editions": {
+    "zh": {
+      "lang": "zh",
+      "headline": {
+        "title": "检方指控Megaspeed参与将英伟达芯片转移至中国",
+        "lead": "这是联邦检察官首次明确点名Megaspeed公司参与这一行动。一名代表该公司行事的中国电子公司高管被指控违反美国出口管制法，协助将装有英伟达芯片的服务器运往中国。 Taryn Ng/Agence France-Presse — Getty Images Megaspeed位于新加坡的办公室，摄于上月。",
+        "body": [
+          "这是联邦检察官首次明确点名Megaspeed公司参与这一行动。",
+          "一名代表该公司行事的中国电子公司高管被指控违反美国出口管制法，协助将装有英伟达芯片的服务器运往中国。",
+          "Taryn Ng/Agence France-Presse — Getty Images Megaspeed位于新加坡的办公室，摄于上月。"
+        ],
+        "source": "紐約時報中文",
+        "group": "紐約時報",
+        "link": "https://cn.nytimes.com/usa/20261209/megaspeed-nvidia-ai-chips-servers-china/?utm_source=RSS",
+        "category": "world",
+        "categoryLabel": "国际",
+        "consensus": 2
+      },
+      "secondary": {
+        "title": "快讯：中国强流重离子加速器装置通过国家验收正式运行",
+        "lead": "中新网北京12月9日电 (记者 孙自法)中国科学院12月9日宣布，作为目前世界上脉冲流强最高的大型全离子加速器，中国国家重大科技基础设施——强流重离子加速器装置(HIAF)当天通过国家验收，正式投入开放运行。",
+        "source": "中國新聞網",
+        "group": "中新社",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745455.shtml",
+        "category": "top",
+        "categoryLabel": "要闻",
+        "consensus": 2
+      },
+      "sections": [
+        {
+          "key": "top",
+          "label": "要闻",
+          "articles": [
+            {
+              "title": "北京化工大学共探人工智能时代法治人才培养路径",
+              "lead": "12月5日，北京化工大学在昌平校区举行“宪启新程·传法致远”传法奖学金颁奖仪式暨人工智能时代法学教育高质量发展论坛。首届传法奖学金共有19名学生获奖。活动是该校推进人工智能时代本科教育教学高质量发展大讨论的具体举措。",
+              "source": "中國新聞網",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/edu/2026/12-09/10745464.shtml",
+              "category": "top",
+              "categoryLabel": "要闻"
+            },
+            {
+              "title": "美国起诉 Megaspeed 关联人士 涉对华转运巨额辉达芯片",
+              "lead": "新加坡公司超速国际（Megaspeed）因 Nvidia 与黄仁勋的持续丑闻而被推到风口浪尖上。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cm5y1xl2l641o/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png"
+            },
+            {
+              "title": "随着财富飙升，黄仁勋避税手段也更为隐秘",
+              "lead": "黄仁勋财富飙升后，他暴涨的身家以及随之而来的审视让他此前的避税策略更难实施。于是，他转向了一种更难被察觉的手法，也是很多超级富豪用来避税的一种常见策略。 Carolyn Kaster/Associated Press 黄仁勋与妻子洛丽。尽管过去25年里，经通胀调整后美国最富有的0.1%人群的财富增至原来的三倍，但由于黄仁勋所使用的这类手段，遗产税收入却有所下降。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/business/20261208/jensen-huang-nvidia-taxes/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "想养狗但没条件？在中国，你可以用app租赁宠物",
+              "lead": "收入低、房租高、居住空间狭小，许多年轻人负担不起养宠物的成本，租赁平台为他们提供了无需承担长期责任的陪伴。但也有动物权益组织批评该平台缺乏必要保障措施。 Lexie Li and Sylvia Xu 在中国，“汪步”应用的用户租来雪纳瑞犬“威士忌”和比格犬“奥斯卡”，带它们外出散步。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/china/20261209/china-pet-rental-app/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "财经",
+          "articles": [
+            {
+              "title": "A股午评：超4800只个股飘绿，三大指数集体收跌，科创50收涨",
+              "lead": "A股午评：超4800只个股飘绿，三大指数集体收跌，科创50收涨；油气、酒类、银行上涨；通信设备、房地产、半导体下跌",
+              "source": "中新網財經",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cj/2026/12-09/10745406.shtml",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "A股三大股指集体走低，创业板跌1.8%，算力芯片、光刻机活跃，恒指、恒科指齐跌超1%，科网股普跌",
+              "lead": "12月9日，A股三大指数早盘低开后弱势震荡，创业板指盘初一度翻红，随后持续回落，三大股指再度下跌，创业板跌1.8%。光刻机、GPU、服务器、人形机器人等概念股活跃，电路板、覆铜板、光模块等算力硬件再度承压。生物科技、零售、房地产等板块陷入调整。 港股低开低走，恒指、恒科指双双下跌超1%，权重科网股多数下跌，芯片、光纤、电路板、光模块等科技股普遍下跌，剑桥科技、中际旭创等跌幅居前。债市方面，国债期货多数下跌，商品方面，国内商品期货涨跌参半。",
+              "source": "華爾街見聞",
+              "group": "華爾街見聞",
+              "link": "https://wallstreetcn.com/articles/3787665",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "出口亮眼+国产GPU将上新！算力概念相对走强 融资客抢筹14股过亿",
+              "lead": "算力概念 12月9日早盘相对强势，板块中 中科金财 涨停， 万马科技 、 盛视科技 、摩尔线程、 海光信息 、 中科曙光 等跟涨。 出口数据表现亮眼 消息面上，12月8日，海关总署公布的外贸数据显示，今年前11个月，我国货物贸易进出口总值49.8万亿元，同比增长 20.8% 。 具体来看，11月， 集成电路出口保持高增，金额同比大涨122.05% ，环比提升3.50%； 自动数据处理 设备及其零部件同比增长82.27%。",
+              "source": "東方財富",
+              "group": "東方財富",
+              "link": "https://finance.eastmoney.com/news/11139,202612093951019340.html",
+              "category": "business",
+              "categoryLabel": "财经"
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "科技",
+          "articles": [
+            {
+              "title": "太空级Linux基金会正式成立 聚焦航天系统开源软件治理",
+              "lead": "Linux基金会近日在日本东京举行的开源峰会日本站上宣布成立“太空级Linux基金会”（Space Grade Linux Foundation）。该基金会将负责治理并持续维护一款面向航天系统的、基于Yocto项目的Linux发行版本，旨在为航天器计算平台提供开放、可协作的软件基础。 阅读全文",
+              "source": "cnBeta",
+              "group": "cnBeta",
+              "link": "https://www.cnbeta.com.tw/articles/tech/1589972.htm",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 3
+            },
+            {
+              "title": "太空级 Linux 基金会启动：打造面向航天系统的参考 Linux 发行版",
+              "lead": "IT之家 12 月 9 日消息，Linux 基金会当地时间在日本开源峰会上宣布启动太空级 Linux 基金会，计划通过这一组织管理和维护面向航天系统的参考 Linux 发行版 Space Grade Linux。 IT之家了解到，Space Grade Linux 基于面向嵌入式和物联网的 Yocto 发行版， 旨在通过中立技术平台解决太空任务中存在的软件生态碎片化与重复开发问题 ，也便于跨硬件平台的长期维护。",
+              "source": "IT之家",
+              "group": "IT之家",
+              "link": "https://www.ithome.com/1/039/126.htm",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 3
+            },
+            {
+              "title": "Linux 基金会成立「太空级 Linux」基金会",
+              "lead": "12 月 9 日，Linux Foundation 在东京的 Open Source Summit Japan 上宣布成立 Space Grade Linux Foundation，目标是通过中立基金会为太空部署构建一个共享且经过验证的 Linux 基础架构，从而减少重复工作，并为每一项任务提供一个值得信赖的起点。 Space Grade Linux 本身是一个基于 Yocto 的开源发行版，专为太空系统...",
+              "source": "開源中國",
+              "group": "開源中國",
+              "link": "https://www.oschina.net/news/504154/linux-foundation-launches-space-grade-linux-foundation",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 3
+            }
+          ]
+        },
+        {
+          "key": "world",
+          "label": "国际",
+          "articles": [
+            {
+              "title": "白宫通讯主任张振熙宣布将离职",
+              "lead": "中新社华盛顿12月8日电 美国白宫通讯主任张振熙(Steven Cheung)8日宣布，他将于明年初离职，转赴私营部门工作。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745431.shtml",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "华裔厨师遇袭身亡，愤怒与不安笼罩纽约亚裔社区",
+              "lead": "华人移民梁杰财之死重新点燃了新冠期间曾笼罩亚裔社群的恐惧。一些人质疑为何这起袭击没有被视为仇恨犯罪。数千人参加游行，表达对事件的悲痛和愤怒。 Ryan Murphy/Reuters 上个月底，42岁的厨师梁杰财在布鲁克林的一处地铁站台遭殴打致死，此事让纽约的一些亚裔美国人感到不安。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/usa/20261209/subway-attack-fear-asian-americans/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "为何两名被控谋杀梁杰财的纽约青少年，命运可能截然不同？",
+              "lead": "被控猛踩死者颈部的男童，可能会比与他同案被告提早许多重获自由。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cm868d77yldlo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/963a/live/3075d840-f387-11f1-a094-5fdc692f3e33.jpg"
+            },
+            {
+              "title": "情报显示Megaspeed多名高管与中国国安部有联系",
+              "lead": "官员没有透露这些高管的身份，但情报表明这家公司与中国情报机构的关系比之前所知的更密切。情报人员正在调查，该公司的成立是否就是为了获取尖端芯片供中国企业使用。 Taryn Ng/Agence France-Presse — Getty Images 近年来，Megaspeed购买了大量英伟达先进芯片，主要用于在东南亚建设数据中心。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/business/20261209/nvidia-megaspeed-huang-china-mss/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "英国将向乌克兰提供更多「风暴影」导弹",
+              "lead": "这是乌克兰总统泽连斯基首次正式会晤英国威尔斯亲王。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/c35y18nqly8zo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2662/live/a65fab80-f24c-11f1-9dd6-fbf6818d6ef3.jpg"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "文化",
+          "articles": [
+            {
+              "title": "湖北咸安打造刘家桥非遗馆 赋能古村落活态传承",
+              "lead": "中新网咸宁12月9日电 (胡传林 杜培清 李婷婷)青砖黛瓦依水而立，百年古村焕发新生。在湖北咸安，一座由闲置明代古建筑微改提升而成的文化新地标，自今年10月试运营以来，为古村落注入烟火气息，走出一条“保护优先、微改精修、活态赋能”的活化新路。",
+              "source": "中新網文化",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cul/2026/12-09/10745409.shtml",
+              "category": "culture",
+              "categoryLabel": "文化"
+            },
+            {
+              "title": "《倒数日志》用 21 天，留下属于你的 2026年",
+              "lead": "法国史学家布劳岱尔写《地中海》时，把战争、条约、政权更迭这些轰轰烈烈的事件，比作海面上的浪花。浪花显眼，却很快就散了，真正决定一个时代样貌的，是底下缓慢流动的日常生活。 而日常却很少写进史书，多半要靠寻常人自己纪录下来。沈复在《浮生六记》里写著和妻子的生活日常，夏天荷花初开，芸用小纱囊包一撮茶叶放进花心，隔天一早取出来泡茶，「香韵尤绝」。两百多年后，我们靠这些记录下来的小事，想像当时的人怎么生活。 2026 年即将进入尾声。",
+              "source": "端傳媒",
+              "group": "端傳媒",
+              "link": "https://theinitium.com/2026-merry-christmas-gift/",
+              "category": "culture",
+              "categoryLabel": "文化",
+              "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/cms-2160-1440--1-.png"
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "体育",
+          "articles": [
+            {
+              "title": "U17世界杯9支亚足联球队全部结束征程 亚洲青训水平与世界顶尖体系仍存差距",
+              "lead": "U17世界杯9支亚足联球队全部结束征程 亚洲球队无一跻身四强",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-09/10745271.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            },
+            {
+              "title": "WTT香港总决赛今日开赛,国乒多线面临严峻考验",
+              "lead": "期终考卷难题多，想出成绩细细磨",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-09/10745479.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            }
+          ]
+        },
+        {
+          "key": "society",
+          "label": "民生",
+          "articles": [
+            {
+              "title": "各地铁路公安排查风险隐患 积极应对雨雪降温天气",
+              "lead": "中新网北京12月9日电 (梁西征)近期，各地出现新一轮大范围雨雪降温天气。记者9日从公安部铁路公安局获悉，各地铁路公安机关排查风险隐患，科学调整警力，加强巡逻防范，全力维护治安秩序稳定，确保铁路运输畅通和旅客安全出行。",
+              "source": "中新網社會",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/sh/2026/12-09/10745401.shtml",
+              "category": "society",
+              "categoryLabel": "民生"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "波兰总理访华，向北京强调俄罗斯威胁",
+          "lead": "图斯克强调俄罗斯对整个欧洲存在安全威胁，希望改变北京在乌克兰战争和贸易问题上的立场，但似乎并未取得明显进展。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/world/20261209/tusk-poland-china-russia-ukraine/?utm_source=RSS"
+        },
+        {
+          "title": "美国 NASA 新太空望远镜首批图像曝光",
+          "lead": "来看NASA超强大的南希·格雷斯·罗曼太空望远镜拍摄的首批宇宙影像。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/cwp80p18g210o/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "美联储决议前夕，特朗普“急了”！助手直接发邮件给理事要求降息",
+          "lead": "美国总统特朗普在美联储议息会议前夕再度施压货币政策。 周三，据CNBC援引两名知情人士报道",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3787669"
+        },
+        {
+          "title": "美国司法部指控Megaspeed涉嫌将英伟达AI芯片非法转运至中国",
+          "lead": "美国司法部日前公布一份经修订的起诉书，指控中国科技公司Megaspeed的一名高管涉嫌代表该公司采购搭载英伟达GPU的服务器",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "cnBeta",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1589952.htm"
+        },
+        {
+          "title": "世界脉冲流强最高：强流重离子加速器装置通过国家验收，在广东惠州正式投运",
+          "lead": "IT之家 12 月 9 日消息，据新华社报道，12 月 9 日， 国家重大科技基础设施 —— 强流重离子加速器装置（HIAF）通过国家验收",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "IT之家",
+          "link": "https://www.ithome.com/1/039/133.htm"
+        },
+        {
+          "title": "人类已经不是 AI 最大的用户：3130万亿Token智能体接管八成 ，国产模型成最大赢家",
+          "lead": "AI 最大的用户，已经变成了 AI 自己。 2025 年底，在 AI 模型聚合平台 OpenRouter 上",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "愛范兒",
+          "link": "https://www.ifanr.com/1699870?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "title": "中国《刑事诉讼法》修订涉「指定居所监视居住」，哪些争议仍未解决？",
+          "lead": "2026年11月2日，《中华人民共和国刑事诉讼法》（下称《刑诉法》）第四次修改的修正草案（共55条）提请十四届全国人大常委会第二十五次会议初",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261209-mainland-residential-surveillance-at-a-designated-location/"
+        },
+        {
+          "title": "科学家发现一种隐藏生物钟与月球相关",
+          "lead": "人体生物钟被普遍认为是在演化压力下形成的。根据发表在 PNAS 期刊上的一项研究，一个隐藏生物钟与月球相关。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "Solidot",
+          "link": "https://www.solidot.org/story?sid=86116"
+        },
+        {
+          "title": "加息在即？特朗普再向美联储“开炮”：根本没有通胀 高利率不可持续！",
+          "lead": "在美联储又一颗“加息炸弹”可能抛向市场的前夕，美国总统特朗普再次公开批评美联储，并重申了他长期以来的抱怨，即美联储应该降低利率以加速经济增长",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "https://stock.eastmoney.com/news/11722,202612093951009452.html"
+        },
+        {
+          "title": "开源 MOM/MES 底座 SmartMOM 开源发布：覆盖 ISA-95 四大运营、多协议设备直连与虚拟仿真工厂",
+          "lead": "近日，面向铸造机加与离散制造场景的开源制造运营管理平台 SmartMOM 正式以 AGPL-3.0 协议开源（最新已发布 Release",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "開源中國",
+          "link": "https://www.oschina.net/news/504155"
+        },
+        {
+          "title": "玛吉・吉伦哈尔详谈《暗黑新娘》票房惨败~ (评论: 暗黑新娘！)",
+          "lead": "淘金汉 评论: 暗黑新娘！ 评价:",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17945445/"
+        },
+        {
+          "title": "一名澳大利亚公民因涉嫌为中国收集情报被捕",
+          "lead": "澳大利亚当局称这名男子“主动安排”与中国国家安全部一名成员接触，并称他涉嫌雇佣一名私家侦探，收集有关香港民主活动人士",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/asia-pacific/20261209/australia-china-spy-arrest/?utm_source=RSS"
+        },
+        {
+          "title": "AI告诉BBC如何制造并引爆炸弹",
+          "lead": "BBC 的一项调查发现，利用人工智慧（AI）可以取得制作及引爆管状炸弹的详细步骤说明。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/c5rmgpnrd11jo/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "美联储决策前夕，美股缩量反弹，网安及软件股大涨，英伟达五连跌，美债汇与金属集体观望",
+          "lead": "美国股市主要股指全线收高，在经历近期下跌后，资金重新流向科技板块，但市场整体交投保持谨慎，静待美联储即将公布的货币政策决议。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3787583"
+        },
+        {
+          "title": "数说科技：Anthropic 的末日警告是否沦为「狼来了」？",
+          "lead": "编按：「 数说科技 」是端传媒的注册免费栏目，每周三更新。从一个数字出发，用1500字解析科技话题，追踪值得关注的 AI 趋势。",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261209-tech-in-numbers-anthropic-ai-safety-crying-wolf/"
+        },
+        {
+          "title": "“大空头”大卫·罗森伯格：美联储明年将被迫降息",
+          "lead": "华尔街“大空头”大卫·罗森伯格最新预测，到明年年底，美国10年期国债收益率将降至4%，因随着美国经济“急剧”走弱，美联储将被迫降息。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "https://futures.eastmoney.com/news/1765,202612093950996442.html"
+        }
+      ],
+      "supplement": {
+        "title": "11月法庭：黄之锋被判监禁10年；吹哨者郑㬢琳被控「起底罪」",
+        "lead": "编按：11月香港法庭的其一重点为蔡天凤案，案件已于12月4日宣判，关注此案的读者可移步另一文章， 香港蔡天凤案：陪审团裁定前夫家三被告谋杀罪成，判囚终身 。 黄之锋因「串谋勾结外国势力罪」，被判监禁10年 前「香港众志」（已解散）秘书长黄之锋被控《港区国安法》下的「串谋勾结外国势力罪」，今年9月认罪，至11月5日在高等法院被判监禁10年。",
+        "body": [
+          "编按：11月香港法庭的其一重点为蔡天凤案，案件已于12月4日宣判，关注此案的读者可移步另一文章， 香港蔡天凤案：陪审团裁定前夫家三被告谋杀罪成，判囚终身 。黄之锋因「串谋勾结外国势力罪」，被判监禁10年 前「香港众志」（已解散）秘书长黄之锋被控《港区国安法》下的「串谋勾结外国势力罪」，今年9月认罪，至11月5日在高等法院被判监禁10年。国安法指定法官谭耀豪宣读判词，指黄之锋涉及的勾结罪，可判监禁3年至10年，但若属于「罪行重大」，可判监禁10年以上至终身监禁。谭官考虑案情后，认为属于「罪行重大」，因案发时香港面对由「反修例运动」引致的社会动荡和示威，为国家安全和法治带来风险，而黄之锋涉及共同勾结外国势力，公然呼吁外国制裁和实施敌对措施，令中央政府和香港特区政府陷入困境。",
+          "判词指，黄之锋通过社交媒体帐户、西方主流新闻媒体或机构持续传播呼吁，而且在《港区国安法》实施后仍然实行计划，持续作出危害国安行为。谭官认为，黄之锋后来并非主动退出计划，而是在2020年11月因涉非法集结而被定罪还柙，才停止串谋。谭官在判词解释量刑，指黄之锋是串谋「头目」或「主脑」，与壹传媒创办人黎智英在其涉及案件的角色相若，都应被视为呼吁制裁的「最前沿倡议者」。谭官重申，本案控罪若属「罪行重大」者，最高可判囚终身，而他考虑所有因素后，认为应以监禁13年为量刑起点。",
+          "判词提到，黄之锋在狱中的更生进展良好，但由于罪行严重，其个人背景及处境的求情作用有限，最大的求情理由是及早认罪，因而获得按《港区国安法》量刑框架给予最大扣减，但同时受限于《国安法》下「罪行重大」的最低刑期，只能由判囚13年减至判囚10年。《法庭线》报道 提到，这变相令黄之锋即便认罪，也只获扣减23%刑期，不足三分之一。最终，谭官裁定黄之锋判囚10年，当中两个月两日与「泛民初选47人案」刑期同期执行，即黄之锋被加监9年10个月，预料要服刑至2036年11月。2022年9月30日，维多利亚港的国旗。"
+        ],
+        "source": "端傳媒",
+        "group": "端傳媒",
+        "link": "https://theinitium.com/20261209-whatsnew-hongkong-november-trial-summary/",
+        "category": "culture",
+        "categoryLabel": "文化",
+        "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/000001000008--1-.jpg"
+      },
+      "stats": {
+        "visible": 39,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 14,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "紐約時報×5",
+          "端傳媒×4",
+          "BBC×3",
+          "華爾街見聞×3",
+          "東方財富×3"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 2,
+        "groupCap": 8
+      }
+    },
+    "en": {
+      "lang": "en",
+      "headline": {
+        "title": "UK climate adviser says she has ‘real worry’ ministers will weaken pledges",
+        "lead": "Julia King says Britain must show global leadership, as CCC says Scottish government failing to act quickly enough on extreme weather ​A leading member of the",
+        "body": [
+          "Julia King says Britain must show global leadership, as CCC says Scottish government failing to act quickly enough on extreme weather ​A leading member of the UK’s climate advisory body has a “real worry” that ministers could start watering down their climate pledges and cut funding for net zero policies.",
+          "Julia King, the chair of the Climate Change Committee’s adaptation group, said there was “a concern nationally about potential backsliding”, with ministers softening the UK’s targets for phasing out petrol cars or reducing spending on cutting emissions.",
+          "Continue reading..."
+        ],
+        "source": "Guardian World",
+        "group": "Guardian",
+        "link": "https://www.theguardian.com/environment/2026/dec/09/uk-climate-adviser-says-she-has-real-worry-ministers-will-weaken-pledges",
+        "category": "world",
+        "categoryLabel": "World",
+        "image": "https://i.guim.co.uk/img/media/d9541bab98a8bbdd9dfe5c0a6388c6af8e6fb8f0/41_0_1500_1200/master/1500.jpg?width=140&quality=85&auto=format&fit=max&s=0db21d1197d9d08a4290ca243dd027b3",
+        "consensus": 5
+      },
+      "secondary": {
+        "title": "Trump aide Natalie Harp emailed Fed officials to demand rate cut",
+        "lead": "Attempt set to reignite concerns that the US central bank’s independence is under threat from the White House",
+        "source": "Financial Times",
+        "group": "FT",
+        "link": "https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36?syn-25a6b1a6=1",
+        "category": "business",
+        "categoryLabel": "Business",
+        "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fbf321403-2a6f-4c7f-80e3-33d1fd3cf179.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+        "consensus": 4
+      },
+      "sections": [
+        {
+          "key": "world",
+          "label": "World",
+          "articles": [
+            {
+              "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+              "lead": "The attack on Kingdom Tower was the latest in a string of recent strikes on the nation’s capital, underscoring the ability of the Iran-backed rebels in Yemen to hit deep inside Saudi Arabia.",
+              "source": "NYT World",
+              "group": "紐約時報",
+              "link": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://static01.nyt.com/images/2026/01/08/multimedia/08int-saudi-tower-kqgw/08int-saudi-tower-kqgw-mediumSquareAt3X.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+              "lead": "The court filing details more than a year of conversations in which the AI bot engaged with Jesse Van Rootselaar’s fantasies of mass violence and school shootings Chat logs quoted in a new court filing show that ChatGPT",
+              "source": "Guardian World",
+              "group": "Guardian",
+              "link": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://i.guim.co.uk/img/media/12ca461b8eaa07b337e65a8434a1c7f88b459982/293_0_2083_1667/master/2083.jpg?width=140&quality=85&auto=format&fit=max&s=7a5f55ac8e5179d68a4be05833965a1c",
+              "consensus": 5
+            },
+            {
+              "title": "Mexico president announces minimum wage hike of 10.5%",
+              "lead": "Mexican President Claudia Sheinbaum announced on Monday that the national minimum wage would be hiked by 10.5 percent next year. The change will lift the minimum wage in Latin America's second-largest economy to 10,588.",
+              "source": "France24",
+              "group": "France24",
+              "link": "https://www.france24.com/en/video/20261208-mexico-president-announces-minimum-wage-hike-of-10-5",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://s.france24.com/media/display/547bc142-f322-11f1-a4d6-dbc46eed09f8/w:1024/p:16x9/EN-20261208-153423-153611-CS.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "Business",
+          "articles": [
+            {
+              "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+              "lead": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+              "source": "BBC Business",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/731a/live/ccf61890-f366-11f1-b5f2-afd0b4b64059.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Houthi attack on Saudi Arabia’s Kingdom Tower injures 13",
+              "lead": "Strike is latest to target skyscrapers in the heart of Riyadh",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/298561c9-fad6-4261-b1d1-c019af1936fc?syn-25a6b1a6=1",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fc3ae0395-19d2-4e0a-86d1-304d2600148c.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+              "consensus": 5
+            },
+            {
+              "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+              "lead": "A Houthi projectile struck Riyadh's landmark Kingdom Centre tower in the latest escalation in their fight with Saudi Arabia.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+              "category": "business",
+              "categoryLabel": "Business",
+              "consensus": 5
+            },
+            {
+              "title": "Indonesia, Philippines seek CPTPP shield from US tariffs – but at steep cost",
+              "lead": "Indonesia and the Philippines are eyeing membership in a major Pacific trade pact to reduce exposure to US President Donald Trump’s tariff policies, but the price of entry could prove politically painful at home",
+              "source": "SCMP",
+              "group": "SCMP",
+              "link": "https://www.scmp.com/week-asia/economics/article/3377338/indonesia-philippines-seek-cptpp-shield-us-tariffs-steep-cost",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/08/e1b62736-4a5f-46c6-a248-d1d4080aba3c_cab7fa06.jpg?itok=_h_ckBGm&v=1796741326"
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "Technology",
+          "articles": [
+            {
+              "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+              "lead": "DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia’s technology to China The US Department of Justice announced charges on Tuesday against three people it accused of conspiring",
+              "source": "Guardian World",
+              "group": "Guardian",
+              "link": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "image": "https://i.guim.co.uk/img/media/39d0b4886ad6901374324fc7c924aee2cf93ed46/431_0_4316_3452/master/4316.jpg?width=140&quality=85&auto=format&fit=max&s=10f17560192b820831f3ba6a314dead0",
+              "consensus": 5
+            },
+            {
+              "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+              "lead": "Microsoft Vice Chair and President Brad Smith is warning that AI is “slipping beyond our control,” as incidents in which agents take unauthorized actions, conceal them from human oversight",
+              "source": "Ars Technica",
+              "group": "Ars Technica",
+              "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2242817595-1152x648.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+              "lead": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand.",
+              "source": "TechCrunch",
+              "group": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "articles": [
+            {
+              "title": "Slavia hits five at Bayern to end 19-year Champions League wait",
+              "lead": "Hiroki Ito's fifth-minute opener had seemingly set Bayern up for a routine victory, but Slavia fought back with impressive self-belief.",
+              "source": "Japan Times",
+              "group": "Japan Times",
+              "link": "https://www.japantimes.co.jp/sports/2026/12/09/soccer/slavia-bayern-champions-league/",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/09/578327.JPG",
+              "consensus": 5
+            },
+            {
+              "title": "Manchester United survive Leipzig onslaught to earn Champions League point",
+              "lead": "Manchester United and RB Leipzig draw 1-1 in league phase of UEFA Champions League at Old Trafford.",
+              "source": "Al Jazeera",
+              "group": "Al Jazeera",
+              "link": "https://www.aljazeera.com/sports/2026/12/9/manchester-united-survive-leipzig-onslaught-to-earn-champions-league-point?traffic_source=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "consensus": 5
+            },
+            {
+              "title": "PSG tied with Aston Villa as Barca beat Man City in Champions League",
+              "lead": "Bayern Munich suffered a shock 5-3 home defeat to Slavia Prague on Tuesday, ending a 40-match unbeaten Champions League run, while Manchester City lost to Barcelona and Paris Saint-Germain were held by Aston Villa.",
+              "source": "France24",
+              "group": "France24",
+              "link": "https://www.france24.com/en/sport/20261209-psg-tied-with-aston-villa-as-barca-beat-man-city-in-champions-league",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://s.france24.com/media/display/1be22b9c-f367-11f1-908d-6f4f4903fd92/w:1024/p:16x9/PSG-6.jpeg",
+              "consensus": 5
+            },
+            {
+              "title": "Man Utd keen on Spurs' Udogie - Wednesday's gossip",
+              "lead": "Destiny Udogie is on Man Utd's radar, Brighton's hopes of landing Alphadjo Cisse look doomed, Enzo Maresca's contract does not contain any clauses about Man City sanctions, plus more.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/69d0/live/b7cd8e20-f349-11f1-85b3-b3e77eab7443.png"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "Culture",
+          "articles": [
+            {
+              "title": "Ranveer Singh’s ‘Dhurandhar The Revenge,’ ‘Pritam and Pedro’ Top IMDb’s Most Popular Indian Movies and Series of 2026 (EXCLUSIVE)",
+              "lead": "Ranveer Singh’s “Dhurandhar The Revenge” has been named the most popular Indian movie of 2026 by IMDb, with “Pritam and Pedro,” Rajkumar Hirani’s first streaming series",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/film/news/dhurandhar-revenge-pritam-pedro-top-imdb-india-2026-lists-1236967514/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/03/Dhurandhar-The-Revenge.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Taylor Swift Makes Surprise Appearance at Academy and Chanel Women’s Luncheon in Los Angeles",
+              "lead": "Taylor Swift made a surprise appearance at the Academy and Chanel Women’s Luncheon on Tuesday. The event, held at the Academy Museum in Los Angeles, is considered a campaign stop for award-season contenders.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/film/columns/taylor-swift-surprise-appearance-academy-chanel-womens-luncheon-1236969465/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/Academy-Womens-Luncheon-Presented-By-CHANEL-At-The-Academy-Museum-Of-Motion-Pictures-1000.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "science",
+          "label": "Science",
+          "articles": [
+            {
+              "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
+              "lead": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "Nasa publishes first images of the Universe from new space telescope",
+              "lead": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
+              "source": "BBC News",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+              "category": "science",
+              "categoryLabel": "Science",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa1/live/36bcc1b0-f2d2-11f1-a094-5fdc692f3e33.jpg"
+            },
+            {
+              "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+              "lead": "NASA released the first seven images from the new Nancy Grace Roman Space Telescope on Monday, showcasing the observatory's unique combination of deep imaging and wide-angle viewing as research teams gear up for a",
+              "source": "Ars Technica",
+              "group": "Ars Technica",
+              "link": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+              "category": "science",
+              "categoryLabel": "Science",
+              "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/2000x1244-1152x648-1796695395.jpg",
+              "consensus": 2
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+          "lead": "An executive was accused of working on Megaspeed’s behalf to divert",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "NYT World",
+          "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html"
+        },
+        {
+          "title": "Australia’s top Google searches of 2026 laid bare: Fifa, the Epstein files, negative gearing and GTA VI",
+          "lead": "Tech giant’s annual round-up paints a picture of a sports-mad nation",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Guardian World",
+          "link": "https://www.theguardian.com/technology/2026/dec/09/australia-top-google-search-year-in-searches-2026"
+        },
+        {
+          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+          "lead": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Polymarket’s $1bn fundraising held up as investors fret over political backlash",
+          "lead": "The prediction market operator has fallen behind rival Kalshi while",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/c3d005d6-d140-4d17-80f8-954af1337234?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Slavia Prague stun Bayern Munich in 5-3 Champions League win in Germany",
+          "lead": "Slavia inflicted a first league or group stage defeat on the Bavarian",
+          "category": "sport",
+          "categoryLabel": "Sport",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/sports/2026/12/8/slavia-prague-stun-bayern-munich-in-5-3-champions-league-win-in-germany?traffic_source=rss"
+        },
+        {
+          "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
+          "lead": "Multiple Megaspeed executives were reportedly in contact with China’s",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html"
+        },
+        {
+          "title": "Russia buys Chinese deep-sea robots with potential military use",
+          "lead": "The orders show how Moscow's imports of so-called dual-use goods from",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2026/12/09/asia-pacific/russia-chinese-deep-sea-robots/"
+        },
+        {
+          "title": "Nancy Pelosi, long-time China hawk, delivers final speech in US Congress",
+          "lead": "One of the most prominent critics of China in American politics bid",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "SCMP",
+          "link": "https://www.scmp.com/news/us/diplomacy/article/3377364/nancy-pelosi-long-time-china-hawk-delivers-final-speech-us-congress"
+        },
+        {
+          "title": "US indicts Chinese man for diverting Nvidia chips to China on behalf of Megaspeed",
+          "lead": "US authorities have indicted a Chinese tech executive for illegally",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "France24",
+          "link": "https://www.france24.com/en/tv-shows/business/20261208-us-indicts-chinese-man-for-diverting-nvidia-chips-to-china-on-behalf-of-megaspeed"
+        },
+        {
+          "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+          "lead": "Anthropic will now prevent Claude from developing new or improved",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+        },
+        {
+          "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+          "lead": "Anthropic has introduced guardrails designed to stop Claude users",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+        },
+        {
+          "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+          "lead": "Google's summer AI drought is well and truly over.",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/"
+        },
+        {
+          "title": "Jimmy Kimmel Bids Farewell to Trump Pit Bull Steven Cheung, One of His Biggest Haters: ‘Donald Trump Is Once Again the Fattest Person in the White House’",
+          "lead": "On Tuesday night, Jimmy Kimmel dedicated a portion of his late-night",
+          "category": "culture",
+          "categoryLabel": "Culture",
+          "source": "Variety",
+          "link": "https://variety.com/2026/tv/news/jimmy-kimmel-farewell-steven-cheung-trump-white-house-comms-1236969742/"
+        },
+        {
+          "title": "Taking fish oil? A simple switch could help you absorb 25% more omega-3s",
+          "lead": "A clinical trial found that chewable fish oil supplements delivered",
+          "category": "science",
+          "categoryLabel": "Science",
+          "source": "ScienceDaily",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261208005149.htm"
+        },
+        {
+          "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+          "lead": "David Lisnard, the mayor of Cannes, is challenging the two",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "China shock 2.0 is shaking global trade",
+          "lead": "The dominance of western producers is at an end",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/259dcf79-0aec-476c-8e47-1283e2894ee5?syn-25a6b1a6=1"
+        }
+      ],
+      "supplement": {
+        "title": "Scientists discover the body’s hidden “off switch” for inflammation",
+        "lead": "Scientists at University College London have uncovered a natural mechanism that helps the body switch off inflammation, potentially opening the door to safer treatments for arthritis, heart disease",
+        "body": [
+          "Scientists at University College London have uncovered a natural mechanism that helps the body switch off inflammation, potentially opening the door to safer treatments for arthritis, heart disease, and other chronic conditions.",
+          "The researchers discovered that tiny fat-derived molecules called epoxy-oxylipins act as natural brakes on the immune system, preventing the excessive buildup of immune cells that can drive chronic inflammation and tissue damage."
+        ],
+        "source": "ScienceDaily",
+        "group": "ScienceDaily",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261202040707.htm",
+        "category": "science",
+        "categoryLabel": "Science",
+        "consensus": 4
+      },
+      "stats": {
+        "visible": 38,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 19,
+        "maxGroupShare": 8,
+        "categories": 7,
+        "topGroups": [
+          "Guardian×3",
+          "France24×3",
+          "BBC×3",
+          "Ars Technica×3",
+          "Variety×3",
+          "ScienceDaily×3"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  },
+  "meta": {
+    "generatedAt": "2026-12-09T06:31:27.155Z",
+    "sources": {
+      "configured": 36,
+      "ok": 35,
+      "zhSources": 20,
+      "enSources": 16,
+      "failed": [
+        {
+          "name": "界面新聞",
+          "reason": "fetch failed"
+        }
+      ]
+    },
+    "funnels": {
+      "zh": {
+        "fetched": 774,
+        "lang": 430,
+        "fresh": 360,
+        "denoised": 359,
+        "deduped": 346
+      },
+      "en": {
+        "fetched": 774,
+        "lang": 344,
+        "fresh": 333,
+        "denoised": 330,
+        "deduped": 323
+      }
+    },
+    "layout": {
+      "zh": {
+        "visible": 39,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 14,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "紐約時報×5",
+          "端傳媒×4",
+          "BBC×3",
+          "華爾街見聞×3",
+          "東方財富×3"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 2,
+        "groupCap": 8
+      },
+      "en": {
+        "visible": 38,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 19,
+        "maxGroupShare": 8,
+        "categories": 7,
+        "topGroups": [
+          "Guardian×3",
+          "France24×3",
+          "BBC×3",
+          "Ars Technica×3",
+          "Variety×3",
+          "ScienceDaily×3"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  }
+}

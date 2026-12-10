@@ -1,0 +1,908 @@
+{
+  "issue": 86,
+  "date": "2026-12-10",
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "lunar": {
+    "zh": "农历冬月初二 · 大雪",
+    "en": "2nd day of the 11th lunar month · Major Snow"
+  },
+  "editions": {
+    "zh": {
+      "lang": "zh",
+      "headline": {
+        "title": "韩国国会通过最高法院院长弹劾案",
+        "lead": "当地时间10日下午，韩国国会全体会议就韩国大法院(最高法院)院长曹喜大弹劾案进行表决，弹劾案获得通过，曹喜大停职等候宪法法院进入审理程序并作出最终裁决。此前一天(9日)，韩国执政党共同民主党主导发起的弹劾案正式向国会报告。",
+        "body": [
+          "当地时间10日下午，韩国国会全体会议就韩国大法院(最高法院)院长曹喜大弹劾案进行表决，弹劾案获得通过，曹喜大停职等候宪法法院进入审理程序并作出最终裁决。",
+          "此前一天(9日)，韩国执政党共同民主党主导发起的弹劾案正式向国会报告。"
+        ],
+        "source": "中國新聞網",
+        "group": "中新社",
+        "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746191.shtml",
+        "category": "top",
+        "categoryLabel": "要闻",
+        "consensus": 2
+      },
+      "secondary": {
+        "title": "奥巴马：相信中美在人工智能问题上能找到共同点",
+        "lead": "奥巴马在做客《埃兹拉·克莱因秀》表示，中美在人工智能领域的竞争无法消除，但两国合作可以大有作为。他还向新一代民主党人提出建议。 The Ezra Klein Show",
+        "source": "紐約時報中文",
+        "group": "紐約時報",
+        "link": "https://cn.nytimes.com/opinion/20261210/ezra-klein-podcast-barack-obama-takeaways/?utm_source=RSS",
+        "category": "world",
+        "categoryLabel": "国际"
+      },
+      "sections": [
+        {
+          "key": "top",
+          "label": "要闻",
+          "articles": [
+            {
+              "title": "最新考古学研究称，大象260万年前就上了古人类的餐桌",
+              "lead": "中新网北京12月10日电 (记者 孙自法)国际学术期刊《自然》北京时间12月10日凌晨在线发表一篇考古学论文称，一项研究显示，约260万年前，在非洲埃塞俄比亚，人类远古祖先曾与其他食肉动物争夺象肉。这意味着，大象260万年前就上了古人类的餐桌。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746143.shtml",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "美联储升息，特朗普要求降息：这意味著什么？",
+              "lead": "美国联邦储备局的利率决策影响广泛，从房屋贷款到汽车贷款都会受到影响。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cwz0kj427yvzo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/603d/live/f10b6700-f3e6-11f1-bdba-ebb1423ae681.jpg"
+            },
+            {
+              "title": "Anthropic和OpenAI称发现互联网加密技术漏洞",
+              "lead": "这两家公司的研究人员发现椭圆曲线加密技术(ECC)存在弱点，部分银行交易和通信平台使用这种加密技术。这一披露促使科技公司和政府机构紧急加固基础安全系统。 Santiago Mejia/San Francisco Chronicle, via Associated Press 上周三，Anthropic的研究人员在位于旧金山的公司总部向顶级互联网公司以及美国国家安全局等政府机构做情况说明。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/technology/20261210/anthropic-ai-encryption-internet-security/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际",
+              "consensus": 2
+            },
+            {
+              "title": "纽约与东京两起致命袭击事件，北京反应截然不同",
+              "lead": "两起事件均涉及旅居海外的中国公民。在纽约事件中，北京强调美国社会存在的危险与偏见；而在东京一案中，中国则对反日情绪是否助长暴力的说法予以警惕与回避。 Kena Betancur/Agence France-Presse — Getty Images 周一，新泽西州李堡举行烛光悼念活动，悼念在布鲁克林地铁遇袭身亡的中国移民厨师梁杰财。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/china/20261209/china-subway-train-attacks/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "财经",
+          "articles": [
+            {
+              "title": "（财经天下）美联储加息如期落地 埋下继续紧缩伏笔",
+              "lead": "中新社北京12月10日电 (陶思阅)北京时间10日凌晨，美国联邦储备委员会在货币政策会议后宣布，将联邦基金利率目标区间上调25个基点，到4%至4.25%。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746165.shtml",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "A股三大股指齐涨，大消费走强，科创50冲高回落仅涨0.4%，半导体拉升、北方华创一度涨停，恒指微跌，AI大模型股反弹",
+              "lead": "12月10日，A股全天震荡上涨，三大股指早盘一度快速拉升，沪指涨1%，创业板一度涨4%，午后涨幅显著收窄，三大股指仍集体走高，科创50涨幅收窄至1%以内，此前一度涨近7%，半导体产业链、存储芯片、光模块、电路板等算力硬件冲高回落，量子技术午后活跃。白酒、饮料、餐饮旅游等大消费股拉升，银行、海运、油气、煤炭等陷入调整。",
+              "source": "華爾街見聞",
+              "group": "華爾街見聞",
+              "link": "https://wallstreetcn.com/articles/3787757",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "商务部：中国将努力推动世贸组织与时俱进，积极探索制定人工智能等新兴领域的新规则",
+              "lead": "12月10日消息，商务部世界贸易组织司负责人李毅红在国新办新闻发布会上表示，中国将继续做多边贸易体制的支持者，以规则的确定性抵御单边主义、保护主义带来的不确定性。继续做世贸组织改革的推动者。中国将继续积极建设性参与世贸组织改革，与各方就决策机制、公平竞争、发展等改革的主要领域，加强合作、沟通和协调。",
+              "source": "界面新聞",
+              "group": "界面",
+              "link": "https://www.jiemian.com/article/15432563.html",
+              "category": "business",
+              "categoryLabel": "财经"
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "科技",
+          "articles": [
+            {
+              "title": "美国众议院通过禁总统和国会议员购买股票的法案",
+              "lead": "美国众议院周三通过了一项法案，禁止国会议员、总统、副总统以及最高法院大法官购买股票。此举旨在回应选民对于政府高官可能进行内幕交易的担忧。该法案在众议院以296票赞成、126票反对获得通过；除几乎所有共和党人投下赞成票外，还有83名民主党人也投了赞成票。 阅读全文",
+              "source": "cnBeta",
+              "group": "cnBeta",
+              "link": "https://www.cnbeta.com.tw/articles/tech/1590202.htm",
+              "category": "tech",
+              "categoryLabel": "科技"
+            },
+            {
+              "title": "Google 称 13 台量子计算机能在 21 秒内破解一个比特币私钥",
+              "lead": "Google Quantum AI 和瑞典皇家理工学院的研究人员发表论文估计，13 台联网量子计算机可在 21 秒内破解比特币私钥；将在交易确认前恢复私钥的理论概率从 61.4% 提高至 96.6%。当然目前量子计算机还不存在，而比特币开发者也在探索转向后量子加密技术。研究人员估计，使用单台预准备好的量子计算机恢复私钥需要 292 秒，通过将工作负载分配给多台量子机器破解时间可缩短至 21 秒。",
+              "source": "Solidot",
+              "group": "Solidot",
+              "link": "https://www.solidot.org/story?sid=86133",
+              "category": "tech",
+              "categoryLabel": "科技"
+            },
+            {
+              "title": "每小时入账 7.7 万美元，英伟达 CFO 克雷斯代班黄仁勋 11 天获价值 2025 万美元奖励",
+              "lead": "IT之家 12 月 10 日消息，据 Business Insider 今日报道，英伟达向美国证券交易委员会提交的最新文件显示，为表彰英伟达首席财务官（CFO）科莱特・克雷斯（Colette Kress）在担任临时 CEO 的 11 天里承担的额外职责， 公司将向其发放价值 2,025 万美元 （IT之家注：现汇率约合 1.35 亿元人民币） 的奖励 。",
+              "source": "IT之家",
+              "group": "IT之家",
+              "link": "https://www.ithome.com/1/040/005.htm",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 2
+            }
+          ]
+        },
+        {
+          "key": "world",
+          "label": "国际",
+          "articles": [
+            {
+              "title": "韩媒：韩国国会表决通过弹劾最高法院院长动议案",
+              "lead": "中新网12月10日电 据韩联社最新消息，韩国国会通过弹劾大法院(最高法院)院长曹喜大的动议案。曹喜大即刻被暂停职务。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746315.shtml",
+              "category": "world",
+              "categoryLabel": "国际",
+              "consensus": 2
+            },
+            {
+              "title": "「洗过头」了吗？来揭开洗澡迷思真相",
+              "lead": "在 #ShowerTok 话题标签下，网红们正把原本平凡的淋浴变成繁复的美容仪式。但这些额外步骤和产品，真的对我们的皮肤有益吗？",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/c8r4g7642v1no/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b782/live/c2204310-ecc6-11f1-99a1-253766e7ad8b.jpg"
+            },
+            {
+              "title": "英伟达概述公司面临的一系列新风险",
+              "lead": "英伟达在报告中以前所未有的措辞列举了股价波动等风险，并称其国际销售和运营可能损害公司业务。该公司表示，近期的动荡可能打击了员工士气和投资者信心。 Eric Lee for The New York Times 英伟达发布这份报告之际，该公司刚刚经历了一个月的动荡，目前正因其在美国国家安全及芯片走私事件中的角色而面临日益严厉的审查。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/business/20261210/nvidia-risks-business-filing/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "情报显示Megaspeed多名高管与中国国安部有联系",
+              "lead": "官员没有透露这些高管的身份，但情报表明这家公司与中国情报机构的关系比之前所知的更密切。情报人员正在调查，该公司的成立是否就是为了获取尖端芯片供中国企业使用。 Taryn Ng/Agence France-Presse — Getty Images 近年来，Megaspeed购买了大量英伟达先进芯片，主要用于在东南亚建设数据中心。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/business/20261209/nvidia-megaspeed-huang-china-mss/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "文化",
+          "articles": [
+            {
+              "title": "国际动物考古研究：许多现代犬起源于千年之前",
+              "lead": "中新网北京12月10日电 (记者 孙自法)国际学术期刊《自然》北京时间12月10日凌晨在线发表一篇动物考古学论文称，一项研究显示，形成包括惠比特犬、腊肠犬及其他类灵缇犬种等现代欧洲犬的遗传谱系，约在1000年前开始出现。",
+              "source": "中新網文化",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cul/2026/12-10/10746260.shtml",
+              "category": "culture",
+              "categoryLabel": "文化"
+            },
+            {
+              "title": "辉达出口管制风暴冲击AI供应链：台积电为何仍难取代？｜Whatsnew",
+              "lead": "AI龙头辉达（NVIDIA，又称英伟达）深陷监管审查、走私疑云与高层人事震荡风暴，牵动全球科技神经。随著美国加强防堵先进AI晶片流向中国，台湾AI伺服器与半导体供应链也面临严格的出口法规检视；与此同时，美国总统特朗普在12月4日亲赴台积电亚利桑那州凤凰城晶圆厂动土典礼，大肆宣传「制造业回流」，再度将台积电推上美中AI争霸的战略前线。在市场恐慌与地缘博弈交织的当下，台湾AI供应链究竟承受何种冲击？",
+              "source": "端傳媒",
+              "group": "端傳媒",
+              "link": "https://theinitium.com/20261210-whatsnew-taiwan-nvidia-scandal-tsmc-impact/",
+              "category": "culture",
+              "categoryLabel": "文化",
+              "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/DSCF0239-copy-2.jpg"
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "体育",
+          "articles": [
+            {
+              "title": "从校园泳池到水立方 18岁重庆姑娘罗名钰如何扛起最后一棒？",
+              "lead": "中新网重庆12月10日电 题：从校园泳池到水立方 18岁重庆姑娘罗名钰如何扛起最后一棒？",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-10/10746293.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            },
+            {
+              "title": "世界羽联总决赛：“梁王”首日赢队友 王祉怡迎关键一战",
+              "lead": "中新网杭州12月10日电(张煜欢)2026汇丰世界羽联世界巡回赛总决赛于9日正式开赛。小组赛首个比赛日，国羽共出战六场比赛，除梁伟铿/王昶在内战中战胜队友陈柏阳/刘毅外，其余五场外战取得3胜2负。10日迎来小组赛第二个比赛日，对于首轮落败的选手来说，这一轮显得至关重要。首轮落败的王祉怡要想获得出线机会，只能背水一战。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-10/10746250.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            }
+          ]
+        },
+        {
+          "key": "society",
+          "label": "民生",
+          "articles": [
+            {
+              "title": "月壤研究新成果：西大团队揭示小行星撞击向月背输水的矿物学证据",
+              "lead": "中新网西安12月10日电 (阿琳娜 李琛)西北大学10日对外公布，该校地球与行星科学学院联合香港大学科研团队，对嫦娥六号月壤样品开展多尺度精细分析，在一块月壤角砾岩中识别出来自碳质球粒陨石的外源物质残留，辨认出皂石、磁铁矿和白云石等典型的水蚀变矿物组合。这是目前月球背面首个含水碳质撞击体残留的直接矿物学和岩相学证据，相关研究成果近日在线发表于国际学术期刊《国家科学评论》(National Science Review)。",
+              "source": "中新網社會",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/sh/2026/12-10/10746266.shtml",
+              "category": "society",
+              "categoryLabel": "民生"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "梁杰财遇害 为何引发中国网络讨伐谷爱凌等亚裔名人？",
+          "lead": "梁杰财遇害后，中国网民要求亚裔名人表态，谷爱凌、欧阳万成等人陷入舆论风暴。事件亦引发外界对名人发声责任、身分认同与群体代表性的讨论。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/cx62p1z336rjo/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "美国众议院通过法案，禁止中国汽车在美国销售",
+          "lead": "法案得到两党议员的大力支持，议员们希望借此保护美国汽车制造商免受中国汽车的竞争冲击，并保护本地就业岗位。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/usa/20261210/congress-china-car-ban/?utm_source=RSS"
+        },
+        {
+          "title": "美联储预测明年加息2次？花旗：不，降息3次！",
+          "lead": "美联储用一份鹰派点阵图，对市场与卖方机构的利率路径预期做出了回应。而花旗在前一天发布的2027年展望给出了几乎相反的判断：一月份最后一次加息",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3787761"
+        },
+        {
+          "title": "SK海力士据报计划在马来西亚建设存储芯片封测厂",
+          "lead": "",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15432480.html"
+        },
+        {
+          "title": "哈萨比斯为AI自我进化划红线：不能脱离人类监督 安全研究投入需增至10倍",
+          "lead": "12月10日，GoogleDeepMind联合创始人、董事长德米斯·哈萨比斯（Demis",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "cnBeta",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1590178.htm"
+        },
+        {
+          "title": "DeepSeek 被曝正寻求 2500 亿美元 IPO 估值：计划春节前提交上市申请，2027 年冲刺科创板",
+          "lead": "IT之家 12 月 10 日消息，据路透社今日报道，DeepSeek 正寻求约 2,500 亿美元 （IT之家注",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "IT之家",
+          "link": "https://www.ithome.com/1/040/041.htm"
+        },
+        {
+          "title": "《Spaceballs：The New One》将于 2027 年 4 月上映",
+          "lead": "1987 年上映的邪典电影《太空炮弹（Spaceballs）》在 40 年后迎来了它的续集。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "Solidot",
+          "link": "https://www.solidot.org/story?sid=86132"
+        },
+        {
+          "title": "A股大手笔“红包雨”来了 多家银行实施分红 国有四大行合计超549亿元",
+          "lead": "上市 银行 即将进入中期分红实施高峰。 11日（本周五）至14日（下周一）， 中国银行 、 交通银行 、 邮储银行",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "https://finance.eastmoney.com/news/1345,202612103952315982.html"
+        },
+        {
+          "title": "前 iOS 灵魂设计师，正在为 AI 重新发明手机",
+          "lead": "如果你是一位有些年头的智能手机玩家，应该还记得，HTC 如日中天的那些年，曾经推出过不少稀奇古怪的手机。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "愛范兒",
+          "link": "https://www.ifanr.com/1700177?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "title": "OpenRoute 年度报告发布：Token 使用量暴涨至 3130 万亿、中国大模型领跑开源",
+          "lead": "OpenRouter 近日发布的《State of AI 2026》报告把这一年的数据摊开了",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "開源中國",
+          "link": "https://www.oschina.net/news/504194/openrouter-ai-state-of-ai-2026"
+        },
+        {
+          "title": "断网八小时「手搓论文」：AI 冲击下，全球校园掀起重回纸笔的复古浪潮",
+          "lead": "早上六点多钟，天还没有亮，身在瑞典的小罗已经起床，准备赶赴一场「考试」。她随身携带厚厚一叠打印出来的文献，以及两根香蕉，进入电脑机房",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261210-international-schools-combat-ai-with-paper-and-pen/"
+        },
+        {
+          "title": "“虚构是我们理解现实的方式”（与导演的对话） (评论: 距离的组织)",
+          "lead": "天使蓝 评论: 距离的组织 评价: 推荐",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17947407/"
+        },
+        {
+          "title": "「人类动物园」：种族歧视如何被包装成娱乐与教育",
+          "lead": "19世纪至20世纪初，欧美盛行举办「人类动物园」（human zoos），公开「展览」来自殖民地的族群。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/c6kg74r21pxpo/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "白宫通讯主任张振熙辞职：特朗普政府的“斗犬”",
+          "lead": "张振熙是特朗普的理想发言人，他的好斗、粗野、粗俗且极具冒犯性的表达成功传达了特朗普白宫的态度。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/usa/20261210/steven-cheung-trump-white-house/?utm_source=RSS"
+        },
+        {
+          "title": "明天起，A股多家银行实施分红，国有四大行合计超549亿元",
+          "lead": "上市银行即将进入中期分红实施高峰。 11日（本周五）至14日（下周一），中国银行、交通银行、邮储银行",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3787787"
+        },
+        {
+          "title": "给山姆做麻薯的立高食品走到台前",
+          "lead": "立高食品的一个任务是，如何能尽量减少“大客户依赖症”，即让自己的客户名单和收入来源变得多样化。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15418745.html"
+        }
+      ],
+      "supplement": {
+        "title": "宁德吉坑隧道火灾致26死：鲍鱼分拣女工未能下车的返乡路｜Whatsnew",
+        "lead": "12月5日，福建宁德沈海高速吉坑隧道发生火灾，造成26人死亡、10人受伤。根据官方通报，事故起于一辆重型半挂货车起火，并产生大量浓烟，导致隧道内58辆车受困。然而，26名遇难者均来自同一辆客车，其余57辆车的驾乘人员均安全撤离。 这辆车牌号为鲁BC3986的客车，从山东开往福建莆田。根据《中国青年报》等多家中国大陆媒体的追踪 报导 ，车上多名乘客是在山东威海从事鲍鱼分拣工作的福建女工，也有在山东经商、准备返乡探亲的乘客。",
+        "body": [
+          "12月5日，福建宁德沈海高速吉坑隧道发生火灾，造成26人死亡、10人受伤。根据官方通报，事故起于一辆重型半挂货车起火，并产生大量浓烟，导致隧道内58辆车受困。然而，26名遇难者均来自同一辆客车，其余57辆车的驾乘人员均安全撤离。这辆车牌号为鲁BC3986的客车，从山东开往福建莆田。",
+          "根据《中国青年报》等多家中国大陆媒体的追踪 报导 ，车上多名乘客是在山东威海从事鲍鱼分拣工作的福建女工，也有在山东经商、准备返乡探亲的乘客。事发时，部分女工已在车上度过约20个小时，客车亦已驶入福建境内。两辆客运大巴，不同的命运 吉坑隧道全长约2.4公里，起火货车距宁德方向的隧道出口约600米。现场示意图显示，涉事客车与起火货车之间仅隔著另一辆货车。",
+          "官方通报及多家中国媒体对幸存者、遇难者家属的采访，还原出事故发生的时间线。12月5日零时许，重型半挂货车在吉坑隧道内起火，货车司机分离车头与挂车后，驾驶车头离开隧道。滞留在隧道内的挂车持续燃烧，产生大量浓烟，隧道内交通受阻。监控画面显示，鲁BC3986客车受阻停下后的7分钟内，火势迅速蔓延，画面中未见乘客下车，其后监控信号中断。"
+        ],
+        "source": "端傳媒",
+        "group": "端傳媒",
+        "link": "https://theinitium.com/20261210-whatsnew-china-ningde-tunnel-fire/",
+        "category": "culture",
+        "categoryLabel": "文化",
+        "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/GettyImages-2308400298-copy.jpg"
+      },
+      "stats": {
+        "visible": 38,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 16,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "紐約時報×5",
+          "華爾街見聞×3",
+          "端傳媒×3",
+          "BBC×2",
+          "cnBeta×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 2,
+        "groupCap": 8
+      }
+    },
+    "en": {
+      "lang": "en",
+      "headline": {
+        "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+        "lead": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
+        "body": [
+          "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister."
+        ],
+        "source": "BBC News",
+        "group": "BBC",
+        "link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "categoryLabel": "Top News",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b147/live/ee7d19f0-f244-11f1-99b6-a35a62fa4264.jpg",
+        "consensus": 5
+      },
+      "secondary": {
+        "title": "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO",
+        "lead": "At least 40 civilians have been killed as the war in Ukraine increasingly spills into European waters",
+        "source": "NYT World",
+        "group": "紐約時報",
+        "link": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
+        "category": "world",
+        "categoryLabel": "World",
+        "consensus": 5
+      },
+      "sections": [
+        {
+          "key": "world",
+          "label": "World",
+          "articles": [
+            {
+              "title": "Foreign prison officers in England and Wales to keep jobs as government steps in",
+              "lead": "Source confirms immigration paperwork will be issued to hundreds of foreign prison staff by 31 December deadline UK politics live – latest updates Hundreds of prison officers from overseas in England and Wales hoping to",
+              "source": "Guardian World",
+              "group": "Guardian",
+              "link": "https://www.theguardian.com/society/2026/dec/10/overseas-prison-officers-england-wales-keep-jobs",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://i.guim.co.uk/img/media/597b0c471f88401abced95003a2517cbbffb9ddb/186_78_1818_1455/master/1818.jpg?width=140&quality=85&auto=format&fit=max&s=5027f12747a021e3f0c0bf6a141acefd",
+              "consensus": 5
+            },
+            {
+              "title": "Colombia’s President Says He Was Targeted in a Drone Attack",
+              "lead": "President Abelardo De La Espriella said a drone armed with explosives had targeted his helicopter. Instead, it killed a woman blocks from the landing pad.",
+              "source": "NYT World",
+              "group": "紐約時報",
+              "link": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-colombia-tmcw/09int-colombia-tmcw-mediumSquareAt3X.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Hong Kong government adopts agentic AI to protect systems, critical infrastructure",
+              "lead": "The Hong Kong government has “urgently” adopted agentic artificial intelligence to protect its internal systems and the city’s critical infrastructure, including the banking sector",
+              "source": "SCMP",
+              "group": "SCMP",
+              "link": "https://www.scmp.com/news/hong-kong/society/article/3377542/hong-kong-government-adopts-agentic-ai-protect-systems-critical-infrastructure",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/10/dcb9e57b-c535-486b-94fd-bdeb51bb92b1_38669e65.jpg?itok=QSDH5xwD&v=1796881089",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "Business",
+          "articles": [
+            {
+              "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+              "lead": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
+              "source": "BBC Business",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cef0/live/119dc520-f3f7-11f1-8195-9b194497d3ab.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "US government shutdown looms as Senate holds out for sweeping funding deal",
+              "lead": "House of Representatives has passed a narrow bill to keep the government funded until March",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/f16b0234-29bb-4843-ba09-9f56c5de5822?syn-25a6b1a6=1",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F68c394cb-9360-4ba6-af4f-b8f6b9104c68.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+              "consensus": 5
+            },
+            {
+              "title": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow",
+              "lead": "Traditional US allies are increasingly looking to chart a future beyond reliance on Washington.",
+              "source": "Al Jazeera",
+              "group": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow?traffic_source=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "consensus": 5
+            },
+            {
+              "title": "Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?",
+              "lead": "Hedge funds fell for a third straight month in November as technology volatility and an unwinding AI trade hit several major strategy types.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html",
+              "category": "business",
+              "categoryLabel": "Business"
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "Technology",
+          "articles": [
+            {
+              "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+              "lead": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+              "source": "TechCrunch",
+              "group": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            },
+            {
+              "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+              "lead": "This week, the US took its first steps toward prosecuting three men accused of helping Megaspeed and other companies smuggle Nvidia chips into China in violation of US export controls.",
+              "source": "Ars Technica",
+              "group": "Ars Technica",
+              "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-DOJ-Nvidia-chip-smuggling-charges-1152x648-1796848878.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+              "lead": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations",
+              "source": "The Verge",
+              "group": "The Verge",
+              "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "articles": [
+            {
+              "title": "Champions League: Real Madrid deliver statement victory against Arsenal",
+              "lead": "Real Madrid made a major statement with a 4-2 victory away to Arsenal in the Champions League. Kylian Mbappé scored twice, with both goals coming in the opening 20 minutes.",
+              "source": "France24",
+              "group": "France24",
+              "link": "https://www.france24.com/en/tv-shows/sports/20261210-champions-league-real-madrid-deliver-a-statement-victory-against-arsenal",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://s.france24.com/media/display/39d8fd86-f445-11f1-aede-f11af202405b/w:1024/p:16x9/AFP-20261209-bretonhernandez-arsenalf261209-npC7v-v1-MidRes-ArsenalFcVRealMadri.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "People with MND can still contribute - Slater's 'life-changing' role",
+              "lead": "Ed Slater, who retired from rugby after being diagnosed with MND, says his new role as an analyst for Worcester Warriors is \"life-changing\".",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cqrkgp0jzvvxo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/06b1/live/b64c1770-f3bb-11f1-b002-47edb454bc46.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Japan to stick with Eddie Jones as coach through 2027 Rugby World Cup",
+              "lead": "Jones, whose mother is Japanese, has a good pedigree at the World Cup, having led his native Australia to the 2003 final and Japan to a famous victory over South Africa in 2015.",
+              "source": "Japan Times",
+              "group": "Japan Times",
+              "link": "https://www.japantimes.co.jp/sports/2026/12/10/more-sports/eddie-jones-brave-blossoms/",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/10/578555.jpg"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "Culture",
+          "articles": [
+            {
+              "title": "‘Werwulf’ First Reactions: Robert Eggers’ Latest Is the ‘Most Evil,’ ‘Gruesome’ Film of the Year With a ‘Bone-Chilling Performance’ From Aaron Taylor-Johnson",
+              "lead": "Robert Eggers’ “Werwulf” has finally been unveiled to the film press, and first reactions indicate the director has made his bleakest, most disgusting and depraved horror movie yet.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/film/news/werwulf-first-reactions-robert-eggers-horror-movie-1236969622/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/werewulf.png",
+              "consensus": 5
+            },
+            {
+              "title": "Berlinale World Premieres Include ‘The Housekeeper’ Starring Anthony Hopkins, ‘Return of Stanley Atwell’ With Nicholas Galitzine and Beatles Series ‘Hamburg Days’",
+              "lead": "The Berlinale has revealed the first films and series to join the previously announced opening film, “Zoma,” in the official selection of next year’s festival, which runs Feb. 10-21.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/film/global/berlinale-the-housekeeper-return-of-stanley-atwell-1236970720/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/05/THE_HOUSEKEEPER_CANNES_DISTRIBUTOR_STILL_0059.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "science",
+          "label": "Science",
+          "articles": [
+            {
+              "title": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
+              "lead": "Researchers have created a tiny chip that reliably transforms a single color of laser light into three entirely new colors. An ingenious arrangement of microscopic rings overcomes a longstanding engineering challenge",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 4
+            },
+            {
+              "title": "Chiding EPA, scientists say it’s clear climate change impacts health",
+              "lead": "Earlier this year, the US Environmental Protection Agency finally rescinded its 2009 endangerment finding, which had concluded that greenhouse gas emissions qualified as air pollution under the Clean Air Act.",
+              "source": "Ars Technica",
+              "group": "Ars Technica",
+              "link": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/",
+              "category": "science",
+              "categoryLabel": "Science",
+              "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2192313726-1024x648.jpg"
+            },
+            {
+              "title": "Man starts seeing his cat’s eyes on human faces after brain surgery",
+              "lead": "A rare neurological condition causes a man to see features of his cat on human faces, revealing a surprising way in which the brain blends memory with reality.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261208005142.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "House passes bill to limit stock trading by top government officials",
+          "lead": "The bipartisan bill bars officeholders to buy stocks from publicly",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "Guardian World",
+          "link": "https://www.theguardian.com/us-news/2026/dec/09/house-stock-trading-restrictions-government-officials"
+        },
+        {
+          "title": "Colombian president says his helicopter was targeted in fatal drone attack",
+          "lead": "A woman was killed when a drone crashed into a house in what",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "As Ukraine War Weighs on Russians, Putin Holds Marathon Annual News Conference",
+          "lead": "President Vladimir V. Putin’s annual news conference is a centerpiece",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "NYT World",
+          "link": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html"
+        },
+        {
+          "title": "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
+          "lead": "Chip giant missed 10-Q filing deadline after flagging ‘material",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Howie B finds a new creative frontier in Japan’s emerging AI-assisted music scene",
+          "lead": "The trip-hop veteran teams up with Tokyo project QxQx to explore how",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/culture/2026/12/10/music/howie-b-qxqx-ai/"
+        },
+        {
+          "title": "Israeli parliament to vote on installing new government led by Gadi Eisenkot",
+          "lead": "Israel will get a new prime minister on Thursday if parliament votes",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "France24",
+          "link": "https://www.france24.com/en/middle-east/20261210-israeli-parliament-to-vote-on-installing-new-government-led-by-gadi-eisenkot"
+        },
+        {
+          "title": "Trump administration revokes American Bar Association's role accrediting law schools in escalating feud",
+          "lead": "The Trump administration on Wednesday stripped the leading US",
+          "category": "society",
+          "categoryLabel": "Society",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/10/trump-american-bar-association-accrediting-law-schools.html"
+        },
+        {
+          "title": "Eisenkot’s minority government set for confidence vote",
+          "lead": "Eisenkot’s minority government set for confidence vote",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkots-minority-government-set-for-confidence-vote?traffic_source=rss"
+        },
+        {
+          "title": "Southeast Asia’s data centre boom hits wall amid US curbs on China’s chip access: sources",
+          "lead": "A wave of construction halts has swept through Southeast Asia’s",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "SCMP",
+          "link": "https://www.scmp.com/tech/policy/article/3377526/southeast-asias-data-centre-boom-hits-wall-amid-us-curbs-chinas-chip-access-sources"
+        },
+        {
+          "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+          "lead": "The expansion will put Muse in front of more people in a format that",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
+        },
+        {
+          "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
+          "lead": "CAPE CANAVERAL, Fla.—The chief executive of Blue Origin, Dave Limp",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/"
+        },
+        {
+          "title": "Anker’s 140W charger can power four gadgets at once, and it’s down to $60",
+          "lead": "Anker’s 140W charger can power two laptops simultaneously.",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale"
+        },
+        {
+          "title": "‘Black Doves’ Renewed for Season 3 at Netflix",
+          "lead": "“Black Doves,” Netflix’s spy thriller starring Keira Knightley",
+          "category": "culture",
+          "categoryLabel": "Culture",
+          "source": "Variety",
+          "link": "https://variety.com/2026/tv/global/black-doves-renewed-season-3-at-netflix-1236970094/"
+        },
+        {
+          "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
+          "lead": "Scientists have uncovered a potential explanation for how major",
+          "category": "science",
+          "categoryLabel": "Science",
+          "source": "ScienceDaily",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm"
+        },
+        {
+          "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+          "lead": "Huang's conduct has led to several investigations into Nvidia's",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Fed defies Trump with interest rate rise and ‘hawkish’ projections",
+          "lead": "Central bank increases borrowing costs for second time in 2026",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/15c39cff-b87a-4f08-8e9f-67baf2901f96?syn-25a6b1a6=1"
+        }
+      ],
+      "supplement": {
+        "title": "Rita Moreno Admits She Was ‘Jealous’ of Ariana DeBose’s Success After Playing Anita in ‘West Side Story’ Because She ‘Couldn’t Get a Job’ After Her Oscar Win",
+        "lead": "Rita Moreno recently opened up about feeling jealousy towards Ariana DeBose when the actress took on the role of Anita in Steven Spielberg’s 2021 adaptation of the Broadway show “West Side Story.",
+        "body": [
+          "Rita Moreno recently opened up about feeling jealousy towards Ariana DeBose when the actress took on the role of Anita in Steven Spielberg’s 2021 adaptation of the Broadway show “West Side Story.” Moreno had originated the role 60 years earlier for the original film alongside Natalie Wood, George Chakiris and more, for which she won […]"
+        ],
+        "source": "Variety",
+        "group": "Variety",
+        "link": "https://variety.com/2026/film/news/rita-moreno-arianna-debose-anita-west-side-story-oscar-win-1236971000/",
+        "category": "culture",
+        "categoryLabel": "Culture",
+        "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-515031600.jpg",
+        "consensus": 5
+      },
+      "stats": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 19,
+        "maxGroupShare": 11,
+        "categories": 8,
+        "topGroups": [
+          "Variety×4",
+          "BBC×3",
+          "Ars Technica×3",
+          "ScienceDaily×3",
+          "紐約時報×2",
+          "SCMP×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  },
+  "meta": {
+    "generatedAt": "2026-12-10T10:13:58.212Z",
+    "sources": {
+      "configured": 36,
+      "ok": 36,
+      "zhSources": 20,
+      "enSources": 16,
+      "failed": []
+    },
+    "funnels": {
+      "zh": {
+        "fetched": 801,
+        "lang": 455,
+        "fresh": 408,
+        "denoised": 407,
+        "deduped": 387
+      },
+      "en": {
+        "fetched": 801,
+        "lang": 346,
+        "fresh": 327,
+        "denoised": 323,
+        "deduped": 313
+      }
+    },
+    "layout": {
+      "zh": {
+        "visible": 38,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 16,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "紐約時報×5",
+          "華爾街見聞×3",
+          "端傳媒×3",
+          "BBC×2",
+          "cnBeta×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 2,
+        "groupCap": 8
+      },
+      "en": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 19,
+        "maxGroupShare": 11,
+        "categories": 8,
+        "topGroups": [
+          "Variety×4",
+          "BBC×3",
+          "Ars Technica×3",
+          "ScienceDaily×3",
+          "紐約時報×2",
+          "SCMP×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  }
+}

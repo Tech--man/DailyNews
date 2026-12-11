@@ -1,0 +1,923 @@
+{
+  "issue": 87,
+  "date": "2026-12-11",
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "lunar": {
+    "zh": "农历冬月初三 · 大雪",
+    "en": "3rd day of the 11th lunar month · Major Snow"
+  },
+  "editions": {
+    "zh": {
+      "lang": "zh",
+      "headline": {
+        "title": "（经济观察）中央经济工作会议为民营企业送三颗“定心丸”",
+        "lead": "中新社北京12月11日电 (记者 刘亮)中央经济工作会议12月9日至10日在北京举行。从优化金融供给到解决拖欠账款问题，一系列政策部署为明年民营企业发展送上“定心丸”。",
+        "body": [
+          "中新社北京12月11日电 (记者 刘亮)中央经济工作会议12月9日至10日在北京举行。",
+          "从优化金融供给到解决拖欠账款问题，一系列政策部署为明年民营企业发展送上“定心丸”。"
+        ],
+        "source": "中國新聞網",
+        "group": "中新社",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-11/10747079.shtml",
+        "category": "top",
+        "categoryLabel": "要闻"
+      },
+      "secondary": {
+        "title": "中央经济工作会议定调2027：就业跃升为最大关切",
+        "lead": "亚洲协会在发给BBC中文的分析中预计，2027年中国增长目标将定在4.5%左右；北京将维持大体支持性的财政和货币立场，但财政赤字不会大幅扩张。",
+        "source": "BBC中文",
+        "group": "BBC",
+        "link": "https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "categoryLabel": "国际",
+        "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e7e5/live/2c361ab0-f553-11f1-8195-9b194497d3ab.jpg"
+      },
+      "sections": [
+        {
+          "key": "top",
+          "label": "要闻",
+          "articles": [
+            {
+              "title": "李强主持召开国务院常务会议",
+              "lead": "李强主持召开国务院常务会议",
+              "source": "中國新聞網",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gn/2026/12-11/10747083.shtml",
+              "category": "top",
+              "categoryLabel": "要闻"
+            },
+            {
+              "title": "家人称美国地震学家陈友麟在中国被秘密审判",
+              "lead": "陈友麟曾在美国政府资助下开展有关朝鲜核试验的研究，2024年在中国被拘押，当局指控他从事间谍活动。其妻子表示，中国于10月对其案件进行了闭门审理。 Yufang Rong, via Reuters 陈友麟与妻子荣玉仿，照片拍摄日期不详。陈友麟曾在美国政府资助下开展有关朝鲜核试验的研究，2024年在中国被拘押。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/world/20261211/china-trump-north-korea-seismologist-trial/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "商务部党组传达学习中央经济工作会议精神：培育和激发内需潜力 优化消费品以旧换新政策",
+              "lead": "据商务部网站，12月11日，商务部党组书记、部长王文涛主持召开党组会议，传达学习中央经济工作会议精神，研究部署贯彻落实工作。在京党组同志参加会议。 会议认为，习近平总书记的重要讲话高屋建瓴、内涵丰富、谋远谋实，具有很强的政治性、思想性、指导性，系统总结2026年经济工作，深入分析当前经济形势，全面部署2027年经济工作，为做好商务工作指明了方向、提供了根本遵循。",
+              "source": "東方財富",
+              "group": "東方財富",
+              "link": "https://finance.eastmoney.com/news/1345,202612113953588141.html",
+              "category": "top",
+              "categoryLabel": "要闻"
+            },
+            {
+              "title": "艾森科特成为以色列新总理 将如何改变这个国家？",
+              "lead": "这位前军方首长率领以色列史上最多元化的执政联盟，将内塔尼亚胡赶下台。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cwp83ldeym1xo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1b0c/live/f9e62e80-f4a1-11f1-a11e-7d1d67700488.jpg"
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "财经",
+          "articles": [
+            {
+              "title": "视频丨中央经济工作会议给楼市划了哪些重点？",
+              "lead": "明年楼市风向怎么走？中央经济工作会议用100多字定了调，那么其中到底传递了哪些信息？听听老杨房怎么说！",
+              "source": "中新網財經",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cj/2026/12-11/10747015.shtml",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "加息已被定价！日本央行下周的议息会议该看什么?",
+              "lead": "日本央行下周将政策利率上调25个基点至1.5%，几乎已成定局。 追风交易台消息，12月10日，摩根大通日本经济研究Ayako Fujita团队报告指出，日本行长植田和男自10月会议以来反复使用\"在每次会议上做出适当决定，包括下一次会议\"这一表述，这应被视为刻意的沟通策略。 市场已完全消化本次12月加息，焦点转向之后的路径。 报告预计， 日本央行将维持季度加息节奏，继12月加息后，下一次加息将在明年3月进行。",
+              "source": "華爾街見聞",
+              "group": "華爾街見聞",
+              "link": "https://wallstreetcn.com/articles/3787867",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "Microsoft .NET Framework存在远程代码执行漏洞，国家互联网应急中心提醒",
+              "lead": "据国家互联网应急中心，2026年12月9日，国家信息安全漏洞共享平台（CNVD）收录了Microsoft .NET Framework远程代码执行漏洞（CNVD-2026-50953，对应CVE-2026-142748）。未经身份认证的攻击者可远程利用漏洞，以Web应用程序权限在目标服务器执行任意代码。目前，官方已发布新版本进行修复，漏洞技术细节与PoC已公开，CNVD建议受影响用户单位立即升级至最新版本。",
+              "source": "界面新聞",
+              "group": "界面",
+              "link": "https://www.jiemian.com/article/15438730.html",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 2
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "科技",
+          "articles": [
+            {
+              "title": "旅行者1号恢复向地球发送工程数据",
+              "lead": "美国宇航局（NASA）12月8日确认，旅行者1号探测器已恢复向地球发送工程数据。此前在11月14日，探测器意外停止传输数据，但仍持续发射一种被称为载波信号的无线电信号。该信号通常用于承载科学数据和工程数据，并传回地面天线。 阅读全文",
+              "source": "cnBeta",
+              "group": "cnBeta",
+              "link": "https://www.cnbeta.com.tw/articles/science/1590380.htm",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 3
+            },
+            {
+              "title": "旅行者 1 号恢复发送工程数据",
+              "lead": "12 月 8 日 NASA 旅行者 1 号探测器恢复向地球传回工程数据。该探测器于 11 月 14 日意外停止传输数据，但仍持续发射无法解读的载波信号。这次恢复传回的工程数据/遥测数据能反映探测器当前的运行状态和健康状况。在任务团队对飞行数据子系统（Flight Data Subsystem，FDS）进行重置后，遥测数据重新开始传回地球。FDS 是一台机载计算机，负责对探测器的工程数据和科学数据进行打包处理，然后再将其发送回地球。",
+              "source": "Solidot",
+              "group": "Solidot",
+              "link": "https://www.solidot.org/story?sid=86143",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 3
+            },
+            {
+              "title": "NASA 旅行者 1 号恢复向地球发送工程数据，已持续运行 49 年",
+              "lead": "IT之家 12 月 11 日消息，据美国国家航空航天局（NASA）官网 12 月 10 日通报，旅行者 1 号已于 12 月 8 日恢复向地球发送工程数据（遥测），该数据用于反映探测器自身的健康状态。 通报称，旅行者 1 号在 11 月 14 日突然停止发送数据，但 载波信号仍在持续发射 。澳大利亚堪培拉的深空网天线锁定了该信号，只是信号中没有携带数据内容。",
+              "source": "IT之家",
+              "group": "IT之家",
+              "link": "https://www.ithome.com/1/040/644.htm",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 3
+            }
+          ]
+        },
+        {
+          "key": "world",
+          "label": "国际",
+          "articles": [
+            {
+              "title": "第五届国际茶日纪念活动在联合国教科文巴黎总部举行",
+              "lead": "中新网巴黎12月11日电 由联合国教科文组织协会与法中文化艺术交流中心共同主办的第五届国际茶日纪念活动当地时间9日在联合国教科文组织巴黎总部举行。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-11/10746955.shtml",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "Muse登陆台湾香港：AI代理能做什么？风险怎么防？",
+              "lead": "人工智能代理能协助用户「办事」，但科技专家警告，免费的应用背后有代价，大量个资或会被科技公司利用。「你觉得Meta和Muse会做慈善吗？大家要醒一醒，不要只顾著使用，你使用会贡献很多资料。」",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cq702yd3896yo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0194/live/bb2ff9d0-f548-11f1-a177-cdd300155b36.jpg"
+            },
+            {
+              "title": "英伟达丑闻搅动国际局势，欧洲重新调整与中美关系",
+              "lead": "欧洲多年来一直夹在美中争夺经济与技术霸权的激烈竞争中间。随着英伟达间谍丑闻加剧各方猜疑，欧洲不得不在自身经济利益与国家安全利益的冲突中寻求平衡。 Stephanie Lecocq/Reuters 随着英伟达间谍丑闻加剧各方的猜疑，欧洲正在重新调整与北京和华盛顿的关系。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/business/20261211/nvidia-europe-asml-us/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "在英伟达丑闻中，站在对立面的万斯与鲁比奥",
+              "lead": "两人被视为2028年共和党总统候选人的主要竞争者。他们为同一位总统效力，但在伊朗战争、人工智能的崛起等重大议题上存在分歧。黄仁勋事件更让他们站在了对立面。 Gabriela Bhaskar and Haiyun Jiang/The New York Times 副总统万斯带有孤立主义倾向，而国务卿鲁比奥则更像是共和党传统派系中的一名鹰派人物。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/usa/20261211/rubio-vance-nvidia/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "文化",
+          "articles": [
+            {
+              "title": "以色列内塔尼亚胡时代落幕：艾森科特少数政府能撑多久？｜Whatsnew",
+              "lead": "以色列10月大选后逾一月新政府终于底定，由前国防军参谋总长艾森科特（Gadi Eisenkot）成为总理，前后执政近20年的内塔尼亚胡在不情愿中下台，誓言坚决反对新一届政府。 以色列国会席次共120席，《路透社》 报导 ，艾森科特在12月10日的国会信任投票中以58票赞成、50票反对、12票弃权，拿下总理一职。以色列深陷与黎巴嫩、加沙及伊朗等战争，包括美国在内的主要西方盟友逐渐减少对以支持。",
+              "source": "端傳媒",
+              "group": "端傳媒",
+              "link": "https://theinitium.com/20261211-whatsnew-israel-eisenkot-minority-government-netanyahu/",
+              "category": "culture",
+              "categoryLabel": "文化",
+              "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/AP26344795707688.jpg"
+            },
+            {
+              "title": "2027北京图书订货会将首次推出“直播秀”首开线上分会场",
+              "lead": "中新网北京12月11日电 (记者 应妮)记者从11日在京举行的新闻发布会获悉，2027(第39届)北京图书订货会将于2027年1月8日至10日在中国国际展览中心(朝阳馆)举办。",
+              "source": "中新網文化",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cul/2026/12-11/10747056.shtml",
+              "category": "culture",
+              "categoryLabel": "文化"
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "体育",
+          "articles": [
+            {
+              "title": "WTT香港总决赛：王楚钦/孙颖莎晋级混双决赛",
+              "lead": "中新社香港12月11日电 (记者 赵静怡)2026年世界乒乓球职业大联盟(WTT)香港总决赛11日在香港进入第三日角逐，中国组合王楚钦/孙颖莎以3:2战胜巴西组合雨果·卡尔德拉诺/高桥·布鲁娜，晋级混双决赛。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-11/10746883.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            },
+            {
+              "title": "15岁小将周苡竹单板U池世界杯首秀即夺冠",
+              "lead": "新华社张家口12月11日电 11日，在河北张家口崇礼云顶滑雪公园举行的2026-2027赛季国际雪联单板滑雪U型场地技巧(U池)世界杯女子决赛中，首次参加世界杯赛事的15岁中国小将周苡竹夺得冠军。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-11/10746783.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            }
+          ]
+        },
+        {
+          "key": "society",
+          "label": "民生",
+          "articles": [
+            {
+              "title": "2026年辽宁省养老护理骨干人才培训班在沈阳举办",
+              "lead": "中新网沈阳12月11日电 (记者 李𬀪)记者11日自辽宁省民政厅获悉，为落实辽宁省《关于加强养老服务人才队伍建设的实施意见》和《辽宁省养老服务技能人才职业化水平提升方案》，辽宁省民政厅近日在沈阳市举办了2026年全省养老护理骨干人才培训班。",
+              "source": "中新網社會",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/sh/2026/12-11/10747053.shtml",
+              "category": "society",
+              "categoryLabel": "民生"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "梁杰财之死让未成年人司法量刑问题成为焦点",
+          "lead": "本案中两名年龄较小的袭击者将在家庭法院受审。一些政界人士和因梁杰财遇害而感到愤怒的人呼吁重新审视纽约州法律",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/usa/20261211/subway-attack-liang-jiecai-family-court/?utm_source=RSS"
+        },
+        {
+          "title": "「在街上不要说中文」：东京推人落轨案后，在日华人夹在悲伤与敌意之间",
+          "lead": "案发后，前往悼念的人群中有中国留学生和在日华人，但他们也成为网络谩骂的目标，有人甚至不敢在外说中文。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/cvy0e62kd857o/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "医疗卫生强基工程有何挑战，如何破局？｜中央经济工作会议解读",
+          "lead": "当前，我国医疗卫生服务体系的短板仍在基层。",
+          "category": "top",
+          "categoryLabel": "要闻",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15438703.html"
+        },
+        {
+          "title": "国常会：听取要素市场化配置综合改革试点进展情况汇报，审议通过《国务院关于修改和废止部分行政法规的决定（草案）》",
+          "lead": "国务院总理李强12月11日主持召开国务院常务会议，深入学习贯彻习近平总书记在中央经济工作会议上的重要讲话精神",
+          "category": "top",
+          "categoryLabel": "要闻",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3787903"
+        },
+        {
+          "title": "内地-澳门跨境支付通 12 月 14 日上线：双向即时转账、自动推荐最优汇率，个人对个人免手续费",
+          "lead": "IT之家 12 月 11 日消息，中国人民银行今日宣布，为深化内地与澳门金融合作，满足两地居民安全、高效、便捷的跨境汇款需求，中国人民银行",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "IT之家",
+          "link": "https://www.ithome.com/1/040/685.htm"
+        },
+        {
+          "title": "Omdia：2027年全球智能手机出货量跌破10亿部 均价将创纪录达636美元",
+          "lead": "市场研究机构Omdia最新报告显示，2027年全球智能手机出货量预计同比下滑8.4%，至9.825亿部。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "cnBeta",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1590366.htm"
+        },
+        {
+          "title": "一高危 Windows 漏洞正被大规模利用",
+          "lead": "微软本周二释出的例行安全更新修复了一个高危漏洞 CVE-2026-142748 aka NemesIIS。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "Solidot",
+          "link": "https://www.solidot.org/story?sid=86144"
+        },
+        {
+          "title": "知名牛散重仓股！华正新材拟50亿元加码算力、半导体领域",
+          "lead": "方文艳“重金押注”的 华正新材 ，拟大手笔投资加码算力、 半导体 领域。 12月11日晚",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "東方財富",
+          "link": "https://finance.eastmoney.com/news/1345,202612113953605137.html"
+        },
+        {
+          "title": "老板的需求比战斗机还难追，珠海航展 AI 干活，我看飞机",
+          "lead": "12 月的珠海，连空气里都带着航空煤油和海风混合的躁动。 对军迷和科技爱好者来说，珠海航展是两年一度的狂欢。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "愛范兒",
+          "link": "https://www.ifanr.com/1700537?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "title": "华人厨师梁杰财遇害，如何引爆美国司法、政治和舆论之争？",
+          "lead": "广东恩平籍厨师梁杰财（Jacky Jie Cai Liang）2022年来到美国，在布鲁克林班森贺几家粤菜馆当过厨师，挣钱供养患病的妻子",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261211-international-jacky-liang-death-explainer/"
+        },
+        {
+          "title": "《飞向太空》：在一切不可逆之前追问科学的本质 (评论: 飞向太空)",
+          "lead": "东云明白 评论: 飞向太空 评价: 力荐",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17949056/"
+        },
+        {
+          "title": "黄仁勋称将重塑英伟达海外业务，以防范走私",
+          "lead": "这将是英伟达的一次重大转变。黄仁勋表示，英伟达将不再把芯片卖断给海外中间商，而是只允许中间商组装超级计算机，再由英伟达对外出租",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/technology/20261211/nvidia-ceo-jensen-huang-hearing/?utm_source=RSS"
+        },
+        {
+          "title": "奥斯威辛幸存者吉内特·科林卡逝世 终年101岁",
+          "lead": "她将人生后半段投入向年轻一代讲述大屠杀历史。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/c51k9yyzg7yjo/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "山东辖区召开上市公司股票回购增持座谈会",
+          "lead": "日前，山东证监局联合省委金融办、省国资委、人民银行山东省分行召开山东辖区上市公司股票回购增持座谈会，引导辖区上市公司",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15438828.html"
+        },
+        {
+          "title": "算力融资担忧暂缓，纳指100期货转涨，油价重挫5%，金银走高",
+          "lead": "AI基建可持续性担忧与美国顽固通胀共同施压，周五全球股市一度下挫，避险买盘推动主权债券价格走高。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3787870"
+        },
+        {
+          "title": "茅台股价创年内新高！总市值逼近2万亿元 年内11股市值增超千亿",
+          "lead": "今日（12月11日），A股“股价一哥” 贵州茅台 再度拉升，收报1542元，全天涨幅1.08%。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "https://stock.eastmoney.com/news/11215,202612113953548627.html"
+        }
+      ],
+      "supplement": {
+        "title": "【不端著 Podcast EP06】在国安牢狱里的三年：成蕾的自由与失去",
+        "lead": "2020 年 8 月，任职于中国环球电视网（CGTN）的澳籍华裔财经主播成蕾，遭中国国安带走，最终因「为境外非法提供国家秘密罪」被判刑。一夜之间，她失去姓名，成为编号 003 的囚犯，身陷囹圄 1154 天。 有人说，在监狱里待了多久，出来后就得花同样的时间才能复原。但成蕾在 2023 年 10 月获释返澳后，短短一两个月便重返新闻工作、提笔写书、参与话剧改编。她笑称，自己「一直到 2050 年都排满了」。",
+        "body": [
+          "2020 年 8 月，任职于中国环球电视网（CGTN）的澳籍华裔财经主播成蕾，遭中国国安带走，最终因「为境外非法提供国家秘密罪」被判刑。一夜之间，她失去姓名，成为编号 003 的囚犯，身陷囹圄 1154 天。有人说，在监狱里待了多久，出来后就得花同样的时间才能复原。",
+          "但成蕾在 2023 年 10 月获释返澳后，短短一两个月便重返新闻工作、提笔写书、参与话剧改编。她笑称，自己「一直到 2050 年都排满了」。本期节目，我们邀请成蕾作客「不端著」，再次谈起她在中国经历的牢狱之灾，回望在「指定居所监视居住」期间，面对 24 小时无死角的监视，她如何与无尽的虚无对抗，守住内心的自由。",
+          "🎙️ 本集来宾 成蕾｜澳籍华裔记者、主播，现任澳洲 News24 主持人及专栏作者，曾任中国环球电视网（CGTN）及美国财经媒体 CNBC 主播，著有回忆录《如果墙能说话》。📅 「不端著」Podcast播出资讯：每两周的周五更新一集。期待你跟我们分享想法，邮箱地址：podcast@theinitium.com 【制作团队】 出品：端传媒音频 监制：陈婉容 主持：Keira 制作人：Kelly、Freya 剪辑：王伯维 主题音乐：Butterstone〈Calmion〉"
+        ],
+        "source": "端傳媒",
+        "group": "端傳媒",
+        "link": "https://theinitium.com/20261211-initium-audio-mainlan-cheng-lei-a-memoir-of-freedom/",
+        "category": "culture",
+        "categoryLabel": "文化",
+        "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/ep6_cms.jpg"
+      },
+      "stats": {
+        "visible": 38,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 15,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "BBC×3",
+          "紐約時報×3",
+          "東方財富×3",
+          "華爾街見聞×3",
+          "端傳媒×3"
+        ],
+        "headlineTier": "lead",
+        "headlineConsensus": 1,
+        "groupCap": 8
+      }
+    },
+    "en": {
+      "lang": "en",
+      "headline": {
+        "title": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
+        "lead": "Department store says customer data stolen as intelligence agency boss says ‘literally hundreds of criminal cyber actors involved’ LIVE",
+        "body": [
+          "Department store says customer data stolen as intelligence agency boss says ‘literally hundreds of criminal cyber actors involved’ LIVE: Australia cyber-attacks – latest news and updates Get our breaking news email , free app or daily news podcast The prime minister, Anthony Albanese, says he knows people are concerned about this week’s cyber-attacks but the community should be reassured the nation had been “preparing for this” and Australia was not being singled out.",
+          "Albanese held a press conference on Friday with his home affairs minister, as major supermarket chain Woolworths remained offline for a fourth day, and the attacks spread to a federal government department.",
+          "Sign up for the Breaking News Australia email Continue reading..."
+        ],
+        "source": "Guardian World",
+        "group": "Guardian",
+        "link": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
+        "category": "world",
+        "categoryLabel": "World",
+        "image": "https://i.guim.co.uk/img/media/5afa03d6ebb5fa632d8aada8b20408c28762d72c/278_0_6532_5226/master/6532.jpg?width=140&quality=85&auto=format&fit=max&s=06904cf146489039dc1bd5d155639d5a",
+        "consensus": 5
+      },
+      "secondary": {
+        "title": "Bessent’s market interventions fade as investors bet against ‘the house’",
+        "lead": "The yen gives up nearly all the gains sparked by intervention, while buybacks have failed to lift US Treasuries",
+        "source": "Financial Times",
+        "group": "FT",
+        "link": "https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada?syn-25a6b1a6=1",
+        "category": "business",
+        "categoryLabel": "Business",
+        "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fef774b70-a7b0-496f-ad50-0f16c9859093.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+        "consensus": 5
+      },
+      "sections": [
+        {
+          "key": "world",
+          "label": "World",
+          "articles": [
+            {
+              "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
+              "lead": "This blog is now closed Exclusive: Woolworths cyber-attack was far greater than reported Australian attorney general’s department hit by cyber-attack as Woolworths remains offline Albo said that “we are in an active",
+              "source": "Guardian World",
+              "group": "Guardian",
+              "link": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://i.guim.co.uk/img/media/04378f6e2f5179fdacf9e821b29fa83b5a20e882/295_0_2952_2363/master/2952.jpg?width=140&quality=85&auto=format&fit=max&s=84448f8fb1a3e249fce28ae652bc51b6",
+              "consensus": 5
+            },
+            {
+              "title": "Who Are the Leaders of Germany’s 1st Far-Right State Government Since 1945?",
+              "lead": "The Alternative for Germany took power in an eastern state on Tuesday. It has since announced an all-male cabinet and appointed people with both extremist and centrist backgrounds.",
+              "source": "NYT World",
+              "group": "紐約時報",
+              "link": "https://www.nytimes.com/2026/12/11/world/europe/afd-government-cabinet-ministers.html",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-germany-1-tfbw/11int-germany-1-tfbw-mediumSquareAt3X.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Chinese leader Xi Jinping to set out stance on economic growth at Miami G20 summit",
+              "lead": "Chinese President Xi Jinping will head to the United States for the G20 summit next week between December 13 and 16, Beijing has announced.",
+              "source": "SCMP",
+              "group": "SCMP",
+              "link": "https://www.scmp.com/news/china/diplomacy/article/3377716/china-confirms-xi-jinping-will-travel-miami-g20-summit-latest-donald-trump-meeting",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/69c0e36c-3607-47d0-929a-95dda5f6cf27_9f4877df.jpg?itok=__M1f8RC&v=1796972843",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "Business",
+          "articles": [
+            {
+              "title": "Eisenkot replaces Netanyahu as Israel’s prime minister",
+              "lead": "Former general will lead minority government after his coalition won late-night confidence vote in parliament",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F5bd2de6a-70bd-4fc8-b97d-bfa65e88e47f.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+              "consensus": 5
+            },
+            {
+              "title": "Asia’s stock markets plunge as AI, interest rate fears rattle investors",
+              "lead": "Taiwan and South Korea lead sell-off, with their benchmark indexes slumping 5.3 percent.",
+              "source": "Al Jazeera",
+              "group": "Al Jazeera",
+              "link": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors?traffic_source=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "consensus": 5
+            },
+            {
+              "title": "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
+              "lead": "Local investors play a significant role in Indian equity markets, together owning more than 43% of the free float market cap of companies listed on India's major exchange.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html",
+              "category": "business",
+              "categoryLabel": "Business",
+              "consensus": 5
+            },
+            {
+              "title": "What Jensen Huang's $1 Nvidia salary actually means",
+              "lead": "In its filing to the US Securities and Exchange Commission, Nvidia said Jensen Huang had agreed \"to reduce his annual base salary to $1\".",
+              "source": "BBC Business",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/videos/c5742ymzkpyxo?at_medium=RSS&at_campaign=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a28/live/ad027980-f469-11f1-8195-9b194497d3ab.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "Technology",
+          "articles": [
+            {
+              "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+              "lead": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee",
+              "source": "The Verge",
+              "group": "The Verge",
+              "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            },
+            {
+              "title": "The passport data of world leaders was exposed by flaws in border systems",
+              "lead": "Vulnerabilities in the passport, visa, and immigration systems of six countries—Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka, and Zambia",
+              "source": "Ars Technica",
+              "group": "Ars Technica",
+              "link": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-74618124-1152x648.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+              "lead": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
+              "source": "TechCrunch",
+              "group": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "articles": [
+            {
+              "title": "Why this year's World Darts Championship could be wide open",
+              "lead": "Luke Littler and Luke Humphries have been dominant forces in recent years, but their form has declined in recent months, so will that lead to a wide open World Championship?",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/darts/articles/cjx2r1v53994o?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a4b8/live/7e3d3020-f3b7-11f1-a094-5fdc692f3e33.png",
+              "consensus": 5
+            },
+            {
+              "title": "Olympic champion Imane Khelif nearly left boxing due to gender controversy",
+              "lead": "Khelif will take part in her first professional bout in Paris on Tuesday.",
+              "source": "Japan Times",
+              "group": "Japan Times",
+              "link": "https://www.japantimes.co.jp/sports/2026/12/11/more-sports/imane-khelif-turning-pro/",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/11/578797.jpg",
+              "consensus": 2
+            },
+            {
+              "title": "San Siro day out turns into nightmare, but Sunderland 'still growing'",
+              "lead": "Regis Le Bris says he Sunderland players will learn from Thursday's defeat to AC Milan which ended in disappointed after thousands of Black Cats fans flooded into the Italian city.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c1f/live/46d4e890-f4f1-11f1-a5fc-d3cea71a83a2.png"
+            },
+            {
+              "title": "Midfielders most affected as footballers' MND risk revealed",
+              "lead": "Most athletes never develop the condition, but a theory is that people capable of playing at a professional level could be more susceptible to it.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c77a/live/f2c5fe10-f540-11f1-8195-9b194497d3ab.jpg"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "Culture",
+          "articles": [
+            {
+              "title": "Paolo Sorrentino Returning to TV With Netflix Series Based on ‘Everybody’s Right,’ His Novel About a Charismatic, Cocaine-Addled Pop Star",
+              "lead": "Ten years after making a splash with an American pontiff played by Jude Law in “The Young Pope,” Paolo Sorrentino is returning to TV storytelling.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/tv/global/paolo-sorrentino-netflix-series-everybodys-right-novel-1236972277/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/split-image-1000-2-3.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Universal Music Group, Temasek Set $800 Million Joint Venture to Buy Greater China Catalogs",
+              "lead": "Universal Music Group and Singapore investment giant Temasek are teaming up on a joint venture, expected to launch with $800 million in equity, that will acquire music catalogs from Greater China and the Chinese diaspora.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/music/news/universal-music-temasek-800-million-greater-china-music-venture-1236972298/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/Universal-Music-GroupTemasek.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "science",
+          "label": "Science",
+          "articles": [
+            {
+              "title": "Scientists discover a way to kill cancer cells by making them consume more sugar",
+              "lead": "Scientists have discovered a surprising way to kill cancer cells by forcing them to break down more sugar while blocking their ability to use fat for energy.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261209060300.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "The secret to better brain stimulation may be all in the timing",
+              "lead": "Researchers have discovered that the brain’s ongoing activity holds important clues to how it will respond to electrical stimulation.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261208005153.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "Astronomers discover the first known “disappearing planet”",
+              "lead": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
+              "category": "science",
+              "categoryLabel": "Science"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Senate races to pass funding bill ahead of government shutdown deadline – US politics live",
+          "lead": "There are growing hopes a shutdown can be avoided after Republican",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Guardian World",
+          "link": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates"
+        },
+        {
+          "title": "Eisenkot’s Fragile Minority Government Will Face Challenges",
+          "lead": "Prime Minister Gadi Eisenkot of Israel helms a governing coalition",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "NYT World",
+          "link": "https://www.nytimes.com/2026/12/10/world/middleeast/here-are-some-of-the-challenges-eisenkots-minority-government-will-face.html"
+        },
+        {
+          "title": "Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+          "lead": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Jensen Huang’s affair was a ‘counter-intelligence catastrophe’, lawmaker says",
+          "lead": "Top Democrat on the House intelligence committee joined criticism of",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6?syn-25a6b1a6=1"
+        },
+        {
+          "title": "France’s government survives first no-confidence vote",
+          "lead": "French Prime Minister Sebastien Lecornu survived the first of two",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "SCMP",
+          "link": "https://www.scmp.com/news/world/europe/article/3377771/frances-government-survives-first-no-confidence-vote"
+        },
+        {
+          "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+          "lead": "Cyber shortcomings appeared to allow a hacker access to passport scans",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html"
+        },
+        {
+          "title": "French PM likely to survive confidence votes, then ram budget through parliament",
+          "lead": "French Prime Minister Sebastien Lecornu ⁠is likely to ​survive two",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "France24",
+          "link": "https://www.france24.com/en/video/20261211-french-pm-likely-to-survive-confidence-votes-then-ram-budget-through-parliament"
+        },
+        {
+          "title": "Who’s who in Israeli Prime Minister Gadi Eisenkot’s new cabinet?",
+          "lead": "The cabinet boasts a heavy security profile with a former head of",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/11/whos-who-in-israeli-prime-minister-gadi-eisenkots-new-cabinet?traffic_source=rss"
+        },
+        {
+          "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+          "lead": "The embattled Nvidia CEO testified in Congress for the third time",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+        },
+        {
+          "title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
+          "lead": "Jake Strasser read his speech from his phone.",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards"
+        },
+        {
+          "title": "Polymarket sues Utah, says gambling ban violates First Amendment speech rights",
+          "lead": "Polymarket sued Utah yesterday, arguing that the state's enforcement",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/"
+        },
+        {
+          "title": "‘Ramayana,’ India’s $205 Million Blockbuster, to Launch JioHotstar’s Rental Service With Extended Cut",
+          "lead": "“Ramayana: Part One,” the Ranbir Kapoor-starring mythological epic",
+          "category": "culture",
+          "categoryLabel": "Culture",
+          "source": "Variety",
+          "link": "https://variety.com/2026/film/news/ramayana-part-one-jiohotstar-rental-premiere-extended-cut-1236972270/"
+        },
+        {
+          "title": "Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench",
+          "lead": "An expedition to the Mariana Trench has uncovered evidence of the",
+          "category": "science",
+          "categoryLabel": "Science",
+          "source": "ScienceDaily",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm"
+        },
+        {
+          "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+          "lead": "The US president invites Gadi Eisenkot to visit the White House as",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Nvidia proposes renting its chips to foreign customers to limit smuggling",
+          "lead": "CEO Jensen Huang tells Congress mooted change to its business model",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1"
+        },
+        {
+          "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+          "lead": "The White House has opposed the resolution, claiming \"immediate",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html"
+        }
+      ],
+      "supplement": {
+        "title": "George and Amal Clooney to Attend Vatican Christmas Concert in Rome, Where Clooney Foundation Will Be Honored",
+        "lead": "George and Amal Clooney are in Rome, where on Saturday they will attend a Vatican Christmas concert during which Clooney is expected to launch an appeal for global peace.",
+        "body": [
+          "George and Amal Clooney are in Rome, where on Saturday they will attend a Vatican Christmas concert during which Clooney is expected to launch an appeal for global peace.",
+          "Earlier in the day, they will receive a “Peace and Education” award on behalf of the Clooney Foundation for Justice at Rome’s Capitoline Hill conferred by […]"
+        ],
+        "source": "Variety",
+        "group": "Variety",
+        "link": "https://variety.com/2026/film/global/george-amal-clooney-vatican-christmas-concert-1236972273/",
+        "category": "culture",
+        "categoryLabel": "Culture",
+        "image": "https://variety.com/wp-content/uploads/2026/12/The-Clooney-Foundation-For-Justices-The-Albies-2026-Arrivals-1000.jpg",
+        "consensus": 5
+      },
+      "stats": {
+        "visible": 38,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 19,
+        "maxGroupShare": 11,
+        "categories": 7,
+        "topGroups": [
+          "BBC×4",
+          "Variety×4",
+          "ScienceDaily×4",
+          "Guardian×2",
+          "FT×2",
+          "SCMP×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  },
+  "meta": {
+    "generatedAt": "2026-12-11T11:26:51.985Z",
+    "sources": {
+      "configured": 36,
+      "ok": 36,
+      "zhSources": 20,
+      "enSources": 16,
+      "failed": []
+    },
+    "funnels": {
+      "zh": {
+        "fetched": 801,
+        "lang": 455,
+        "fresh": 408,
+        "denoised": 407,
+        "deduped": 389
+      },
+      "en": {
+        "fetched": 801,
+        "lang": 346,
+        "fresh": 324,
+        "denoised": 321,
+        "deduped": 313
+      }
+    },
+    "layout": {
+      "zh": {
+        "visible": 38,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 15,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "BBC×3",
+          "紐約時報×3",
+          "東方財富×3",
+          "華爾街見聞×3",
+          "端傳媒×3"
+        ],
+        "headlineTier": "lead",
+        "headlineConsensus": 1,
+        "groupCap": 8
+      },
+      "en": {
+        "visible": 38,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 19,
+        "maxGroupShare": 11,
+        "categories": 7,
+        "topGroups": [
+          "BBC×4",
+          "Variety×4",
+          "ScienceDaily×4",
+          "Guardian×2",
+          "FT×2",
+          "SCMP×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  }
+}

@@ -1,0 +1,920 @@
+{
+  "issue": 88,
+  "date": "2026-12-12",
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "lunar": {
+    "zh": "农历冬月初四 · 大雪",
+    "en": "4th day of the 11th lunar month · Major Snow"
+  },
+  "editions": {
+    "zh": {
+      "lang": "zh",
+      "headline": {
+        "title": "演唱会票抢不到？五月天、王俊凯把舞台搬进了电影院",
+        "lead": "中新网北京12月12日电(记者 任思雨)“潮汐会再次涌起，我们也会再次见面，影院见！”近日，歌手王俊凯宣布首部个人演唱会电影《王俊凯“当·潮汐漫溢”演唱会》于12月12日上映，迅速点燃了粉丝期待。",
+        "body": [
+          "中新网北京12月12日电(记者 任思雨)“潮汐会再次涌起，我们也会再次见面，影院见！",
+          "”近日，歌手王俊凯宣布首部个人演唱会电影《王俊凯“当·潮汐漫溢”演唱会》于12月12日上映，迅速点燃了粉丝期待。"
+        ],
+        "source": "中國新聞網",
+        "group": "中新社",
+        "link": "https://www.chinanews.com.cn/cul/2026/12-12/10747538.shtml",
+        "category": "top",
+        "categoryLabel": "要闻"
+      },
+      "secondary": {
+        "title": "美联储理事沃勒：特朗普要求降息的邮件\"读完就删了\"，鹰派点阵图促其同意仅加息25基点",
+        "lead": "周五多位美联储官员表明强硬立场，无论来自政治层面的压力如何，货币政策路径将由数据主导。 美联储理事沃勒（Christopher Waller）周五表示，他收到了特朗普要求美联储降息的邮件，但看完后便将其删除，并 警告若在此时听从降息呼吁，反而会刺激需求并恶化通胀，最终推高美国国债收益率及抵押贷款等长期借贷成本。",
+        "source": "華爾街見聞",
+        "group": "華爾街見聞",
+        "link": "https://wallstreetcn.com/articles/3787940",
+        "category": "business",
+        "categoryLabel": "财经",
+        "consensus": 2
+      },
+      "sections": [
+        {
+          "key": "top",
+          "label": "要闻",
+          "articles": [
+            {
+              "title": "量子科技和产业成果在合肥展出 应用场景加速拓展",
+              "lead": "12月12日，2026量子科技和产业大会在安徽省合肥市举行。现场集中展出量子通信、量子计算、量子精密测量等领域的前沿科技成果和应用。图为量子科技在交通装备领域的应用。中新社记者 张俊 摄 12月12日，2026量子科技和产业大会在安徽省合肥市举行。现场集中展出量子通信、量子计算、量子精密测量等领域的前沿科技成果和应用。图为量子光纤通信实验模块。中新社记者 张俊 摄 12月12日，2026量子科技和产业大会在安徽省合肥市举行。",
+              "source": "中國新聞網",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/tp/2026/12-12/10747514.shtml",
+              "category": "top",
+              "categoryLabel": "要闻"
+            },
+            {
+              "title": "中央经济工作会议定调2027：就业跃升为最大关切",
+              "lead": "亚洲协会在发给BBC中文的分析中预计，2027年中国增长目标将定在4.5%左右；北京将维持大体支持性的财政和货币立场，但财政赤字不会大幅扩张。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e7e5/live/2c361ab0-f553-11f1-8195-9b194497d3ab.jpg"
+            },
+            {
+              "title": "在英伟达丑闻中，站在对立面的万斯与鲁比奥",
+              "lead": "两人被视为2028年共和党总统候选人的主要竞争者。他们为同一位总统效力，但在伊朗战争、人工智能的崛起等重大议题上存在分歧。黄仁勋事件更让他们站在了对立面。 Gabriela Bhaskar and Haiyun Jiang/The New York Times 副总统万斯带有孤立主义倾向，而国务卿鲁比奥则更像是共和党传统派系中的一名鹰派人物。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/usa/20261211/rubio-vance-nvidia/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "财经",
+          "articles": [
+            {
+              "title": "商务部新闻发言人就约谈通用汽车等美国车企有关问题答记者问",
+              "lead": "中新网12月12日电 据商务部网站消息，12月12日，商务部新闻发言人就约谈通用汽车等美国车企有关问题答记者问。",
+              "source": "中新網財經",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747502.shtml",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 2
+            },
+            {
+              "title": "特朗普签署备忘录：联邦机构须一年内替换老旧系统，网络安全政策全面升级",
+              "lead": "美国总统特朗普签署第19号国家安全总统备忘录（NSPM-19），要求联邦民用机构在12个月内移除或替换过时系统，并全面运用人工智能强化网络防御，标志着特朗普政府在AI驱动的网络威胁背景下推出迄今最系统性的联邦网络安全政策框架。 备忘录于12月12日（当地时间11日）生效，核心措施包括要求各机构在30至180天内分阶段完成系统盘点、风险评估与漏洞修复，并将联邦拨款与州政府落实基本网络安全要求挂钩。",
+              "source": "華爾街見聞",
+              "group": "華爾街見聞",
+              "link": "https://wallstreetcn.com/articles/3787960",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "特朗普喊话要求降息？美联储理事：总统的邮件“我看完就删了”",
+              "lead": "如果你收到美国总统要求下调基准利率的 电子 邮件，会做出什么反应？ 美联储理事克里斯托弗·沃勒理事对此的回答是：他看完邮件后就删掉了。 特朗普的邮件被“看完就删了” 本周，美联储宣布加息25个基点，并对外释放强劲鹰派信号，促使华尔街大幅加强了对美联储明年加息前景的预期。 这一决定引发美国总统特朗普的强烈不满，他在利率决议会前和会后都公开指责了美联储的决定，其助手还直接向美联储理事们发送邮件，要求美联储尽快降息。",
+              "source": "東方財富",
+              "group": "東方財富",
+              "link": "https://stock.eastmoney.com/news/11722,202612123954209529.html",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 2
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "科技",
+          "articles": [
+            {
+              "title": "三星或提高Exynos芯片使用比例 以应对高通与联发科涨价",
+              "lead": "随着内存价格持续上涨，智能手机的制造成本已经被推高，如今移动芯片组的价格也在攀升。据市场研究机构Counterpoint Research分析，高通和联发科最新的旗舰芯片组价格已比上一代高出20%以上。这一变化 reportedly 让三星自研的Exynos芯片显得更具吸引力。 阅读全文",
+              "source": "cnBeta",
+              "group": "cnBeta",
+              "link": "https://www.cnbeta.com.tw/articles/tech/1590512.htm",
+              "category": "tech",
+              "categoryLabel": "科技"
+            },
+            {
+              "title": "潘建伟院士：2035 年量子计算机或威胁现行公钥密码，建议尽早迁移加密体系",
+              "lead": "IT之家 12 月 12 日消息，据上海证券报，12 月 12 日，中国科学院院士、中国科学技术大学常务副校长潘建伟在 2026 量子科技和产业大会上作《量子信息与量子网络的现状与展望》主旨报告。 潘建伟提到， 尽早部署向抗量子计算的密码体系迁移，到 2035 年有望实现容错通用量子计算机，对现行公钥密码构成实质性威胁。",
+              "source": "IT之家",
+              "group": "IT之家",
+              "link": "https://www.ithome.com/1/040/999.htm",
+              "category": "tech",
+              "categoryLabel": "科技"
+            },
+            {
+              "title": "这颗星球，总有一些生命让人念念不忘",
+              "lead": "一只虫，一朵花，一种藏在深海里的微小生命。 有人看了一眼，就惦记上了。 于是进山，下海，等待，寻找。拍到了，还想看得更清楚；看清楚了，又想知道更多。 好奇是个奇妙的东西。起初只想弄明白一件小事，后来却走了很远的路。 今年是骁龙与中国野生生物影像年赛携手的第七年。这一次，我们把镜头转向镜头背后的人，看看那些让他们着迷的生命，如何让一次探索，变成下一次探索的开始。 有些生命，越靠近，越觉得天地辽阔。 与骁龙一起，走进未见的世界。",
+              "source": "愛范兒",
+              "group": "愛范兒",
+              "link": "https://www.ifanr.com/1700729?utm_source=rss&utm_medium=rss&utm_campaign",
+              "category": "tech",
+              "categoryLabel": "科技"
+            }
+          ]
+        },
+        {
+          "key": "world",
+          "label": "国际",
+          "articles": [
+            {
+              "title": "美参议院通过临时预算案以避免联邦政府“停摆”",
+              "lead": "中新社华盛顿12月12日电 (记者 沙晗汀)美国国会参议院当地时间11日通过一项临时预算案，以避免联邦政府自12日零时因资金用尽“停摆”。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747432.shtml",
+              "category": "world",
+              "categoryLabel": "国际",
+              "consensus": 2
+            },
+            {
+              "title": "家人称美国地震学家陈友麟在中国被秘密审判",
+              "lead": "陈友麟曾在美国政府资助下开展有关朝鲜核试验的研究，2024年在中国被拘押，当局指控他从事间谍活动。其妻子表示，中国于10月对其案件进行了闭门审理。 Yufang Rong, via Reuters 陈友麟与妻子荣玉仿，照片拍摄日期不详。陈友麟曾在美国政府资助下开展有关朝鲜核试验的研究，2024年在中国被拘押。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/world/20261211/china-trump-north-korea-seismologist-trial/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "加迪·艾森科特：成功取代内塔尼亚胡的以色列新总理",
+              "lead": "曾经的军队指挥官，加迪·艾森科特（Gadi Eisenkot）终结了本雅明·内塔尼亚胡（Benjamin Netanyahu）的长期执政，实现以色列久违的政治轮替。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cq1k9y90we1ro/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f5eb/live/f8c86150-db59-11f1-a701-fddedf244c16.png"
+            },
+            {
+              "title": "巴菲特的开放式婚姻",
+              "lead": "这位“奥马哈先知”在投资上作风稳健，但在非传统爱情观上似乎具有超越时代的洞察力。早在“多伴侣关系”和“三人行”成为流行语之前，他就在婚姻中进行了实践。 Scott Olson/Getty Images 沃伦·巴菲特与第二任妻子阿斯特丽德·门克斯在2014年的太阳谷会议上。在巴菲特与第一任妻子苏西（她于2004年去世）婚姻存续期间，门克斯与巴菲特便保持着长期的开放式关系。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/style/20261211/warren-buffett-astrid-menks-susie-buffett-marriage/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "文化",
+          "articles": [
+            {
+              "title": "小说如河流经人间 黎紫书2026年中国行收官",
+              "lead": "中新网北京12月12日电(记者 高凯)马来西亚华人作家黎紫书日前在南宁结束最后一场分享活动，其为期五十天的2026年中国行也迎来正式收官。",
+              "source": "中新網文化",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cul/2026/12-12/10747478.shtml",
+              "category": "culture",
+              "categoryLabel": "文化"
+            },
+            {
+              "title": "怀抱希望，尚未到达：访香港纪录片《快要到达家了》导演姜雯洁",
+              "lead": "谈到「家」，《快要到达家了》导演姜雯洁想起数年前一次在香港的搬家经历。 姜雯洁将自己搬入时购置的「家当」悉数清空，打算待业主上门验收时再逗留一会、认真和房子告别。到业主和移工打开柜门检查，姜才发现自己还有未及收拾的东西。最后业主与移工在门口看着她收拾，情急之下她只能快快将余物塞进大袋中。 「瞬时我觉得有些狼狈，好像在被人提醒，这间房子不是你的，这里不是你的家，仿佛过去精心布置的以为是家的东西瞬间都烟消云散。」她回忆。",
+              "source": "端傳媒",
+              "group": "端傳媒",
+              "link": "https://theinitium.com/20261212-hongkong-writers-documentary-almost-home-culture/",
+              "category": "culture",
+              "categoryLabel": "文化",
+              "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/000042770003.jpg"
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "体育",
+          "articles": [
+            {
+              "title": "斯诺克单局限时赛：白雨露连胜两场创历史 中国9人晋级32强",
+              "lead": "中新社英国布莱克浦12月12日电 2026斯诺克单局限时赛当地时间12月11日在英国布莱克浦全面展开第二轮较量，12名中国球手出战，9人晋级32强。23岁的白雨露继首轮“德比战”淘汰吴宜泽后，此役战胜埃及球手马哈茂德·埃尔·哈雷迪晋级，成为单局限时赛历史上首位连胜两场的女子球手。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-12/10747366.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            },
+            {
+              "title": "（乡村行·看振兴）浙江乡村拔河邀请赛三进畲族镇 一根绳拉旺乡村产业",
+              "lead": "中新网丽水12月12日电(胡丰盛 黄晓俊)冬日寒意渐浓，浙江省丽水市老竹畲族镇却是热火朝天、人声鼎沸。12月11日至13日，由浙江省社会体育指导中心、浙江省民族宗教研究服务中心主办的2026浙江省乡村拔河邀请赛在这里举行，来自该省11个地市的18支乡村代表队以绳会友、聚力争锋。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-12/10747489.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            }
+          ]
+        },
+        {
+          "key": "society",
+          "label": "民生",
+          "articles": [
+            {
+              "title": "多所高校给师生发Token",
+              "lead": "中国新闻周刊记者：胡可欣",
+              "source": "中新網社會",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/sh/2026/12-12/10747504.shtml",
+              "category": "society",
+              "categoryLabel": "民生"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "周三加息，周五印钞？美联储重启100亿美元短债购买，华尔街认为明年将大幅加码",
+          "lead": "美联储主席沃什宣布加息25个基点仅两天后，纽约联储公开市场操作台于周五公布最新购债计划。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3787936"
+        },
+        {
+          "title": "Anthropic CEO的百度往事：简历差点被扔 为争论文“一作”惹众怒 与吴恩达争执后出走",
+          "lead": "Dario Amodei，Anthropic的联合创始人兼CEO，当下全球AI竞赛的核心玩家。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "cnBeta",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1590496.htm"
+        },
+        {
+          "title": "特朗普称曾就梁杰财案致电习近平 市长曼达尼就回应迟缓致歉",
+          "lead": "据与会人士表示，纽约市长曼达尼承认自己对中国籍厨师梁杰财遭殴打致死一案的回应过慢。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/cmz7458q9z0qo/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "音乐生成模型 ACE Music v1 Flash 开源：可在 8GB 显存硬件上运行，最长 10 分钟",
+          "lead": "IT之家 12 月 12 日消息，ACE Music 宣布开源音乐生成模型 ACE Music v1 Flash。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "IT之家",
+          "link": "https://www.ithome.com/1/040/982.htm"
+        },
+        {
+          "title": "英伟达丑闻搅动国际局势，欧洲重新调整与中美关系",
+          "lead": "欧洲多年来一直夹在美中争夺经济与技术霸权的激烈竞争中间。随着英伟达间谍丑闻加剧各方猜疑",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/business/20261211/nvidia-europe-asml-us/?utm_source=RSS"
+        },
+        {
+          "title": "编辑导读：从梁彼得到梁杰财：十年间，美国华人的政治参与",
+          "lead": "当华人走上街头，当华人的声音被听见，我们又在谈论怎样的华人，怎样的美国？",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261212-international-jacky-liang-and-asian-american-in-the-past-decade/"
+        },
+        {
+          "title": "公募最新调仓路径呈现 聚焦三大主线：CPO、半导体、高端装备",
+          "lead": "借由上市公司陆续发布回购公告，公募四季度以来调仓操作浮现。从现有披露情况来看，公募四季度调仓呈现三条主线：CPO、 半导体 、 高端装备 。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "https://stock.eastmoney.com/news/11134,202612123954228089.html"
+        },
+        {
+          "title": "早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司",
+          "lead": "OpenAI 发布 GPT-6.3 Astra，可直接理解视频和原始音频 《GTA 6》获 TGA 年度游戏",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "愛范兒",
+          "link": "https://www.ifanr.com/1700690?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "title": "Dario Amodei 想要杀死开放权重模型",
+          "lead": "美国两党议员提出了新法案 TRACE Act，明确要求 Hugging Face 和 GitHub",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "Solidot",
+          "link": "https://www.solidot.org/story?sid=86148"
+        },
+        {
+          "title": "[分享创造] 开源免费的 WordPress AI 多语言后端翻译插件",
+          "lead": "这个和我以前开源的翻译插件不一样，这个是用于后端的，以前那个翻译插件是前端翻译。 插件本来是属于启灵商业生态的插件，因为最近在调整",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "V2EX",
+          "link": "https://www.v2ex.com/t/1264125#reply0"
+        },
+        {
+          "title": "李沧东真的不懂工人吗？ (评论: 可能的爱)",
+          "lead": "绕树 评论: 可能的爱 评价: 推荐",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17950276/"
+        },
+        {
+          "title": "美联储Goolsbee警告通胀恶化或需更激进加息，Barkin主张缓慢稳步收紧",
+          "lead": "美联储内部鹰派声音持续升温。在本周再度加息后，两位官员周五发出信号，认为价格压力持续，但对后续加息节奏的表态存在分歧。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3787929"
+        },
+        {
+          "title": "纽约地铁有多少罪案？",
+          "lead": "中国移民梁杰财在纽约地铁遇袭身亡，让外界再次关注当地公共交通系统的治安问题。资料显示，当地公共交通系统内的谋杀案同比增加了一倍多",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/cmdx1dggpe92o/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "梁杰财之死让未成年人司法量刑问题成为焦点",
+          "lead": "本案中两名年龄较小的袭击者将在家庭法院受审。一些政界人士和因梁杰财遇害而感到愤怒的人呼吁重新审视纽约州法律",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/usa/20261211/subway-attack-liang-jiecai-family-court/?utm_source=RSS"
+        },
+        {
+          "title": "以色列内塔尼亚胡时代落幕：艾森科特少数政府能撑多久？｜Whatsnew",
+          "lead": "以色列10月大选后逾一月新政府终于底定，由前国防军参谋总长艾森科特（Gadi Eisenkot）成为总理",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261211-whatsnew-israel-eisenkot-minority-government-netanyahu/"
+        },
+        {
+          "title": "港股创业板即将退出历史舞台 改革释放哪些信号？",
+          "lead": "港股GEM改革迎来关键一步。 12月11日， 香港交易所 全资附属公司香港联合交易所有限公司（下称“联交所”）刊发咨询文件",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "https://hk.eastmoney.com/news/11223,202612123954224933.html"
+        }
+      ],
+      "supplement": {
+        "title": "这一周，不漏读：内塔尼亚胡卸任",
+        "lead": "这一周，以色列政坛变天，内塔尼亚胡结束前后长达19年执政。与此同时，纽约华人厨师梁杰财遇袭身亡案引发跨国声援，不少华人准备第一次走上街头，各地组织者也在筹备过程中协商诉求与方向。无需担心没时间跟上新闻——每逢东亚时间周一、周五，定时开启端周报，我们带你快速掌握近期的新闻关键时刻。 每份周报当中，端传媒图片编辑为我们精选数张全球新闻摄影作品，捕捉未及纳入报导的事件瞬间。",
+        "body": [
+          "这一周，以色列政坛变天，内塔尼亚胡结束前后长达19年执政。与此同时，纽约华人厨师梁杰财遇袭身亡案引发跨国声援，不少华人准备第一次走上街头，各地组织者也在筹备过程中协商诉求与方向。无需担心没时间跟上新闻——每逢东亚时间周一、周五，定时开启端周报，我们带你快速掌握近期的新闻关键时刻。",
+          "每份周报当中，端传媒图片编辑为我们精选数张全球新闻摄影作品，捕捉未及纳入报导的事件瞬间。今天的题图来自美联社记者Ramon Espinosa：2026年12月10日，古巴哈瓦那威廉索勒大学儿童医院，医护人员装扮成小丑，跟一名病人玩耍。📰 本周速递要点｜Whatsnew Summary ☁ 国际焦点 以色列内塔尼亚胡时代落幕：艾森科特少数政府能撑多久？",
+          "以色列10月大选后逾一个月政局终于底定。12月10日，前国防军总参谋长艾森科特在国会信任投票中，以58票赞成、50票反对、12票弃权险胜，接任总理，终结内塔尼亚胡近20年的执政。由于没有阵营过半，艾森科特最后一刻拉拢极端正统派政党组成联盟，增至54席，并靠阿拉伯政党投赞成票或弃权过关。内塔尼亚胡则誓言尽快推翻这个「左派、邪恶且危险的政府」。"
+        ],
+        "source": "端傳媒",
+        "group": "端傳媒",
+        "link": "https://theinitium.com/20261211-weekly/",
+        "category": "culture",
+        "categoryLabel": "文化",
+        "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/AP26344659081981-copy.jpg"
+      },
+      "stats": {
+        "visible": 37,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 14,
+        "maxGroupShare": 22,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "華爾街見聞×4",
+          "端傳媒×4",
+          "紐約時報×3",
+          "東方財富×3",
+          "BBC×2"
+        ],
+        "headlineTier": "lead",
+        "headlineConsensus": 1,
+        "groupCap": 8
+      }
+    },
+    "en": {
+      "lang": "en",
+      "headline": {
+        "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
+        "lead": "New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.",
+        "body": [
+          "New U.S.",
+          "chip restrictions and tariffs are squeezing Southeast Asia over concerns about China.",
+          "Mexico hopes to gain."
+        ],
+        "source": "NYT World",
+        "group": "紐約時報",
+        "link": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
+        "category": "world",
+        "categoryLabel": "World",
+        "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-asia-latam-01-kmhw/11int-asia-latam-01-kmhw-mediumSquareAt3X.jpg",
+        "consensus": 5
+      },
+      "secondary": {
+        "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+        "lead": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+        "source": "BBC News",
+        "group": "BBC",
+        "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "categoryLabel": "Top News",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
+        "consensus": 5
+      },
+      "sections": [
+        {
+          "key": "world",
+          "label": "World",
+          "articles": [
+            {
+              "title": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
+              "lead": "Former Prime Minister Benjamin Netanyahu has been Israel’s great survivor, with an unmatched record of political comebacks. Does his ouster this week spell the end?",
+              "source": "NYT World",
+              "group": "紐約時報",
+              "link": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-israel-netanyahu-01-lvmw/12int-israel-netanyahu-01-lvmw-mediumSquareAt3X.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "More than 1,000 injured as huge blast at Serbian explosives factory tears through homes and buildings – live",
+              "lead": "‘There is almost no house that has not been damaged,’ local official says, as authorities investigate all possible causes including ‘sabotage’ This drone footage shows the aftermath of the explosion in Barič this morning",
+              "source": "Guardian World",
+              "group": "Guardian",
+              "link": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://i.guim.co.uk/img/media/5c7831a0e74cefffaf3b3bcf59fed89a518afa83/609_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=a6d1d51c7e634dc020788fc814e26469",
+              "consensus": 5
+            },
+            {
+              "title": "Putin agrees to holiday ceasefire",
+              "lead": "Ukraine says it is ready for a ceasefire over Christmas and the New Year, although Kyiv and Moscow have yet to agree on the exact dates.",
+              "source": "France24",
+              "group": "France24",
+              "link": "https://www.france24.com/en/putin-agrees-to-holiday-ceasefire",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://s.france24.com/media/display/2c392ae4-f60b-11f1-b760-79671445f994/w:1024/p:16x9/EN-20261212-090603-090746-CS.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "Business",
+          "articles": [
+            {
+              "title": "Cyber security stocks soar as AI fears mount",
+              "lead": "Investors plough funds into sector as artificial intelligence threatens to turbocharge cyber threats",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fa97f7694-ffe3-437f-b7bc-ed44c4674a87.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+              "consensus": 5
+            },
+            {
+              "title": "Free kids' Christmas events at 'challenging time'",
+              "lead": "Lincolnshire County Council is hoping to expand a scheme for children who get free school meals.",
+              "source": "BBC Business",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/cqx2wd0rxzjlo?at_medium=RSS&at_campaign=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5620/live/c70a0690-f55e-11f1-a67a-55122d942ca0.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "U.S. calls Mexico's manufacturing practices unreasonable and actionable under trade act",
+              "lead": "The U.S. Trade Representative's office said Mexico has \"structural excess capacity and production\" in manufacturing and would propose a response.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/12/us-calls-mexicos-manufacturing-practices-unreasonable.html",
+              "category": "business",
+              "categoryLabel": "Business",
+              "consensus": 5
+            },
+            {
+              "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+              "lead": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+              "category": "business",
+              "categoryLabel": "Business"
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "Technology",
+          "articles": [
+            {
+              "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+              "lead": "Nearly one month ago, the Voyager 1 spacecraft—the object farther from Earth than anything humans have put into space—stopped transmitting data.",
+              "source": "Ars Technica",
+              "group": "Ars Technica",
+              "link": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/GettyImages-1157145069-1152x648.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+              "lead": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI",
+              "source": "TechCrunch",
+              "group": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            },
+            {
+              "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
+              "lead": "Don’t buy one unless you can see the “EX” label on the card and package. | Image: Cameron Faulkner / The Verge Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games.",
+              "source": "The Verge",
+              "group": "The Verge",
+              "link": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "articles": [
+            {
+              "title": "Australia face battle to save first Test against New Zealand",
+              "lead": "Australia face a battle to save the first Test against New Zealand after slipping to 185-4 - having conceded a 101-run first-innings lead on day four.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/cricket/articles/crq8l97dgvkpo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c96b/live/ff75eaa0-f615-11f1-9520-2f0ea40690d1.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Burnham releases list of 54 events showing dealings with Manchester City",
+              "lead": "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\".",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab10/live/2153d320-f487-11f1-82ed-d7a9ea026b70.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Joshua beats Fury as Cardiff superfight disappoints fans",
+              "lead": "Anthony Joshua outpointed a subdued Tyson Fury to become a three-time heavyweight world champion on an anticlimactic night in Cardiff, with British boxing's defining modern rivalry ending to a chorus of jeers.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/boxing/videos/crd619jj0dl0o?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e366/live/a13173b0-f5e3-11f1-a11e-7d1d67700488.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Joshua outpoints Fury as anticlimactic showdown ends in jeers",
+              "lead": "Anthony Joshua outpoints a subdued Tyson Fury to become a three-time heavyweight world champion on an anticlimactic night in Cardiff.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4840/live/6dbc4020-f5dc-11f1-ad62-0be69b23788b.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "Culture",
+          "articles": [
+            {
+              "title": "China Film Archive Bets on AI Restoration as Thai Counterpart Warns of Fabricated Detail",
+              "lead": "The China Film Archive (CFA) presented AI-assisted restoration software it developed in-house at the 8th Hainan Island International Film Festival",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/film/festivals/china-film-archive-ai-restoration-thai-caution-1236973071/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/China-restoration.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Screenwriters Larry Karaszewski and Scott Alexander Recount a Brilliant Career in the ‘Anti-Biopic’ Business: ‘Because They’re True Stories, the Wilder, the Better’",
+              "lead": "It’s not just that truth is stranger than fiction, but that truth can be more allowable than fiction, screenwriters Scott Alexander and Larry Karaszewski have found",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/film/news/larry-karaszewski-scott-alexander-screenwriters-press-club-1236972935/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/38a9eaa2-996a-4510-1346-a3928e687f56.jpeg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "science",
+          "label": "Science",
+          "articles": [
+            {
+              "title": "Cannabis may be ruining your sleep without you even realizing it",
+              "lead": "Cannabis may be doing more harm than good for sleep, according to a decades-long study that linked marijuana use to more fragmented and less efficient sleep.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "Earth may owe its existence to giant magnetic storms on dying stars",
+              "lead": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously overlooked mechanism for spreading the building blocks of stars, planets, and life throughout the galaxy.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "A simple pill could dramatically improve recovery after a stroke",
+              "lead": "A major clinical trial found that the oral drug edaravone significantly improved stroke recovery by helping protect the brain from oxidative damage.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm",
+              "category": "science",
+              "categoryLabel": "Science"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+          "lead": "A number of people are dead and hundreds injured, local officials say.",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "US consumers stockpile goods and cancel flights in response to tech mayhem",
+          "lead": "Companies report panic-buying and travel cancellations following",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/1f100a85-7a43-4a9e-a6df-5ba83772e735?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Huge blast at Serbian explosives factory injures at least 700 people",
+          "lead": "Unknown number of people dead after explosion rips through homes in",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Guardian World",
+          "link": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
+        },
+        {
+          "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
+          "lead": "A researcher said he breached the border control systems of six",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "NYT World",
+          "link": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html"
+        },
+        {
+          "title": "Why Israel’s closure of UNRWA schools continues despite UN demands",
+          "lead": "A UN resolution demands Israel lift restrictions on UNRWA",
+          "category": "society",
+          "categoryLabel": "Society",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/12/why-israels-closure-of-unrwa-schools-continues-despite-un-demands?traffic_source=rss"
+        },
+        {
+          "title": "Australian researchers create font to frustrate AI bots",
+          "lead": "Sans AI, the new typeface developed at Melbourne-based RMIT University",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2026/12/12/asia-pacific/science-health/font-frustrate-ai-bots/"
+        },
+        {
+          "title": "Around 700 injured, others killed in Serbian defense facility blast",
+          "lead": "The blast sent a ball of flame and a mushroom cloud high into the",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/12/around-700-injured-others-killed-in-serbian-defense-facility-blast.html"
+        },
+        {
+          "title": "US Senate passes bill to keep government open, sends it to Trump",
+          "lead": "The Senate has passed stopgap legislation to keep the government open",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "SCMP",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3377812/us-senate-passes-bill-keep-government-open-sends-it-trump"
+        },
+        {
+          "title": "Catalan separatist leader Puigdemont arrives in Spain after self-imposed exile",
+          "lead": "Carles Puigdemont, who led Catalonia's failed 2017 bid for",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "France24",
+          "link": "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile"
+        },
+        {
+          "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+          "lead": "SpaceX's Colossus data centers have been the target of lawsuits",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+        },
+        {
+          "title": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
+          "lead": "Over the past two days the Logitech Harmony subreddit has filled with",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google"
+        },
+        {
+          "title": "Jesse Eisenberg on Writing Musical Theater Songs for Years Before ‘The Debut,’ and How He Created Julianne Moore’s Big Musical Moment",
+          "lead": "Jesse Eisenberg has been writing musical theater music for 20 years.",
+          "category": "culture",
+          "categoryLabel": "Culture",
+          "source": "Variety",
+          "link": "https://variety.com/2026/film/features/jesse-eisenberg-the-debut-songs-julianne-moore-1236972911/"
+        },
+        {
+          "title": "The passport data of world leaders was exposed by flaws in border systems",
+          "lead": "Vulnerabilities in the passport, visa, and immigration systems of six",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
+        },
+        {
+          "title": "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour",
+          "lead": "The Geminid meteor shower is set to light up the night sky on",
+          "category": "science",
+          "categoryLabel": "Science",
+          "source": "ScienceDaily",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm"
+        },
+        {
+          "title": "Trump, Putin and Zelenskyy agree to Ukraine ‘holiday ceasefire’",
+          "lead": "US president says Russian leader to pause fighting after ‘productive’",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Senate passes funding bill, averting government shutdown with hours to spare",
+          "lead": "The government funding bill will extend funding at current levels",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
+        }
+      ],
+      "supplement": {
+        "title": "Denis Villeneuve Explains Bold ‘Dune 3’ Choices, From Aging Up Chalamet to Changing Zendaya’s Arc, and Casting Pattinson as Bond: ‘I Think the Pope Must Have an Opinion’",
+        "lead": "Denis Villeneuve’s own mother has an opinion about James Bond. So do his brothers. And, he suspects, probably even the Pope. “Everybody has an opinion about Bond,” Villeneuve tells Variety.",
+        "body": [
+          "Denis Villeneuve’s own mother has an opinion about James Bond. So do his brothers.",
+          "And, he suspects, probably even the Pope. “Everybody has an opinion about Bond,” Villeneuve tells Variety.",
+          "“Your president has an opinion about who should be Bond.” The debate quieted, at least officially, on Nov. 16, when Amazon MGM Studios named Robert […]"
+        ],
+        "source": "Variety",
+        "group": "Variety",
+        "link": "https://variety.com/2026/film/awards/denis-villeneuve-dune-3-robert-pattinson-james-bond-1236972528/",
+        "category": "culture",
+        "categoryLabel": "Culture",
+        "image": "https://variety.com/wp-content/uploads/2026/12/P1091NJA.jpg",
+        "consensus": 5
+      },
+      "stats": {
+        "visible": 38,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 19,
+        "maxGroupShare": 16,
+        "categories": 8,
+        "topGroups": [
+          "BBC×6",
+          "Variety×4",
+          "ScienceDaily×4",
+          "紐約時報×2",
+          "France24×2",
+          "CNBC×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  },
+  "meta": {
+    "generatedAt": "2026-12-12T11:45:02.559Z",
+    "sources": {
+      "configured": 36,
+      "ok": 35,
+      "zhSources": 20,
+      "enSources": 16,
+      "failed": [
+        {
+          "name": "界面新聞",
+          "reason": "fetch failed"
+        }
+      ]
+    },
+    "funnels": {
+      "zh": {
+        "fetched": 774,
+        "lang": 430,
+        "fresh": 344,
+        "denoised": 342,
+        "deduped": 326
+      },
+      "en": {
+        "fetched": 774,
+        "lang": 344,
+        "fresh": 307,
+        "denoised": 305,
+        "deduped": 300
+      }
+    },
+    "layout": {
+      "zh": {
+        "visible": 37,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 14,
+        "maxGroupShare": 22,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "華爾街見聞×4",
+          "端傳媒×4",
+          "紐約時報×3",
+          "東方財富×3",
+          "BBC×2"
+        ],
+        "headlineTier": "lead",
+        "headlineConsensus": 1,
+        "groupCap": 8
+      },
+      "en": {
+        "visible": 38,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 19,
+        "maxGroupShare": 16,
+        "categories": 8,
+        "topGroups": [
+          "BBC×6",
+          "Variety×4",
+          "ScienceDaily×4",
+          "紐約時報×2",
+          "France24×2",
+          "CNBC×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  }
+}

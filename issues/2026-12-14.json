@@ -1,0 +1,893 @@
+{
+  "issue": 90,
+  "date": "2026-12-14",
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "lunar": {
+    "zh": "农历冬月初六 · 大雪",
+    "en": "6th day of the 11th lunar month · Major Snow"
+  },
+  "editions": {
+    "zh": {
+      "lang": "zh",
+      "headline": {
+        "title": "2027年1月1日起 我国调整部分消费税征收环节、税目、税率",
+        "lead": "中新网12月14日电 据财政部网站消息，财政部、海关总署、税务总局发布关于调整消费税征收环节等有关事项的公告。为完善消费税制度，现将调整消费税部分应税消费品征收环节、税目、税率等事项公告如下：",
+        "body": [
+          "中新网12月14日电 据财政部网站消息，财政部、海关总署、税务总局发布关于调整消费税征收环节等有关事项的公告。",
+          "为完善消费税制度，现将调整消费税部分应税消费品征收环节、税目、税率等事项公告如下："
+        ],
+        "source": "中新網財經",
+        "group": "中新社",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-14/10748354.shtml",
+        "category": "business",
+        "categoryLabel": "财经",
+        "consensus": 2
+      },
+      "secondary": {
+        "title": "中国严格限制稀土出口威胁人工智能产业",
+        "lead": "某些金属的价格已飙升至中国国内价格的100多倍，供应中断可能威胁英伟达先进芯片的生产。北京定于1月10日实施更广泛的出口限制，美国官员正试图说服中方推迟。 Doug Mills/The New York Times 上个月，特朗普总统与中国领导人习近平会面。北京定于下个月对稀土出口实施更广泛的限制。",
+        "source": "紐約時報中文",
+        "group": "紐約時報",
+        "link": "https://cn.nytimes.com/business/20261214/china-us-rare-earths/?utm_source=RSS",
+        "category": "world",
+        "categoryLabel": "国际"
+      },
+      "sections": [
+        {
+          "key": "top",
+          "label": "要闻",
+          "articles": [
+            {
+              "title": "聚焦中央经济工作会议丨中央财办有关负责同志详解2026年中央经济工作会议精神",
+              "lead": "新华社北京12月14日电 题：中央财办有关负责同志详解2026年中央经济工作会议精神",
+              "source": "中國新聞網",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748425.shtml",
+              "category": "top",
+              "categoryLabel": "要闻",
+              "consensus": 2
+            },
+            {
+              "title": "中国甘肃地震致61人死亡 应急人员在严寒下搜救",
+              "lead": "中国西北部甘肃省发生5.8级地震，另有上百人受伤。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cmx2rzpqvzq3o/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg"
+            },
+            {
+              "title": "中央财办有关负责同志详解2026年中央经济工作会议精神",
+              "lead": "中央经济工作会议12月9日至10日在北京举行。习近平总书记出席会议并发表重要讲话，总结2026年经济工作，分析当前经济形势，部署2027年经济工作，指引中国经济航船始终沿着正确方向稳步前进。 当前经济形势怎么看？明年经济工作如何推进？聚焦舆论热点关切，中央财办有关负责同志会后第一时间接受中央主要媒体采访，通过十问十答深入解读中央经济工作会议精神。 一问：“十五五”开局之年中国经济运行总体态势如何？",
+              "source": "東方財富",
+              "group": "東方財富",
+              "link": "https://finance.eastmoney.com/news/1345,202612143954742995.html",
+              "category": "top",
+              "categoryLabel": "要闻",
+              "consensus": 2
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "财经",
+          "articles": [
+            {
+              "title": "央行：今年前11个月我国人民币贷款增加11.64万亿元",
+              "lead": "中新网12月14日电 据中国人民银行网站消息，14日，中国人民银行发布2026年11月金融统计数据报告。",
+              "source": "中新網財經",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cj/2026/12-14/10748401.shtml",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 2
+            },
+            {
+              "title": "甘肃会宁5.8级地震已致62人遇难",
+              "lead": "",
+              "source": "界面新聞",
+              "group": "界面",
+              "link": "https://www.jiemian.com/article/15445740.html",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 2
+            },
+            {
+              "title": "Anthropic CEO称公司没有危险到不应发布的模型，并认为AI灭绝人类概率远低于10%",
+              "lead": "据彭博12月14日报道，Anthropic首席执行官Dario Amodei公开表示，该公司目前 没有任何被认为过于危险或不可预测而无法发布的人工智能模型 ，同时他淡化了AI对人类生存构成的极端风险。 报道称，在周日播出的CBS《60 Minutes》节目采访中，当被问及公司是否开发了任何此类高风险模型时，Amodei给出了明确的否定回答。",
+              "source": "華爾街見聞",
+              "group": "華爾街見聞",
+              "link": "https://wallstreetcn.com/articles/3788021",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 2
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "科技",
+          "articles": [
+            {
+              "title": "Android 发行版 GrapheneOS 已实验性支持谷歌 Pixel 11 系列智能手机",
+              "lead": "IT之家 12 月 14 日消息，据 GrapheneOS 官方公告，该 Android 发行版已于当地时间 12 月 10 日的版本中提供了对 Google（谷歌）Pixel 11、Pixel 11 Pro、Pixel 11 Pro XL、Pixel 11 Pro Fold 四款智能手机的实验性支持。",
+              "source": "IT之家",
+              "group": "IT之家",
+              "link": "https://www.ithome.com/1/041/638.htm",
+              "category": "tech",
+              "categoryLabel": "科技"
+            },
+            {
+              "title": "OpenAI发布GPT-6.3 Astra：跑分第二，价格比肩DeepSeek",
+              "lead": "12月14日，据彭博社报道，OpenAI最新推出的Astra模型在跑分测试中取得了出色成绩，并赢得了早期用户的好评，有望让从几周前一次令人失望的产品发布中恢复过来。那次发布促使OpenAI CEO萨姆·奥特曼(Sam Altman)致歉。 阅读全文",
+              "source": "cnBeta",
+              "group": "cnBeta",
+              "link": "https://www.cnbeta.com.tw/articles/tech/1590680.htm",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 2
+            },
+            {
+              "title": "谁才是最好用的 AI 视频模型？LibTV Arena 盲测 8 大模型，结果很意外",
+              "lead": "2026 年临近尾声，做 AI 视频的人反而患上了选择困难症。 过去一年，AI 视频模型的竞争从字节跳动领跑，逐渐演变为多方角力。尤其是到了年底，随着 MAGI-2 和 HappyWan 先后在 LibTV 首发，创作者手中的工具箱也变得愈发丰富。 各家官方样片都不乏大片质感，可真到了掏钱干活的时候，广告、短剧和动画创作者心中的最佳模型，却可能截然不同。与其对着厂商的宣传视频反复琢磨， 不如让这些模型在真实的创作任务中较量一番。",
+              "source": "愛范兒",
+              "group": "愛范兒",
+              "link": "https://www.ifanr.com/1700917?utm_source=rss&utm_medium=rss&utm_campaign",
+              "category": "tech",
+              "categoryLabel": "科技"
+            }
+          ]
+        },
+        {
+          "key": "world",
+          "label": "国际",
+          "articles": [
+            {
+              "title": "胡塞武装称沙特主导联军空袭也门一医院 致6死9伤",
+              "lead": "据也门胡塞武装方面14日早间消息，沙特主导联军空袭也门荷台达省巴吉勒乡村医院产科急诊楼，造成6人死亡、9人受伤。(总台记者 张雨辰)",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748269.shtml",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "内塔尼亚胡卸任，美以关系能否迎来转机？",
+              "lead": "根据时报民调，美国选民如今对巴勒斯坦人的同情略多于对以色列人的同情，大多数选民反对向以色列提供更多援助。以色利新政府面临的首要问题之一就是如何修复美以关系。 Abir Sultan/Agence France-Presse — Getty Images 周四，本雅明·内塔尼亚胡在以色列议会。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/world/20261214/us-israel-netanyahu-us/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "「双城论坛」：蒋万安连任后首次在台北举行 有哪些看点？",
+              "lead": "台北上海城市论坛（双城论坛）将于本周三举行。上海代表团此次共有100人来台，包括上海市副市长卢山，但上海市台办正、副主任均未获准入境，为历年首次没有台办的领导层参与论坛。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cqp830jvvnzeo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5907/live/e91c8ef0-f785-11f1-84cd-075703e9e6b8.jpg"
+            },
+            {
+              "title": "流行文化偶像？旧金山举办黄仁勋模仿大赛",
+              "lead": "黄仁勋在丑闻曝光迅速后成为重要的流行文化人物，“撞脸大赛“也在各地出现。在人工智能热潮的中心旧金山，有十几名身穿皮夹克、灰白头发的模仿者角逐100美元奖金。 Heather Diehl for The New York Times 周六下午，黄仁勋撞脸大赛的参赛者在旧金山米申多洛雷斯公园排成一排。他们当然全都穿着皮夹克。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/technology/20261214/san-francisco-jensen-huang-look-alike-contest/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "文化",
+          "articles": [
+            {
+              "title": "2026年度山东省五大考古新发现揭晓 岗上遗址发现大型成规模祭祀区",
+              "lead": "中新网济南12月14日电 (记者 赵晓)“2026年，考古人员在滕州市岗上遗址核心区发现一处独立规划、社会性和集体性突出、性质明确的大型祭祀区，这是海岱地区首次发现大汶口文化时期大型成规模祭祀区。”山东省文物考古研究院副院长、岗上遗址考古发掘领队朱超14日接受中新网记者采访时说。",
+              "source": "中新網文化",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cul/2026/12-14/10748408.shtml",
+              "category": "culture",
+              "categoryLabel": "文化"
+            },
+            {
+              "title": "老派资本主义的终结？巴菲特和被他留在身后的世界",
+              "lead": "一、最后一个「好资本家」？ 2026年12月1日，沃伦・巴菲特结束了他漫长的人生。随后的几天里，欧美主流媒体的版面迅速被一种充满怀旧感的温情所淹没。在奥巴马的公开 致敬 以及各大财经媒体的头版讣闻中，巴菲特宛若资本主义宇宙中一名罕见的圣徒：他每天喝五罐樱桃 可乐 、住在1958年买下的 老房子 里、自己开车去上班。",
+              "source": "端傳媒",
+              "group": "端傳媒",
+              "link": "https://theinitium.com/20261214-international-warren-buffett-and-the-world-he-left-behind/",
+              "category": "culture",
+              "categoryLabel": "文化",
+              "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/GettyImages-2307434928-copy.jpg"
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "体育",
+          "articles": [
+            {
+              "title": "速度滑冰世界杯挪威斯塔万格站：中国队共获3金1银2铜",
+              "lead": "中新社北京12月14日电 据国际滑联官网消息，2026-2027赛季速度滑冰世界杯挪威斯塔万格站于当地时间13日落下帷幕，中国队共获3金1银2铜，其中米兰冬奥会冠军宁忠岩斩获三枚金牌。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-14/10748185.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            },
+            {
+              "title": "少林功夫在柬埔寨受青睐",
+              "lead": "中新网金边12月14日电 当地时间12月13日，柬埔寨少林寺文化中心在金边举行2026年度少林功夫年终考核，这场融合多元面孔、饱含禅武精神的年终考功吸引众多不同国籍、不同年龄层次的学员参与。当地各界代表齐聚一堂，以武会友，以拳传情，持续深化中柬人文交流互鉴。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-14/10748387.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            }
+          ]
+        },
+        {
+          "key": "society",
+          "label": "民生",
+          "articles": [
+            {
+              "title": "首批中央救灾物资运抵会宁5.8级地震灾区",
+              "lead": "记者从应急管理部获悉，12月14日5时13分许，甘肃白银市会宁县发生5.8级地震，造成重大人员伤亡。首批中央救灾物资已于14日16时运抵甘肃会宁灾区，棉帐篷、火炉、防寒服等物资今晚将全部运抵，并陆续发放到受灾群众手中。",
+              "source": "中新網社會",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/sh/2026/12-14/10748385.shtml",
+              "category": "society",
+              "categoryLabel": "民生"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "特朗普希望实现“无核化”，中国则在寻求核扩张",
+          "lead": "一项关于中国秘密核燃料制造综合设施的研究显示，习近平可能正在寻找加速核武库扩张的途径，部分手段是利用一个能够大规模提纯钚的秘密强力激光设施群。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/world/20261214/trump-xi-china-denuclearization/?utm_source=RSS"
+        },
+        {
+          "title": "美国为何颁布大麻产品新禁令？",
+          "lead": "随着新的工业大麻禁令生效，全国各地的商店将下架软糖、饮品及电子烟等相关产品。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/cj93rvxvw5g9o/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "社保基金会：充分发挥社保基金作为长期资本、耐心资本独特优势和市场引领作用，统筹优化各类资产投资布局",
+          "lead": "",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15445738.html"
+        },
+        {
+          "title": "精准预测沃什“言行”，Citadel证券预言：美联储不会对美股“视而不见”，明年3月后停止加息",
+          "lead": "Citadel Securities在美联储12月议息会议前发布的预测几乎全部兑现：加息25个基点、点阵图显示2027年还有两次加息",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3787995"
+        },
+        {
+          "title": "海康威视60亿机器人IPO撤单 万名员工40%原始股悬空",
+          "lead": "12月11日晚，海康威视公告称， 董事会审议通过终止分拆控股子公司杭州海康机器人股份有限公司（下称“海康机器人”）至创业板上市的议案",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "cnBeta",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1590706.htm"
+        },
+        {
+          "title": "长安汽车：全资子公司天枢科技拟公开挂牌增资扩股，增资金额不超过 80 亿元",
+          "lead": "IT之家 12 月 14 日消息，长安汽车今日公告，全资子公司天枢科技拟以公开挂牌方式增资扩股， 增资金额不超过 80 亿元 。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "IT之家",
+          "link": "https://www.ithome.com/1/041/639.htm"
+        },
+        {
+          "title": "央行：前11个月社会融资规模增量累计为30.21万亿元 人民币贷款增加11.64万亿元",
+          "lead": "一、社会融资规模存量同比增长7% 初步统计，2026年11月末社会融资规模存量为470.67万亿元，同比增长7%。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "https://finance.eastmoney.com/news/1345,202612143954735919.html"
+        },
+        {
+          "title": "法国计划新建 14 座核反应堆",
+          "lead": "法国在 2022 年 2 月宣布将新建六座反应堆，现在法国总统 Emmanuel Macron 确认再建造八座新一代欧洲压水反应堆。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "Solidot",
+          "link": "https://www.solidot.org/story?sid=86160"
+        },
+        {
+          "title": "领克 900L 上市，28.98 万元的七座大车，装下了一家人，也装下了这个品牌的十年",
+          "lead": "2016 年领克品牌发布之际，伴随着第一款车型领克 01 亮相的，还有一个名为「Share」的功能。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "愛范兒",
+          "link": "https://www.ifanr.com/1700814?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "title": "从天安门礼炮到深圳暗流：中朝重返国事访问背后",
+          "lead": "金正恩时隔44年赴中进行国事访问，从党校与天津考察到深圳APEC角力，美中朝三角关系已步入「管控」与竞逐的新阶段。",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261214-international-china-north-korea-visit/"
+        },
+        {
+          "title": "从性能优化到内核调试：我的 PostgreSQL 19 六项开源贡献",
+          "lead": "在 PostgreSQL 19 的开发周期中，瀚高共有 49 位贡献者获得官方致谢，占全球获致谢贡献者总数的约 7.5%。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "開源中國",
+          "link": "https://my.oschina.net/u/5729420/blog/19835617"
+        },
+        {
+          "title": "偶遇文淇，想念上海以及票房没能过亿我很难过 (评论: 燃烧吧！爸爸)",
+          "lead": "三文鱼我吃吃吃 评论: 燃烧吧！爸爸 评价: 力荐",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17953373/"
+        },
+        {
+          "title": "纽约市民为梁杰财举行烛光悼念活动",
+          "lead": "周六，数百名纽约人聚集在日落公园，为梁杰财举行烛光悼念活动。在美国其他地方也举行了多场与此相关的集会。梁杰财的遭遇在全美引发了社会各界的共鸣。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/usa/20261214/liang-jiecai-vigil-nyc/?utm_source=RSS"
+        },
+        {
+          "title": "白金汉宫曾就安德鲁银行家与朝鲜联系发警告 香港商人牵涉其中",
+          "lead": "白金汉宫曾私下警告，安德鲁信赖的理财人曾赴平壤讨论金氏家族财富，引发王室尴尬疑虑。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/ck20v93q25wdo/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "证监会：加力发挥“国家队”稳市作用，支持中央汇金公司发挥类“平准基金”功能",
+          "lead": "",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15445616.html"
+        },
+        {
+          "title": "日本制造业景气“爆表”，央行近40年首次“年内三度加息”稳了？",
+          "lead": "日本央行季度短观调查显示，大型制造业景气指数升至逾三十年来最高，连升势头延续至第七个季度，市场对央行本周加息的预期进一步升温。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3788008"
+        }
+      ],
+      "supplement": {
+        "title": "从后室到梦核，「阈限空间」究竟是什么？",
+        "lead": "2019年5月，一位用户在4chan论坛的「超自然现象」板块内发起话题征集帖：「晒出哪些让人觉得『不对劲』的诡异图片」。帖子的配图看上去是一间废弃的商用房，墙面隔断贴着点状和条形的花纹墙纸，分割出几处零碎的小隔间。房间的整体装饰处处透露出21世纪之交的陈旧风格，天花板上泛黄的白炽灯照亮了整个空间，潮湿的地毯显示出此地年久失修的状态。",
+        "body": [
+          "2019年5月，一位用户在4chan论坛的「超自然现象」板块内发起话题征集帖：「晒出哪些让人觉得『不对劲』的诡异图片」。帖子的配图看上去是一间废弃的商用房，墙面隔断贴着点状和条形的花纹墙纸，分割出几处零碎的小隔间。",
+          "房间的整体装饰处处透露出21世纪之交的陈旧风格，天花板上泛黄的白炽灯照亮了整个空间，潮湿的地毯显示出此地年久失修的状态。照片并没有潜藏的鬼影或者任何形式的灵异现象，但整体呈现出的氛围又使人隐约感到不安：千禧年时期的装修风格明显不属于当下时代，给人一种「既熟悉又陌生」的诡秘感，透亮的灯光暗示此地处于活跃状态，仿佛本该在场的人都凭空消失了，尽头的隔断暗示着还有更广阔的未知空间向画外延伸。",
+          "这些难以言喻的氛围与感受交织在一起，构成整个房间的「不对劲」（off）感。这张之后被命名为「后室」（The Backrooms）的照片很快在各大网络亚文化社群中流行，由其衍生出的「阈限空间」（liminal space）美学成为了以90后、00后年轻人为主体受众的文化现象。这位匿名贴主大概也想不到，数年以后，这张来由不明的、画质低劣的照片将在众多网友的二次创作中发展为风靡全球的流行文化体系，并且被美国头部独立影视公司A24改编成其迄今为止票房最高的商业电影。"
+        ],
+        "source": "端傳媒",
+        "group": "端傳媒",
+        "link": "https://theinitium.com/20261213-international-liminal-space-from-backrooms-to-dreamcore/",
+        "category": "culture",
+        "categoryLabel": "文化",
+        "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/OGLevel0.jpg"
+      },
+      "stats": {
+        "visible": 37,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 16,
+        "maxGroupShare": 22,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "紐約時報×3",
+          "華爾街見聞×3",
+          "端傳媒×3",
+          "BBC×2",
+          "東方財富×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 2,
+        "groupCap": 8
+      }
+    },
+    "en": {
+      "lang": "en",
+      "headline": {
+        "title": "Earthquake Kills Dozens in Northwest China",
+        "lead": "Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, causing thousands of homes to collapse.",
+        "body": [
+          "Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, causing thousands of homes to collapse."
+        ],
+        "source": "NYT World",
+        "group": "紐約時報",
+        "link": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
+        "category": "world",
+        "categoryLabel": "World",
+        "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14int-china-quake-zkgm/14int-china-quake-zkgm-mediumSquareAt3X.jpg",
+        "consensus": 5
+      },
+      "secondary": {
+        "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+        "lead": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+        "source": "BBC News",
+        "group": "BBC",
+        "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "categoryLabel": "Top News",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg",
+        "consensus": 5
+      },
+      "sections": [
+        {
+          "key": "world",
+          "label": "World",
+          "articles": [
+            {
+              "title": "China’s Leader Tells Europe the Answer to Trade Tensions Is More Trade",
+              "lead": "Xi Jinping played down Europe’s trade complaints as temporary difficulties, even as the region’s trade deficit tops $1 billion a day.",
+              "source": "NYT World",
+              "group": "紐約時報",
+              "link": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14int-china-g20-bkpf/14int-china-g20-bkpf-mediumSquareAt3X.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Gina Rinehart pledges to triple donations to Advance ahead of January cap on political gifts",
+              "lead": "Australia’s richest woman aims to unseat Anthony Albanese in part through donations drive before electoral law changes Get our daily political email , free app or daily news podcast Australia’s richest woman",
+              "source": "Guardian World",
+              "group": "Guardian",
+              "link": "https://www.theguardian.com/australia-news/2026/dec/14/gina-rinehart-pledges-to-triple-donations-to-advance-before-political-gifts-cap-ntwnfb",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://i.guim.co.uk/img/media/2defec7181411c7636ea3126decde596f4f3e803/523_0_5194_4157/master/5194.jpg?width=140&quality=85&auto=format&fit=max&s=ae1aed0375f29608d198d78377cb90a2",
+              "consensus": 5
+            },
+            {
+              "title": "Global trade chases AI demand with Suez transits nearing normal",
+              "lead": "Container shipping traffic in the Suez Canal has nearly returned to levels seen before Houthi attacks in late 2023.",
+              "source": "Japan Times",
+              "group": "Japan Times",
+              "link": "https://www.japantimes.co.jp/business/2026/12/14/markets/global-trade-ai-suez-transits/",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/14/579027.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "Business",
+          "articles": [
+            {
+              "title": "Xi warns EU against ‘de-Sinicising’ trade as G20 opens",
+              "lead": "Chinese president’s comments include rare acknowledgment of Beijing’s trade ‘imbalances’ with bloc",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/7d7e5e0d-dac2-463b-9b9c-aa9f3924976e?syn-25a6b1a6=1",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Faaa9fa21-9470-4e05-b7eb-2baa052d28e1.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+              "consensus": 5
+            },
+            {
+              "title": "Microsoft president warns lack of public trust could hold back AI innovation",
+              "lead": "Microsoft's Brad Smith urged Congress to move faster on AI safeguards, warning that safety risks could undermine public trust and hold back innovation.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
+              "category": "business",
+              "categoryLabel": "Business",
+              "consensus": 5
+            },
+            {
+              "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+              "lead": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+              "source": "BBC Business",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40d6/live/30546d40-f75b-11f1-b627-5d0a472f14c5.jpg",
+              "consensus": 3
+            },
+            {
+              "title": "Goldman Sachs says buy these stocks ahead of 2027",
+              "lead": "Goldman Sachs named its favorite ideas heading into 2027.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/13/goldman-sachs-stocks-to-buy-into-2027.html",
+              "category": "business",
+              "categoryLabel": "Business"
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "Technology",
+          "articles": [
+            {
+              "title": "Chip-backed AI debt deals surpass $200bn",
+              "lead": "New asset class to outpace data centre debt in coming years but lenders could be exposed to risk of depreciation",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F54a3e901-eec0-43d8-88ff-65780bc12627.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
+            },
+            {
+              "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+              "lead": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+              "source": "TechCrunch",
+              "group": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            },
+            {
+              "title": "Japan’s AI robots don’t need to dance, they need to work",
+              "lead": "Japan has opportunities for automation, with a shrinking labor force and aging population creating a societal demand for it.",
+              "source": "Japan Times",
+              "group": "Japan Times",
+              "link": "https://www.japantimes.co.jp/commentary/2026/12/14/japan/japans-ai-robots/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/14/578150.jpg"
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "articles": [
+            {
+              "title": "Eagles players defend embattled coach Nick Sirianni after latest setback",
+              "lead": "Since coaching the Eagles to Super Bowl LIX glory two seasons ago, the sixth-year head coach is 15-15.",
+              "source": "Japan Times",
+              "group": "Japan Times",
+              "link": "https://www.japantimes.co.jp/sports/2026/12/14/more-sports/eagles-players-back-sirianni/",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/14/579074.JPG",
+              "consensus": 5
+            },
+            {
+              "title": "Democratic socialist Nithya Raman becomes Los Angeles mayor ahead of 2028 Olympics",
+              "lead": "Nithya Raman was sworn in on Sunday as the 44th mayor of Los Angeles, becoming the first democratic socialist to lead the city. The India-born former city council member",
+              "source": "France24",
+              "group": "France24",
+              "link": "https://www.france24.com/en/americas/20261214-democratic-socialist-nithya-raman-los-angeles-mayor",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://s.france24.com/media/display/b4b67636-f748-11f1-9d51-79671445f994/w:1024/p:16x9/AP26347821234217.jpg",
+              "consensus": 4
+            },
+            {
+              "title": "Vasseur resigns as Ferrari team boss",
+              "lead": "Frederic Vasseur resigns as Ferrari team principal with immediate effect.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb7a/live/5c0f70d0-6139-11ee-ac8c-9d18dbc280ea.png"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "Culture",
+          "articles": [
+            {
+              "title": "China Box Office: ‘Karry Wang’s Concert’ Tops Chart Ahead of ‘Les Miserables’ Adaptation",
+              "lead": "Ruyi Films’ concert documentary “Karry Wang’s Concert: The Tide, Endlessly” debuted at No. 1 at the mainland China box office during the Dec. 11–13 weekend, grossing RMB36.8 million ($5.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/film/box-office/china-box-office-karry-wangs-concert-les-miserables-1236973659/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/Karry-Wangs-Concert-The-Tide-Endlessly.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "M+ chair Paulo Pong on art, wine, family time and the Hong Kong museum’s fortunes",
+              "lead": "Paulo Pong Kin-yee, 49, is one of the cultural and tourism sector’s most active standard-bearers of a distinctly Hong Kong tradition: the business elite doubling as civic leaders.",
+              "source": "SCMP",
+              "group": "SCMP",
+              "link": "https://www.scmp.com/lifestyle/arts/article/3377596/m-chair-paulo-pong-art-wine-family-time-and-hong-kong-museums-fortunes",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/0ebc3490-6824-46a6-81c2-d7eb9b46e2c0_0e41b55d.jpg?itok=ChflzavS&v=1796963592"
+            }
+          ]
+        },
+        {
+          "key": "science",
+          "label": "Science",
+          "articles": [
+            {
+              "title": "NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars",
+              "lead": "NASA’s Roman Space Telescope has captured an unprecedented view of more than 10 million stars in a neighboring galaxy, revealing a dynamic landscape of stellar activity.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "Astronomers discover a record-breaking pair of supermassive black holes",
+              "lead": "NASA’s Chandra X-ray Observatory has helped uncover the closest confirmed pair of supermassive black holes from the first two billion years of cosmic history.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "China earthquake kills at least 61 as rescuers race to find survivors in sub-zero temperatures",
+          "lead": "The 5.4 magnitude quake in Gansu province also injured about 90 people",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Guardian World",
+          "link": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
+        },
+        {
+          "title": "Japan’s Takaichi pushes through controversial food tax cut",
+          "lead": "Bill aimed at easing inflationary burden on households draws concerns",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/f7bce820-9e60-411b-8f6e-0ca9701b7d8d?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Death Toll Rises to 13 in Serbia Explosions",
+          "lead": "Here’s what to know about the series of blasts at an explosives",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "NYT World",
+          "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html"
+        },
+        {
+          "title": "Race to find survivors as dozens feared trapped in India coal mine",
+          "lead": "At least 40 workers are feared trapped underground after an explosion",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Can Sarawak’s election win change how Malaysia shares its gas wealth?",
+          "lead": "Sarawak’s premier Abang Johari Openg used Saturday’s landslide",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "SCMP",
+          "link": "https://www.scmp.com/week-asia/politics/article/3377994/can-sarawaks-election-win-change-how-malaysia-shares-its-gas-wealth"
+        },
+        {
+          "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+          "lead": "Nvidia cutting its forecast for 2027 revenue growth from 75% to",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html"
+        },
+        {
+          "title": "EU leaders press Xi for ‘tangible and lasting’ trade results ahead of G20 summit",
+          "lead": "European Union leaders Ursula von der Leyen and Antonio Costa called",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "France24",
+          "link": "https://www.france24.com/en/americas/20261214-eu-xi-trade-g20-summit"
+        },
+        {
+          "title": "World chess champion Sindarov given a grand welcome back in Uzbekistan",
+          "lead": "After winning the world chess championship",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/world-chess-champion-sindarov-given-a-grand-welcome-back-in-uzbekistan?traffic_source=rss"
+        },
+        {
+          "title": "Jake Reiner Speaks Out on Deaths of Parents Rob and Michele One Year Later, Says ‘There Was No Argument’ With Brother Nick at Conan O’Brien Party",
+          "lead": "Jake Reiner is speaking out after his parents, Rob and Michele Reiner",
+          "category": "culture",
+          "categoryLabel": "Culture",
+          "source": "Variety",
+          "link": "https://variety.com/2026/film/news/jake-reiner-speaks-out-parents-death-no-argument-1236973638/"
+        },
+        {
+          "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
+          "lead": "Scientists have unlocked the complete biological recipe for producing",
+          "category": "science",
+          "categoryLabel": "Science",
+          "source": "ScienceDaily",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm"
+        },
+        {
+          "title": "Sega wants players to vote on what franchise to bring back in 2027",
+          "lead": "Alex Kidd ? Space Harrier ? D ? Ecco ? Sega is asking the public",
+          "category": "sport",
+          "categoryLabel": "Sport",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027"
+        },
+        {
+          "title": "Claude users’ biggest request is AI safety",
+          "lead": "Anthropic asked 490,074 Claude and Claude Code users about how AI has",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+        },
+        {
+          "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+          "lead": "Rainboots streaked the soggy mud path as Assaf Anyamba and Kenneth",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/"
+        },
+        {
+          "title": "Russian spies attacked UK energy sector this summer, says Burnham",
+          "lead": "Cyber operation linked to Russia’s FSB security service marks a rise",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/f9807439-ae99-4d63-9994-a32091a36a31?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
+          "lead": "Violence has also raised concerns ahead of the January 2027",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "US Treasurys edge higher as investors weigh further rates hikes",
+          "lead": "",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html"
+        }
+      ],
+      "supplement": {
+        "title": "Don Toliver’s ‘Nitrous’ Becomes His Second No. 1 Album of 2026, as Christmas Music Takes Over Half the Top 10",
+        "lead": "It’s beginning to look a lot like Don Toliver… and, also, Christmas, but first Don Toliver. His “Nitrous” debuted at No. 1 on the Billboard 200, giving the hip-hop star his second chart-topping album of the year",
+        "body": [
+          "It’s beginning to look a lot like Don Toliver… and, also, Christmas, but first Don Toliver.",
+          "His “Nitrous” debuted at No.",
+          "1 on the Billboard 200, giving the hip-hop star his second chart-topping album of the year, significantly besting the numbers that “Octane” did when it bowed on top in February. It takes a lot […]"
+        ],
+        "source": "Variety",
+        "group": "Variety",
+        "link": "https://variety.com/2026/music/news/don-toliver-nitrous-billboard-tops-chart-1236973587/",
+        "category": "culture",
+        "categoryLabel": "Culture",
+        "image": "https://variety.com/wp-content/uploads/2026/12/Album-Cover-Treatment-7.jpg",
+        "consensus": 5
+      },
+      "stats": {
+        "visible": 36,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 19,
+        "maxGroupShare": 8,
+        "categories": 7,
+        "topGroups": [
+          "BBC×3",
+          "Japan Times×3",
+          "Variety×3",
+          "ScienceDaily×3",
+          "紐約時報×2",
+          "FT×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  },
+  "meta": {
+    "generatedAt": "2026-12-14T09:53:41.063Z",
+    "sources": {
+      "configured": 36,
+      "ok": 36,
+      "zhSources": 20,
+      "enSources": 16,
+      "failed": []
+    },
+    "funnels": {
+      "zh": {
+        "fetched": 797,
+        "lang": 455,
+        "fresh": 365,
+        "denoised": 365,
+        "deduped": 337
+      },
+      "en": {
+        "fetched": 797,
+        "lang": 342,
+        "fresh": 281,
+        "denoised": 278,
+        "deduped": 274
+      }
+    },
+    "layout": {
+      "zh": {
+        "visible": 37,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 16,
+        "maxGroupShare": 22,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "紐約時報×3",
+          "華爾街見聞×3",
+          "端傳媒×3",
+          "BBC×2",
+          "東方財富×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 2,
+        "groupCap": 8
+      },
+      "en": {
+        "visible": 36,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 19,
+        "maxGroupShare": 8,
+        "categories": 7,
+        "topGroups": [
+          "BBC×3",
+          "Japan Times×3",
+          "Variety×3",
+          "ScienceDaily×3",
+          "紐約時報×2",
+          "FT×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  }
+}

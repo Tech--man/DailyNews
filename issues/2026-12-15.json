@@ -1,0 +1,910 @@
+{
+  "issue": 91,
+  "date": "2026-12-15",
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "lunar": {
+    "zh": "农历冬月初七 · 大雪",
+    "en": "7th day of the 11th lunar month · Major Snow"
+  },
+  "editions": {
+    "zh": {
+      "lang": "zh",
+      "headline": {
+        "title": "泰国批准向外国游客统一收取450泰铢入境费",
+        "lead": "中新社曼谷12月15日电(梁峻祥 李映民)泰国政府15日发布公告称，批准向外国游客统一收取450泰铢(约合人民币90元)旅游入境费的方案。新规将适用于经航空、陆路和海路入境的外国游客，相关收入将用于旅游基础设施建设、旅游安全保障及游客保险等。",
+        "body": [
+          "中新社曼谷12月15日电(梁峻祥 李映民)泰国政府15日发布公告称，批准向外国游客统一收取450泰铢(约合人民币90元)旅游入境费的方案。",
+          "新规将适用于经航空、陆路和海路入境的外国游客，相关收入将用于旅游基础设施建设、旅游安全保障及游客保险等。"
+        ],
+        "source": "中新網國際",
+        "group": "中新社",
+        "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749301.shtml",
+        "category": "world",
+        "categoryLabel": "国际",
+        "consensus": 2
+      },
+      "secondary": {
+        "title": "白宫是如何说服英伟达让黄仁勋复职的",
+        "lead": "知情人透露，国家情报总监克莱顿安排一名英伟达律师与万斯的国家安全顾问西姆斯取得了联系。西姆斯告诉这名律师，黄仁勋没有对国家安全构成威胁，也没有受到司法部调查。 Kenny Holston/The New York Times 周四，英伟达首席执行官黄仁勋在众议院情报常设特别委员会的一场闭门保密听证会上作证后离开国会山。",
+        "source": "紐約時報中文",
+        "group": "紐約時報",
+        "link": "https://cn.nytimes.com/technology/20261215/jensen-huang-nvidia-trump-jay-clayton/?utm_source=RSS",
+        "category": "world",
+        "categoryLabel": "国际"
+      },
+      "sections": [
+        {
+          "key": "top",
+          "label": "要闻",
+          "articles": [
+            {
+              "title": "云南德宏发现中国植物新记录物种中缅藏瓜",
+              "lead": "中新网昆明12月15日电 (罗婕)近日，研究人员在云南铜壁关省级自然保护区采集到兼具花、叶、果实的完整葫芦科植物标本，经中国科学院西双版纳热带植物园研究员谭运洪鉴定确认，该物种为中国新记录植物——中缅藏瓜。",
+              "source": "中國新聞網",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749379.shtml",
+              "category": "top",
+              "categoryLabel": "要闻"
+            },
+            {
+              "title": "G20峰会：特朗普习近平今年第四次会面 普京遭多国领袖施压",
+              "lead": "G20峰会在美国佛罗里达州拉开帷幕。美国总统特朗普与中国国家主席习近平在多个场合并肩站立。这是他们一年来的第四次会见。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/ckj05lzpq8yjo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c6a3/live/70b93760-f898-11f1-a11e-7d1d67700488.jpg"
+            },
+            {
+              "title": "习近平警告欧洲：缓解贸易紧张局势的方法是加强贸易",
+              "lead": "习近平在迈阿密与欧洲官员会晤，警告他们不要设法减少对中国商品的依赖。他淡化欧洲对对华贸易失衡的担忧，还提到自己支持欧盟的“战略自主”，即减少对美国的依赖。 Xie Huanchi/Xinhua, via Agence France-Presse — Getty Images 周日，中国国家主席习近平在迈阿密会见欧盟两位最高官员安东尼奥·科斯塔和乌尔苏拉·冯德莱恩。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/world/20261215/china-europe-g20-trade-tensions-tariffs/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "财经",
+          "articles": [
+            {
+              "title": "黑龙江粮食产量连续三年破800亿公斤 连续17年居中国首位",
+              "lead": "中新社哈尔滨12月15日电 (记者 王妮娜)“田间地头，大型农机在北斗导航高精度定位下实现‘厘米级’精准作业，植保无人机自动开展病虫害精准飞防，联合收获机集中连片收获，农业加快由‘看天种地’向‘看屏种地’转变。”黑龙江省农业农村厅厅长庞海涛15日表示。",
+              "source": "中新網財經",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749349.shtml",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "Anthropic刷新上市以来新高",
+              "lead": "",
+              "source": "界面新聞",
+              "group": "界面",
+              "link": "https://www.jiemian.com/article/15451293.html",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 2
+            },
+            {
+              "title": "AI芯片融资狂飙至2320亿美元，华尔街预计明年还将大幅扩张",
+              "lead": "以芯片为抵押的AI融资规模在短短一年内突破2320亿美元， 已相当于美国页岩油繁荣期债务总量的三分之二， 并催生出一个全新的结构性融资资产类别。高盛与摩根士丹利预计， 这一规模在2027年将进一步膨胀至3000亿至3500亿美元以上。然而，这场融资狂潮背后，芯片快速折旧、担保方信用松动、二手GPU市场流动性匮乏等风险正在同步积聚。",
+              "source": "華爾街見聞",
+              "group": "華爾街見聞",
+              "link": "https://wallstreetcn.com/articles/3788168",
+              "category": "business",
+              "categoryLabel": "财经"
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "科技",
+          "articles": [
+            {
+              "title": "内存短缺迫使手机厂商削减成本 翻新芯片已装入上千万部智能手机",
+              "lead": "据Counterpoint Research预测，搭载回收（翻新）内存芯片的智能手机将从小幅市场迅速成长。2026年全球约有2000万部智能手机采用回收内存出货，到2027年这一数字将突破5000万部。由于2027年全球智能手机整体出货量预计还将下滑6%，采用回收内存的机型占比将从1.9%上升至4.9%。 阅读全文",
+              "source": "cnBeta",
+              "group": "cnBeta",
+              "link": "https://www.cnbeta.com.tw/articles/tech/1590922.htm",
+              "category": "tech",
+              "categoryLabel": "科技"
+            },
+            {
+              "title": "创业板探底回升午后翻红，科创50逆势上涨，半导体、机器人拉升，恒科指跌超1%，MiniMax午后跳水大跌12%",
+              "lead": "12月15日，A股三大指数涨跌不一，全天探底回升，创业板指、深证成指午后翻红，此前一度跌超1%，科创50指数低开高走，盘中一度涨超1%，午后维持涨势，得益于权重股中芯国集、寒武纪等走高，半导体产业链的拉升。板块方面，人形机器人、半导体、先进封装、固态电池、汽车整车、燃气涨幅居前，旅游及景区、保险、影视院线、白酒、农林牧渔走弱。光模块、电路板、光通信、光芯片等算力硬件股午后回暖。",
+              "source": "華爾街見聞",
+              "group": "華爾街見聞",
+              "link": "https://wallstreetcn.com/articles/3788107",
+              "category": "tech",
+              "categoryLabel": "科技"
+            },
+            {
+              "title": "山东研究发现数学性别刻板印象与数学学习焦虑正相关",
+              "lead": "对山东临沂一所公立中学一群平均年龄 13.5 岁、女生占 55% 的 469 名初一和初二学生的调查发现，数学性别刻板印象与数学学习焦虑正相关。数学性别刻板印象程度越高，其数学焦虑感越强，数学学习投入水平越低。女生尤其容易受负面刻板印象的影响，担心自己的表现会印证“女孩数学不好”的刻板标签。而男孩则面临更大的表现数学好的压力，加剧其学习焦虑。研究人员强调，数学性别刻板印象只是导致数学学习焦虑的众多因素之一。",
+              "source": "Solidot",
+              "group": "Solidot",
+              "link": "https://www.solidot.org/story?sid=86173",
+              "category": "tech",
+              "categoryLabel": "科技"
+            }
+          ]
+        },
+        {
+          "key": "world",
+          "label": "国际",
+          "articles": [
+            {
+              "title": "古特雷斯发表告别演说：联合国虽不完美，却不可或缺",
+              "lead": "中新社联合国12月14日电 (记者 王帆)联合国秘书长古特雷斯14日在联大发表告别演说时表示，自己将怀着沉重的心情离开联合国。联合国虽不完美，却不可或缺。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-15/10748949.shtml",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "“双11”也不再买买买，中国国内消费持续低迷",
+              "lead": "数据显示，11月社会消费品零售总额同比仅增长0.5%，低于预期。这反映出中国经济的日益分化，出口继续高涨的同时，国内经济持续疲软，政府提振内需的努力效果减弱。 The New York Times 预计中国将再次录得创纪录的贸易顺差，但国内经济持续疲软。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/business/20261215/china-retail-sales-slump/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "普京在G20发表演说后 特朗普称结束乌克兰战争「一个巴掌拍不响」",
+              "lead": "这位美国总统在迈阿密举行的二十国集团（G20）峰会上，反驳了欧洲领导人对俄罗斯总统弗拉基米尔·普京的批评。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cmd913xnqpjqo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg"
+            },
+            {
+              "title": "从薯条、汽车到棺材：“第二次中国冲击”令欧洲警觉",
+              "lead": "中国的贸易战略不仅正在重创德国汽车业和北欧的化工业，也在冲击薯条和棺材制造等传统行业，还在抢占电动汽车电池和人工智能创新等代表未来的产业领域。 Jam Sta Rosa/Agence France-Presse — Getty Images 马尼拉街头炸薯条的小贩。菲律宾的薯条市场正在迅速增长，中国的马铃薯加工企业在这一市场日益占据主导地位。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/business/20261215/europe-china-shock-fries-coffins-cars/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "文化",
+          "articles": [
+            {
+              "title": "探访2026中国新媒体技术展：“智能拍摄机器人”吸睛",
+              "lead": "中新网杭州12月15日电(记者 上官云)12月14日至16日，“潮领变革 媒启新篇”2026中国新媒体技术展在杭州国际博览中心举行。该展览集中呈现媒体系统性变革的扎实步伐，展现人工智能与文化科技融合发展的蓬勃活力。",
+              "source": "中新網文化",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cul/2026/12-15/10749342.shtml",
+              "category": "culture",
+              "categoryLabel": "文化"
+            },
+            {
+              "title": "【华尔街日报】习近平清洗上海市委书记陈吉宁的背后：AI政策分歧",
+              "lead": "编按：《华尔街日报》是全球最具影响力的财经媒体之一，每日产出大量深度报导，涵盖国际政治、商业财经与科技趋势。在「WSJ守护精选」栏目中，端传媒编辑每周二、四从中挑选涉及中国、科技、中美关系等华文读者最关心议题的报导。 今年7月，习近平到访上海，出席由中国政府主办的年度世界人工智慧大会。期间他考察了这座城市的AI发展情况，但结果令他不满。",
+              "source": "端傳媒",
+              "group": "端傳媒",
+              "link": "https://theinitium.com/20261215-wsj-behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy/",
+              "category": "culture",
+              "categoryLabel": "文化",
+              "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/RC20CJA27F4Z-1.jpg"
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "体育",
+          "articles": [
+            {
+              "title": "职业化迈出新一步 首届中国台球俱乐部职业联赛将迎总决赛",
+              "lead": "中新网北京12月15日电 2026年中国台球俱乐部职业联赛(简称“CBL联赛”)1/2淘汰赛日前落下帷幕，12月22日至27日，8家创始俱乐部将齐聚四川成都，迎来首届CBL联赛的总决赛。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-15/10749334.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            },
+            {
+              "title": "水谷隼自曝投资巨亏 约331万元奥运夺冠奖金“一瞬间就没了”",
+              "lead": "东京奥运会乒乓球混双金牌得主水谷隼近日参加富士电视台的综艺节目，在节目中谈及自己投资失败的经历。据他透露，东京奥运会夺冠后拿到的8000万日元（约合人民币331万元）奖金，进入投资市场后“一瞬间就没了”。 （文章来源：界面新闻）",
+              "source": "東方財富",
+              "group": "東方財富",
+              "link": "https://finance.eastmoney.com/news/1345,202612153955936822.html",
+              "category": "sport",
+              "categoryLabel": "体育"
+            }
+          ]
+        },
+        {
+          "key": "society",
+          "label": "民生",
+          "articles": [
+            {
+              "title": "中国儿基会、中国妇基会携手爱心力量驰援甘肃地震灾区",
+              "lead": "中新网北京12月15日电 (记者 余湛奕)12月14日凌晨，甘肃白银市会宁县发生5.8级地震。记者15日获悉，全国妇联第一时间通过甘肃省妇联了解受灾情况，专门召开会议部署相关工作。党组书记梁惠玲要求，甘肃省妇联组织要在当地党委和政府的统一领导下，广泛动员基层妇联干部、妇联执委、巾帼志愿者、爱心妈妈、女企业家等多元力量积极投身救灾工作，重点关注“一老一小”、困难妇女等群体特殊需求，用心用情帮助受灾妇女儿童渡过难关。",
+              "source": "中新網社會",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749320.shtml",
+              "category": "society",
+              "categoryLabel": "民生"
+            },
+            {
+              "title": "鱼虾水草上太空 重庆大学太空生态实验取得新进展",
+              "lead": "中新网重庆12月15日电 (记者 钟旖 周毅)重庆大学15日对外发布消息称，该校太空生态实验科研工作取得新进展。",
+              "source": "中新網社會",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/sh/2026/12-15/10749262.shtml",
+              "category": "society",
+              "categoryLabel": "民生"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "梁杰财案中17岁嫌犯将在成人法庭接受审判",
+          "lead": "法官裁定，17岁的加迪斯特应作为成年人接受审判。此前，其律师为其作出无罪抗辩。加迪斯特是三名被告中唯一能在成人法院受审的",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/usa/20261215/not-guilty-murder-plea-subway-attack-liang-jiecai/?utm_source=RSS"
+        },
+        {
+          "title": "从北京到苏格兰王室行宫，英国是否正开启对华关系新篇章？",
+          "lead": "英国首相与中国领导人的首次会面似乎表明，英国已准备好与北京建立更加可预测的关系。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/crz9d8gxkdnpo/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "习近平出席二十国集团领导人第二十一次峰会第二阶段会议",
+          "lead": "",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15451306.html"
+        },
+        {
+          "title": "铜价跌至一年新低：AI支出疑虑与美联储加息预期双重施压",
+          "lead": "AI基础设施投资前景的不确定性与美联储加息预期升温，正共同打压铜市场情绪，铜价跌至一年低位。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3788152"
+        },
+        {
+          "title": "Google将Gemini Live高级智能体功能向免费用户开放",
+          "lead": "今年7月，OpenAI为ChatGPT语音功能升级了智能体能力，用户可以分配多项任务、查看进度，并通过自然语音指令调整正在进行的工作。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "cnBeta",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1590916.htm"
+        },
+        {
+          "title": "美股三大指数涨跌不一 存储芯片股多数上涨 Anthropic刷新上市以来新高",
+          "lead": "美东时间周二，美股三大指数涨跌不一，截至发稿，道琼斯指数跌0.57%，标普500指数跌0.12%， 纳斯达克 综合 指数涨0.32%。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "https://finance.eastmoney.com/news/1345,202612153956107351.html"
+        },
+        {
+          "title": "谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能：支持多任务并行执行，结束对话后仍可后台工作",
+          "lead": "IT之家 12 月 15 日消息，谷歌宣布向全球面向 Android 和 iOS 平台用户免费开放 Gemini Live 的高级 AI",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "IT之家",
+          "link": "https://www.ithome.com/1/042/492.htm"
+        },
+        {
+          "title": "猴子使用类似算法的方法解决背包问题",
+          "lead": "打包行李或平衡预算之类的任务旨在规定限制内选出最优的组合。这种任务被称为背包问题，属于 NP 完全问题，也就是随着选项的增加",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "Solidot",
+          "link": "https://www.solidot.org/story?sid=86171"
+        },
+        {
+          "title": "GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了",
+          "lead": "「只要我学得够慢，我就可以不用学。」 最近，我们越来越能理解这句话了。尤其是 GPT-6.3 Astra 以极其真实的前端视频制作",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "愛范兒",
+          "link": "https://www.ifanr.com/1701553?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "title": "「让美国再度健康」却让美国深陷麻疹疫情：wellness和健康，差别在哪里？",
+          "lead": "（作者为遗传学博士，科普作者，播客《说医解药》主理人） 11月17日，泛美卫生组织宣布美国、墨西哥和玻利维亚不再被认定为「麻疹消除国」。",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261215-international-how-maha-plunged-the-us-into-a-measles-crisis/"
+        },
+        {
+          "title": "[程序员] 开源了个免费的手柄映射工具，能直接导入 JoyToKey 配置",
+          "lead": "Hi V2EX，分享一个最近做的小工具，顺便记录下过程中踩的坑。 [为什么要做] 在 Windows",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "V2EX",
+          "link": "https://www.v2ex.com/t/1265014#reply0"
+        },
+        {
+          "title": "新人加入 不影响集体的温暖和谐 (评论: 现在就出发 第四季)",
+          "lead": "startrails💫 评论: 现在就出发 第四季 评价: 力荐",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17955242/"
+        },
+        {
+          "title": "通用汽车和福特在电池领域追赶中国竞争对手",
+          "lead": "随着电动汽车在全世界日益受到欢迎，通用汽车和福特均在努力扩大电池制造能力。但大多数美国电视工厂都面临在零部件和原材料方面依赖中国供应商的问题。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/business/20261215/gm-ford-electric-vehicles-batteries/?utm_source=RSS"
+        },
+        {
+          "title": "亿万富翁巴菲特遗产：长期服务员工获10万至逾百万元",
+          "lead": "这名传奇慈善家的妻子将获得1亿美元，而他的三名子女每人将继承2,000万美元——这仅占他估计财产总额的不到 1%。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/cmze745xj098o/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "上海市政府党组会议、常务会议传达学习中央经济工作会议精神，部署为民办实事工作",
+          "lead": "",
+          "category": "top",
+          "categoryLabel": "要闻",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15451183.html"
+        },
+        {
+          "title": "报道：欧盟拟禁止AI直接解雇员工，重大雇佣决策必须由人类做出",
+          "lead": "欧盟正试图通过立法，为人工智能重塑职场划定边界。随着AI逐渐参与员工绩效评估、人事管理乃至解雇决策，如何确保重大雇佣决定仍由人类掌握",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3788178"
+        }
+      ],
+      "supplement": {
+        "title": "一放就卷，一管就死：中国AI微短剧新规背后的文化治理矛盾",
+        "lead": "微短剧是目前大陆为数不多的风口产业之一，也是居民主要的休闲娱乐方式。其中，AI微短剧（业内称为AI漫剧）占比已超九成。据 统计 ，2026年，AI微短剧行业已吸纳超过50万人就业。 12月1日，国家广播电视总局召开微短剧专项治理推进会，让这个大热行业顷刻间变了天。多数主流题材被禁，上新数量被压缩至原来的十分之一以下。一时间，恐慌在业内蔓延，观众也颇为不满。",
+        "body": [
+          "微短剧是目前大陆为数不多的风口产业之一，也是居民主要的休闲娱乐方式。其中，AI微短剧（业内称为AI漫剧）占比已超九成。据 统计 ，2026年，AI微短剧行业已吸纳超过50万人就业。12月1日，国家广播电视总局召开微短剧专项治理推进会，让这个大热行业顷刻间变了天。",
+          "多数主流题材被禁，上新数量被压缩至原来的十分之一以下。一时间，恐慌在业内蔓延，观众也颇为不满。然而另一方面，大量微短剧粗制滥造、无脑恶俗也是社会共识，不少人认为官方重拳出击、清扫流弊并不为过。在当前语境下，行业的自由发展似乎总是导向粗制滥造，监管介入又往往直接扼杀行业本身。",
+          "本文关注这一两难处境，透过整体经济颓势下的微短剧热潮，分析文化产业治理的核心矛盾。AI微短剧进退维谷 本轮微短剧专项治理，属于典型的中宣部主导运动式文化治理——近50万部有不良倾向或同质化的作品被下架，约占全年上新总量的七成。据业内流传，头部短剧平台红果的日审核量将从几千部下降至配额性质的200部，审核方式从人机结合，变成全部人工审核。内容上，霸总、重生、甜宠、逆袭、穿越等最受欢迎的题材实际上被禁（官方说法为大幅压缩），只剩下都市日常、女性成长、家庭伦理等少量题材供选择。"
+        ],
+        "source": "端傳媒",
+        "group": "端傳媒",
+        "link": "https://theinitium.com/20261215-mainland-cultural-governance-contradictions-behind-chinas-new-rules-on-ai-generated-micro-dramas/",
+        "category": "culture",
+        "categoryLabel": "文化",
+        "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/GettyImages-2287256969-1.jpg"
+      },
+      "stats": {
+        "visible": 38,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 16,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "紐約時報×4",
+          "華爾街見聞×4",
+          "端傳媒×3",
+          "BBC×2",
+          "cnBeta×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 2,
+        "groupCap": 8
+      }
+    },
+    "en": {
+      "lang": "en",
+      "headline": {
+        "title": "Venezuela announces presidential pardon for over 1,000 political prisoners",
+        "lead": "Interim leader Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails releases Venezuela’s interim president has announced a",
+        "body": [
+          "Interim leader Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails releases Venezuela’s interim president has announced a presidential pardon for more than 1,000 political prisoners.",
+          "The acting leader had promised the pardons two weeks ago, and announced on Monday night that the releases were due to begin.",
+          "Continue reading..."
+        ],
+        "source": "Guardian World",
+        "group": "Guardian",
+        "link": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
+        "category": "world",
+        "categoryLabel": "World",
+        "image": "https://i.guim.co.uk/img/media/d11df97b63982787a6ea7d37e78a6dd83d9879ca/780_0_4611_3689/master/4611.jpg?width=140&quality=85&auto=format&fit=max&s=86876647783d64aab0cd8556d0b68848",
+        "consensus": 5
+      },
+      "secondary": {
+        "title": "US star Dionne Warwick, 86, announces retirement from performing",
+        "lead": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
+        "source": "BBC News",
+        "group": "BBC",
+        "link": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "categoryLabel": "Top News",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86c8/live/53c85a10-f874-11f1-aaf2-df08abe20933.jpg",
+        "consensus": 5
+      },
+      "sections": [
+        {
+          "key": "world",
+          "label": "World",
+          "articles": [
+            {
+              "title": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – politics live",
+              "lead": "No 10 says ‘only one aggressor in this situation’ as head of the armed forces says ‘we are seeking the defeat of Russia in Ukraine’ Andy Burnham met Xi Jinping , the Chinese president, at the G20 summit last night.",
+              "source": "Guardian World",
+              "group": "Guardian",
+              "link": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://i.guim.co.uk/img/media/25703d535f0e897959d374adb7b82cf0bbe377a8/2312_1614_3061_2449/master/3061.jpg?width=140&quality=85&auto=format&fit=max&s=85925aba94a953b944e79450ba82b12a",
+              "consensus": 5
+            },
+            {
+              "title": "Venezuela Pardons More Than 1,000 People, Including Political Prisoners",
+              "lead": "A government decree freed hundreds of detainees ahead of Christmas, but rights advocates warn that the state’s repressive system remains intact.",
+              "source": "NYT World",
+              "group": "紐約時報",
+              "link": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15venezuela-rights-01-gmqf/15venezuela-rights-01-gmqf-mediumSquareAt3X.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Xi and Trump take centre stage on final day of G20 Miami summit",
+              "lead": "This live article is freely available to our registered users. Please log in or create an account. All eyes are on Chinese President Xi Jinping and his US counterpart Donald Trump as the Group of 20 (G20) summit enters",
+              "source": "SCMP",
+              "group": "SCMP",
+              "link": "https://www.scmp.com/news/us/diplomacy/article/3378215/xi-and-trump-take-centre-stage-final-day-g20-miami-summit",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/15/c8db064e-bc27-46e5-a05c-4947311d2e23_9fef736e.jpg?itok=h4vSmQaN&v=1797347575",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "Business",
+          "articles": [
+            {
+              "title": "Mis-sold car finance scheme scrapped - what happens now?",
+              "lead": "Drivers who were mis-sold car finance could face more delays and upheaval in getting compensation after the UK's financial watchdog abandoned a scheme designed to ease the process.",
+              "source": "BBC Business",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/videos/c94gn1206y08o?at_medium=RSS&at_campaign=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dde/live/4bb46620-f897-11f1-a11e-7d1d67700488.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Trade tensions and the tech trade keep investors on the sidelines",
+              "lead": "Day two of the G20 summit set to be dominated by U.S.-China relations.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/15/trade-tensions-and-the-tech-trade-keep-investors-on-the-sidelines.html",
+              "category": "business",
+              "categoryLabel": "Business",
+              "consensus": 5
+            },
+            {
+              "title": "Winning streak for US banks fades as threats to lenders’ profits mount",
+              "lead": "KBW Bank Index slides 22% since August peak as fears rise over higher interest rates and cyber risks",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/9aa76620-9cfd-4af2-bebd-14f9ebaa8c3e?syn-25a6b1a6=1",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F598b6ad0-6a8d-4152-97ff-f0aa5d5b7fe3.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+              "consensus": 3
+            },
+            {
+              "title": "Vietnam’s Leader Courts Trump to Try to Head Off Steep Tariffs",
+              "lead": "Vietnamese officials have been trying to secure a trade deal that would preserve Vietnam’s edge over other manufacturing hubs in Southeast Asia.",
+              "source": "NYT World",
+              "group": "紐約時報",
+              "link": "https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14g20-live-vietnam-klmt/14g20-live-vietnam-klmt-mediumSquareAt3X.jpg"
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "Technology",
+          "articles": [
+            {
+              "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+              "lead": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+              "source": "TechCrunch",
+              "group": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            },
+            {
+              "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
+              "lead": "In September, Apple abruptly suspended developers from its App Store after new European Union sanctions kicked in that started prohibiting transactions with entities in Russia and Belarus providing crypto-asset services.",
+              "source": "Ars Technica",
+              "group": "Ars Technica",
+              "link": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307094758-1024x648.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny: sources",
+              "lead": "Nvidia has halted shipments of at least four artificial intelligence chip models to Chinese clients, according to two people familiar with the matter",
+              "source": "SCMP",
+              "group": "SCMP",
+              "link": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/15/5e3ddc53-2edc-496d-a7a1-881dbe62f54b_61bd2ddf.jpg?itok=RykOWvuV&v=1797328772",
+              "consensus": 2
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "articles": [
+            {
+              "title": "Players claim £182m in lost earnings from LIV Golf",
+              "lead": "A host of golfers, including Bryson DeChambeau and Dustin Johnson, as well as a number of companies, are claiming lost earnings of about $345m (£269m) as part of LIV Golf's bankruptcy proceedings.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/golf/articles/ckvg26d6eplgo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f84a/live/cb973f50-f85d-11f1-8532-635291c868b6.jpg"
+            },
+            {
+              "title": "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement",
+              "lead": "Many Xbox users recently found themselves temporarily suspended from the console's online services after getting reported for a mildly profane Grand Theft Auto VI achievement posted to their public activity feeds.",
+              "source": "Ars Technica",
+              "group": "Ars Technica",
+              "link": "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gta6-1152x648.jpg"
+            },
+            {
+              "title": "Big-money Pakistan Super League offers have rocked foundations - Fleming",
+              "lead": "England Test coach Stephen Fleming says \"the foundations have been rocked\" by big-money offers to players from the Pakistan Super League (PSL) – including to Harry Brook.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy863p65j97o?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/abc2/live/c185a370-f87c-11f1-9aef-8f395e25563d.jpg"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "Culture",
+          "articles": [
+            {
+              "title": "Hafsia Herzi and Sara Giraudeau Star in the Larrieu Brothers’ Psychological Drama ‘The Lightning’ (EXCLUSIVE)",
+              "lead": "French directing duo Arnaud and Jean-Marie Larrieu are set to follow up their acclaimed 2024 Cannes title “Jim’s Story” with “The Lightning,” a psychological drama unfolding in the French Pyrenees.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/film/global/hafsia-herzi-sara-giraudeau-larrieu-the-lightning-1236973721/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/LA-FOUDRE-NORD-OUEST-FILMS-ARTE-FRANCE-CINEMA-2.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Kieran Culkin Stars in Netflix Holiday Ad as Unhinged Man Alone at Home Redefining What Counts as a Yuletide Binge-Watch",
+              "lead": "Kieran Culkin is taking a deranged spin on his brother Macaulay’s “Home Alone” persona in a new holiday ad for Netflix. The 75-second spot shows Kieran Culkin as a man unraveling alone at home",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/tv/news/kieran-culkin-netflix-holiday-ad-home-alone-1236973847/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/Kieran-Culkin-Netflix-Holiday.png",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "science",
+          "label": "Science",
+          "articles": [
+            {
+              "title": "NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars",
+              "lead": "NASA’s Roman Space Telescope has pierced the dusty veil of the Orion Nebula, revealing newborn stars, planet-forming disks, and spectacular stellar jets across an unprecedented high-resolution panorama.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "Earth’s oldest crystals are rewriting our planet’s origin story",
+              "lead": "Ancient crystals from Western Australia have revealed compelling evidence that Earth may have been forming continents and recycling its crust more than 4 billion years ago.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261212075415.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "Diamonds aren’t forever at eight times the speed of sound",
+              "lead": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 2
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "‘Wild west’: Australian health authorities issue warning after hospitalisations following IV ‘wellness’ infusions",
+          "lead": "A number of people have become ‘severely ill’ in NSW and Victoria",
+          "category": "society",
+          "categoryLabel": "Society",
+          "source": "Guardian World",
+          "link": "https://www.theguardian.com/australia-news/2026/dec/15/australian-health-authorities-safety-warning-hospitalisations-iv-wellness-infusions"
+        },
+        {
+          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+          "lead": "The first part of the exchange has taken place in Belarus on Tuesday",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban",
+          "lead": "Illegal drug makers, cut off from some of the ingredients needed to",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "NYT World",
+          "link": "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html"
+        },
+        {
+          "title": "The man who won’t run: Vincent Bolloré’s tightening grip on French media and the presidential race",
+          "lead": "",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "France24",
+          "link": "https://www.france24.com/en/france/20261215-the-man-who-won-t-run-vincent-bollor%C3%A9-s-tightening-grip-on-french-media-and-the-presidential-race"
+        },
+        {
+          "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
+          "lead": "Ukrainian President Volodymyr Zelenskyy thanked European leaders for",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html"
+        },
+        {
+          "title": "Iran hardliners upset after sidelined reformist Khatami calls for change",
+          "lead": "Former President Mohammad Khatami believes people are ‘exhausted’",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/15/iran-hardliners-upset-after-sidelined-reformist-khatami-calls-for-change?traffic_source=rss"
+        },
+        {
+          "title": "Pope Leo decries dangers of AI warfare, outer space militarisation",
+          "lead": "Pope Leo warned on Tuesday of the risks posed by the military use of",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "SCMP",
+          "link": "https://www.scmp.com/news/world/europe/article/3378203/pope-leo-decries-dangers-ai-warfare-outer-space-militarisation"
+        },
+        {
+          "title": "Dubai investment group failures leave thousands chasing their savings",
+          "lead": "Halted payouts from firms that promised extraordinary returns",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/9ecaf4ca-432a-4f4b-8de2-4b258274cc6e?syn-25a6b1a6=1"
+        },
+        {
+          "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
+          "lead": "A group of 24 state attorneys general is suing to block a federal",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule"
+        },
+        {
+          "title": "Japan’s industrial edge in the AI hardware race",
+          "lead": "Japan is at a crossroads. Its ability to translate technological",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/commentary/2026/12/15/world/japans-industrial-ai-edge/"
+        },
+        {
+          "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
+          "lead": "A fundamental concept taught in chemistry classrooms around the world",
+          "category": "science",
+          "categoryLabel": "Science",
+          "source": "ScienceDaily",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm"
+        },
+        {
+          "title": "Ebony Power 100 Gala to Air on Lionsgate’s Ebony TV Streaming Channel as the Storied Black-Owned Media Brand Rebuilds Original Content",
+          "lead": "The 2026 Ebony Power 100 Gala will return to TV next month as a",
+          "category": "culture",
+          "categoryLabel": "Culture",
+          "source": "Variety",
+          "link": "https://variety.com/2026/tv/news/ebony-power-100-gala-eden-bridgeman-ebony-tv-lionsgate-1236974887/"
+        },
+        {
+          "title": "Nvidia reportedly pauses AI chip shipments to China",
+          "lead": "Nvidia is pausing shipments of several AI chips to China",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+        },
+        {
+          "title": "The looming shortage of astronaut transportation is no longer theoretical",
+          "lead": "In the game of musical chairs, players circle a dwindling number of",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/"
+        },
+        {
+          "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+          "lead": "The legendary philanthropist's wife gets $100m and each of his three",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs",
+          "lead": "It marks the Reserve Bank of Australia’s first gold divestment in",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html"
+        }
+      ],
+      "supplement": {
+        "title": "This bizarre snail has been rocking the same hairdo for 99 million years",
+        "lead": "A bizarre, hairy snail discovered in 99-million-year-old amber has been named after Keith Flint, the late lead singer of The Prodigy.",
+        "body": [
+          "A bizarre, hairy snail discovered in 99-million-year-old amber has been named after Keith Flint, the late lead singer of The Prodigy.",
+          "Its unusual shell is covered in distinctive fringes that reminded scientists of the musician’s iconic hairstyle.",
+          "Advanced 3D scans also revealed a mysterious cone-shaped “trapdoor” unlike anything found in its known fossil relatives."
+        ],
+        "source": "ScienceDaily",
+        "group": "ScienceDaily",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261210215153.htm",
+        "category": "science",
+        "categoryLabel": "Science",
+        "consensus": 5
+      },
+      "stats": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 19,
+        "maxGroupShare": 14,
+        "categories": 8,
+        "topGroups": [
+          "ScienceDaily×5",
+          "BBC×4",
+          "SCMP×3",
+          "Ars Technica×3",
+          "Variety×3",
+          "Guardian×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  },
+  "meta": {
+    "generatedAt": "2026-12-15T15:57:16.818Z",
+    "sources": {
+      "configured": 36,
+      "ok": 36,
+      "zhSources": 20,
+      "enSources": 16,
+      "failed": []
+    },
+    "funnels": {
+      "zh": {
+        "fetched": 796,
+        "lang": 455,
+        "fresh": 398,
+        "denoised": 398,
+        "deduped": 379
+      },
+      "en": {
+        "fetched": 796,
+        "lang": 341,
+        "fresh": 334,
+        "denoised": 330,
+        "deduped": 318
+      }
+    },
+    "layout": {
+      "zh": {
+        "visible": 38,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 16,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "紐約時報×4",
+          "華爾街見聞×4",
+          "端傳媒×3",
+          "BBC×2",
+          "cnBeta×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 2,
+        "groupCap": 8
+      },
+      "en": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 19,
+        "maxGroupShare": 14,
+        "categories": 8,
+        "topGroups": [
+          "ScienceDaily×5",
+          "BBC×4",
+          "SCMP×3",
+          "Ars Technica×3",
+          "Variety×3",
+          "Guardian×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  }
+}

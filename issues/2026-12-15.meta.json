@@ -1,0 +1,66 @@
+{
+  "generatedAt": "2026-12-15T15:57:16.818Z",
+  "sources": {
+    "configured": 36,
+    "ok": 36,
+    "zhSources": 20,
+    "enSources": 16,
+    "failed": []
+  },
+  "funnels": {
+    "zh": {
+      "fetched": 796,
+      "lang": 455,
+      "fresh": 398,
+      "denoised": 398,
+      "deduped": 379
+    },
+    "en": {
+      "fetched": 796,
+      "lang": 341,
+      "fresh": 334,
+      "denoised": 330,
+      "deduped": 318
+    }
+  },
+  "layout": {
+    "zh": {
+      "visible": 38,
+      "sections": 7,
+      "briefs": 16,
+      "groups": 16,
+      "maxGroupShare": 21,
+      "categories": 7,
+      "topGroups": [
+        "中新社×8",
+        "紐約時報×4",
+        "華爾街見聞×4",
+        "端傳媒×3",
+        "BBC×2",
+        "cnBeta×2"
+      ],
+      "headlineTier": "consensus+lead",
+      "headlineConsensus": 2,
+      "groupCap": 8
+    },
+    "en": {
+      "visible": 37,
+      "sections": 6,
+      "briefs": 16,
+      "groups": 19,
+      "maxGroupShare": 14,
+      "categories": 8,
+      "topGroups": [
+        "ScienceDaily×5",
+        "BBC×4",
+        "SCMP×3",
+        "Ars Technica×3",
+        "Variety×3",
+        "Guardian×2"
+      ],
+      "headlineTier": "consensus+lead",
+      "headlineConsensus": 5,
+      "groupCap": 7
+    }
+  }
+}

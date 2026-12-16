@@ -1,0 +1,921 @@
+{
+  "issue": 92,
+  "date": "2026-12-16",
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "lunar": {
+    "zh": "农历冬月初八 · 大雪",
+    "en": "8th day of the 11th lunar month · Major Snow"
+  },
+  "editions": {
+    "zh": {
+      "lang": "zh",
+      "headline": {
+        "title": "李强在安徽、河南调研时强调 把“三农”工作放在中国式现代化全局中推进 持续筑牢农业农村发展基础更好促进农民增收",
+        "lead": "新华社郑州12月16日电(记者邹伟)中共中央政治局常委、国务院总理李强12月14日至16日在安徽、河南调研。他强调，要深入贯彻落实习近平总书记关于“三农”工作的重要论述，按照中央经济工作会议部署，把“三农”工作放在中国式现代化全局中推进，毫不放松抓好粮食生产，毫不放松巩固拓展脱贫攻坚成果，持续筑牢农业农村发展基础",
+        "body": [
+          "新华社郑州12月16日电(记者邹伟)中共中央政治局常委、国务院总理李强12月14日至16日在安徽、河南调研。",
+          "他强调，要深入贯彻落实习近平总书记关于“三农”工作的重要论述，按照中央经济工作会议部署，把“三农”工作放在中国式现代化全局中推进，毫不放松抓好粮食生产，毫不放松巩固拓展脱贫攻坚成果，持续筑牢农业农村发展基础，更好促进农民增收，扎实推进乡村全面振兴。"
+        ],
+        "source": "中國新聞網",
+        "group": "中新社",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-16/10749835.shtml",
+        "category": "top",
+        "categoryLabel": "要闻",
+        "consensus": 3
+      },
+      "secondary": {
+        "title": "美国卡芯片，中国控制稀土和机器人",
+        "lead": "中国出台出口管制措施，涵盖机器狗，以及太阳能、生物制药和电池领域的尖端技术。中美正在多个产业设置壁垒，将供应链武器化，使其他国家不得不应对日益复杂的局面。 Wang Zhao/Agence France-Presse — Getty Images 深圳一家工厂的工人正在检查机器人。",
+        "source": "紐約時報中文",
+        "group": "紐約時報",
+        "link": "https://cn.nytimes.com/business/20261216/us-china-trade-war-chips-robots/?utm_source=RSS",
+        "category": "tech",
+        "categoryLabel": "科技"
+      },
+      "sections": [
+        {
+          "key": "top",
+          "label": "要闻",
+          "articles": [
+            {
+              "title": "欧盟移单释放积极信号 美欧制裁清单应当继续动态调整",
+              "lead": "中新网北京12月16日电 2026年12月14日，中国商务部发布公告，将德国辛德豪瑟材料公司移出出口管制管控名单。在此之前，2026年11月26日，欧盟理事会已发布公告，将中国玉沙集团有限公司移出出口管制制裁清单，解除对该企业相应出口限制。",
+              "source": "中新網財經",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cj/2026/12-16/10749637.shtml",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "美国忽视了人工智能最重大的风险",
+              "lead": "政府应要求科技公司在推进人工智能研发之前先加强内部安全。这既切断了中国追赶美国的主要途径，又为探索治理AI的方法赢得了时间。 Aaron Fernandez",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/opinion/20261216/ai-technology-china/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "G20峰会落幕：俄乌战争、黄仁勋、高市早苗对华表态与AI监管等六大看点",
+              "lead": "在特朗普位于迈阿密的高尔夫球度假村举行的为期两天G20峰会落幕，乌克兰战争与美中关系成为讨论焦点，而人工智能监管方面则进展有限。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cm5y1nvp0l9go/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg"
+            },
+            {
+              "title": "从薯条、汽车到棺材：“第二次中国冲击”令欧洲警觉",
+              "lead": "中国的贸易战略不仅正在重创德国汽车业和北欧的化工业，也在冲击薯条和棺材制造等传统行业，还在抢占电动汽车电池和人工智能创新等代表未来的产业领域。 Jam Sta Rosa/Agence France-Presse — Getty Images 马尼拉街头炸薯条的小贩。菲律宾的薯条市场正在迅速增长，中国的马铃薯加工企业在这一市场日益占据主导地位。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/business/20261215/europe-china-shock-fries-coffins-cars/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "财经",
+          "articles": [
+            {
+              "title": "前11个月北京服务机器人产量同比增长两倍",
+              "lead": "中新社北京12月16日电 (记者 徐婧)北京市统计局、国家统计局北京调查总队16日发布数据显示，今年前11个月，北京高端制造表现活跃，规模以上高技术制造业、工业战略性新兴产业增加值分别同比(下同)增长27.2%和20.4%(二者有交叉)，服务机器人、工业机器人、集成电路、新能源汽车产量分别增长两倍、32.1%、22.3%和12.2%。",
+              "source": "中新網財經",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cj/2026/12-16/10749712.shtml",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "Optimus被曝明年接手Cybercab清洁工作，马斯克回应",
+              "lead": "特斯拉正尝试将人形机器人Optimus引入Robotaxi运营场景，从工厂作业延伸至车辆清洁等日常任务，为机器人的商业化应用增添新的可能性。 12月15日， 特斯拉投资人Dave Lee在X平台发文预测，特斯拉Optimus机器人有望在2027年底前进驻特斯拉私人超充站，为Robotaxi车队清洁车厢。对此，特斯拉首席执行官埃隆·马斯克（Elon Musk）回复了一个“100”表情。",
+              "source": "華爾街見聞",
+              "group": "華爾街見聞",
+              "link": "https://wallstreetcn.com/articles/3788240",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 3
+            },
+            {
+              "title": "黄仁勋将亮相CES 2027",
+              "lead": "有消息称，黄仁勋将作为特邀嘉宾出席2027年国际消费电子展（CES），这将是自他重返英伟达担任CEO以来，第二次在科技展会上亮相。不过，目前英伟达尚未公布2027年CES期间的演讲、演示及体验活动安排。12月16日下午，据英伟达消息，目前黄仁勋确实有出席CES的计划。（每经）",
+              "source": "界面新聞",
+              "group": "界面",
+              "link": "https://www.jiemian.com/article/15454670.html",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 2
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "科技",
+          "articles": [
+            {
+              "title": "Optimus明年要去给Cybercab“打扫卫生”？马斯克回应",
+              "lead": "12月16日，特斯拉投资者Dave Lee在社交平台X上称，Optimus人形机器人明年将 在私人超级充电站为Cybercab提供 清洁服务 。特斯拉CEO马斯克随后回复了 “100分”表情 。 阅读全文",
+              "source": "cnBeta",
+              "group": "cnBeta",
+              "link": "https://www.cnbeta.com.tw/articles/tech/1591050.htm",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 3
+            },
+            {
+              "title": "Anthropic 联合创始人克拉克：明年 AI 带来的冲击感将是今年的十倍",
+              "lead": "IT之家 12 月 16 日消息，当地时间 12 月 15 日，英国天空新闻发布了对 Anthropic 联合创始人杰克 · 克拉克（Jack Clark）的专访。 克拉克表示，2027 年人工智能的发展节奏与带来的体感冲击将是 2026 年的十倍，并预计 AI 将像颠覆编程领域一样，对科学研究与机器人领域带来变革性影响。 是的， 明年给人的感觉将是今年的十倍 。所以趁圣诞节多睡会儿觉吧，我自己也打算这么做。",
+              "source": "IT之家",
+              "group": "IT之家",
+              "link": "https://www.ithome.com/1/042/966.htm",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 3
+            },
+            {
+              "title": "研究证实有健康的胖子",
+              "lead": "长期以来，判断一个人是否肥胖，最常用的是身体质量指数（BMI），即体重除以身高的平方。这个指标方便直观，但无法区分多出来的是脂肪还是肌肉，也不能说明脂肪是否已损害身体健康。《柳叶刀-糖尿病与内分泌学》临床肥胖诊断标准委员会在 2025 年发表一项报告，提出一个新的肥胖诊断框架：先通过 BMI、腰围、腰高比等指标确认体脂是否过多，再评估脂肪是否造成器官功能损害，以此重新定义“临床肥胖”。",
+              "source": "Solidot",
+              "group": "Solidot",
+              "link": "https://www.solidot.org/story?sid=86181",
+              "category": "tech",
+              "categoryLabel": "科技"
+            }
+          ]
+        },
+        {
+          "key": "world",
+          "label": "国际",
+          "articles": [
+            {
+              "title": "外媒关注G20峰会：中国主张完善全球治理 多边合作承载各方期待",
+              "lead": "中新社北京12月16日电 二十国集团(G20)领导人第二十一次峰会12月14日至15日在美国迈阿密举行。多国媒体关注中国为应对全球性挑战提出的主张和方案，并聚焦G20在推动全球经济增长、完善全球治理、促进国际合作方面的作用。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749795.shtml",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "唐宁街调查英国大使特朗普简报如何外泄",
+              "lead": "《泰晤士报》详细披露了披露了英国驻美大使向首相贝安德提交的一份备忘录。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cqlym31n3n1ko/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dc7d/live/98d9c9f0-f8cd-11f1-9c22-6372077a69e0.jpg"
+            },
+            {
+              "title": "黄仁勋承认与其他外国女性有婚外情，再次引发质疑",
+              "lead": "知情人士透露，黄仁勋在国会闭门听证会上承认，曾与一名台湾女子以及至少另一名外国女子发生性关系。承认更多私情可能加剧关于黄仁勋的行为对国家安全构成风险的担忧。 Haiyun Jiang/The New York Times 英伟达首席执行官黄仁勋本月在参议院银行委员会作证。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/usa/20261216/nvidia-chief-affairs-testimony/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "习近平警告欧洲：缓解贸易紧张局势的方法是加强贸易",
+              "lead": "习近平在迈阿密与欧洲官员会晤，警告他们不要设法减少对中国商品的依赖。他淡化欧洲对对华贸易失衡的担忧，还提到自己支持欧盟的“战略自主”，即减少对美国的依赖。 Xie Huanchi/Xinhua, via Agence France-Presse — Getty Images 周日，中国国家主席习近平在迈阿密会见欧盟两位最高官员安东尼奥·科斯塔和乌尔苏拉·冯德莱恩。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/world/20261215/china-europe-g20-trade-tensions-tariffs/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "文化",
+          "articles": [
+            {
+              "title": "《广州风云》开播",
+              "lead": "《广州风云》一席逐利海报 图片来源：北青网 12月16日晚，古装商海传奇剧《广州风云》正式开播。剧集由中央电视台、北京爱奇艺科技有限公司、广东鱼子酱文化传播有限公司出品，广州市广播电视台、成都天府宽窄文化传播有限公司联合出品，将于CCTV-8每晚21:30两集连播，爱奇艺全网独播，VIP会员首日更新4集，12月17日起，VIP会员每日19:30更新2集。",
+              "source": "中新網文化",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cul/2026/12-16/10749773.shtml",
+              "category": "culture",
+              "categoryLabel": "文化"
+            },
+            {
+              "title": "在韩中国留学生深伪案二审维持原判：影像未传播，侵害就较轻？｜Whatsnew",
+              "lead": "据韩联社 报道 ，12月15日，韩国首尔北部地方法院对一名30岁的中国籍博士研究生涉嫌制作深度伪造（deepfake）性剥削影像案作出二审宣判，判处被告一年六个月有期徒刑。 这名在首尔一所知名院校的研究生被控违反韩国的《性暴力犯罪处罚等相关特例法》。自2025年11月起，他在约六个月内利用生成式人工智能，将七名女性面部照片合成到具有色情性质的照片和视频中，包括研究实验室同事在内，总共制作了1141份性剥削性质的深度伪造影像。",
+              "source": "端傳媒",
+              "group": "端傳媒",
+              "link": "https://theinitium.com/20261216-whatsnew-chinese-student-deepfake-colleague-south-korea-trial/",
+              "category": "culture",
+              "categoryLabel": "文化",
+              "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/AP24311256213876.jpg"
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "体育",
+          "articles": [
+            {
+              "title": "2026全国斯诺克台球锦标赛江西上饶启幕",
+              "lead": "中新网江西上饶12月16日电 (记者 姜涛)中国·江西·上饶“星牌·劲霸男装·利百文台呢”2026全国斯诺克台球锦标赛15日晚在上饶经开区体育馆启幕。作为国内最高级别的斯诺克赛事，本届锦标赛汇聚64位国内顶尖球员，正赛第一赛段脱颖而出的前两名将直接获得WPBSA新赛季职业资格。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-16/10749676.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            },
+            {
+              "title": "逐梦冰雪 青春飞扬——写在长春大冬会开幕倒计时30天之际",
+              "lead": "12月16日，长春2027第33届世界大学生冬季运动会(以下简称“长春大冬会”)迎来开幕倒计时30天。来自世界各地的运动员们即将在这里开启一段逐梦之旅。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-16/10749807.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            }
+          ]
+        },
+        {
+          "key": "society",
+          "label": "民生",
+          "articles": [
+            {
+              "title": "中国红十字会总会向甘肃地震灾区追加调拨救灾物资 派出救援队伍",
+              "lead": "中新网12月16日电 据中国红十字会微信公众号消息，根据甘肃会宁地震灾情和救援救助工作需求，12月16日，中国红十字会总会将应急响应级别提升至二级，根据国家防灾减灾救灾委员会统一部署，向受灾地区追加调拨折叠活动板房250套，组织中国红十字基金会追加调拨赈济家庭箱、应急灯、御寒衣物等生活物资1.33万件(套)和自热米饭4万盒，支持受灾地区安置点建设及生活保障工作，保障受灾群众温暖过冬。",
+              "source": "中新網社會",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/sh/2026/12-16/10749801.shtml",
+              "category": "society",
+              "categoryLabel": "民生"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "G20峰会的五大要点：特朗普习近平“形影相伴”",
+          "lead": "特朗普宣称美国是“无可争议的世界领导者”。峰会期间，他始终把习近平安排在自己身旁；普京虽未到场，却能感受到他的存在。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/usa/20261216/g20-summit-trump-takeaways/?utm_source=RSS"
+        },
+        {
+          "title": "特朗普警告古巴「可能有事发生」，美国会发动入侵吗？",
+          "lead": "美国总统特朗普宣布，古巴政权「即将」倒台。专家接受BBC国际部访问时表示，未来三周对哈瓦那来说将是「一个特别危险的时刻」。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "“趁圣诞多睡觉！”Anthropic联创：明年AI节奏是今年十倍，调百名工程师转做安全",
+          "lead": "Anthropic联合创始人Jack Clark近日接受英国天空新闻（Sky News）专访。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3788209"
+        },
+        {
+          "title": "黄仁勋将亮相CES 2027 复职后拟重返全球科技展会舞台",
+          "lead": "12月16日，据美国科技媒体The Information报道，知情人士透露， 英伟达CEO黄仁勋计划于明年1月以“特邀嘉宾”身份出席在美国",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "cnBeta",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1591064.htm"
+        },
+        {
+          "title": "【12.16 ETF综述】沪指7连阳，机器人7连涨！源杰大单落地，“光”应声爆发！",
+          "lead": "12月16日，隔夜美股尾盘跳水、海外风险回落，A股低开回升，沪指韧性7连阳。指数分化，成长领跑。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15454739.html"
+        },
+        {
+          "title": "好莱坞电影中被杀死次数最多的人艾尔·梁去世，享年 74 岁",
+          "lead": "美国演员、武术家和特技演员艾伯特·梁(Al Leong)于 12 月 10 日因中风并发症去世，享年 74 岁。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "Solidot",
+          "link": "https://www.solidot.org/story?sid=86180"
+        },
+        {
+          "title": "微软延长 Windows 经典版 Outlook 支持期限：至少持续至 2035 年",
+          "lead": "IT之家 12 月 16 日消息，微软宣布，将 Windows 经典版 Outlook（Classic Outlook）的支持期限从原定的",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "IT之家",
+          "link": "https://www.ithome.com/1/042/970.htm"
+        },
+        {
+          "title": "马斯克回应！Optimus被曝明年上岗清洁Cybercab 人形机器人应用场景再拓展",
+          "lead": "除了进厂打工和做家务，人形 机器人 还能有哪些应用场景？ 今日， 特斯拉 投资者兼财经自媒体创作者Dave Lee在社交平台X上爆料称",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "https://stock.eastmoney.com/news/11228,202612163956833662.html"
+        },
+        {
+          "title": "Agent 太闹腾，亚马逊云科技「用 AI 管 AI」立规矩了",
+          "lead": "最近升级 macOS 27.3 的用户，可能会被一个带有红色感叹号的权限弹窗吓一跳。 当 AI 应用申请「完全磁盘访问权限」时",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "愛范兒",
+          "link": "https://www.ifanr.com/1701064?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "title": "赤道上的「蝴蝶」：一场破纪录厄尔尼诺将如何改写我们未来一年的生活",
+          "lead": "2026 年 12 月 6 日，在二十四节气「大雪」的前一天，本该是冬季时节的上海迎来了超 30 ℃ 的高温",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261216-international-how-will-super-el-nino-define-2027/"
+        },
+        {
+          "title": "财报CT 发布 Python 零依赖 SDK 与远程免 Key MCP 服务：支持 5,580+ 家 A 股法定财报硬红线核查",
+          "lead": "财报CT（CaibaoCT）是一套面向 A 股上市公司公开财务报告的分析与核查工具。近日，财报CT 发布了 9.0.0 版本",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "開源中國",
+          "link": "https://www.oschina.net/news/504322"
+        },
+        {
+          "title": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等",
+          "lead": "Google 发布 Lyria 4 音乐模型，iPhone 国行上线地震预警通知等。 查看全文",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "少數派",
+          "link": "https://sspai.com/post/120800"
+        },
+        {
+          "title": "是杜牧王朝，我们没救了 (评论: 复仇者联盟5)",
+          "lead": "人间烟火 评论: 复仇者联盟5 评价: 还行",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17956363/"
+        },
+        {
+          "title": "巴菲特的遗产是如何分配的",
+          "lead": "根据巴菲特的遗嘱，他将大部分财富捐给了慈善事业，但也为家人、员工、他的桥牌搭档及一名CNBC主播留下了一笔可观的财产。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/business/20261216/warren-buffett-will-beneficiaries/?utm_source=RSS"
+        },
+        {
+          "title": "Anthropic：人类无法再跟上AI发展的时代已经来临",
+          "lead": "Anthropic共同创办人克拉克表示，人工智能界多名领军人物长期预言的所谓「奇点」，如今已开始出现。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/cm930zv221dyo/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "美联储三把手“鸽转鹰”：AI推动通胀持续上行，明年仍需进一步加息",
+          "lead": "美联储内部政策立场正在悄然收紧。纽约联储行长John Williams最新表示，潜在通胀趋势尚未朝理想方向发展，而经济反而持续走强",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3788185"
+        }
+      ],
+      "supplement": {
+        "title": "黎曼猜想证明后，数学的未来走向何方？",
+        "lead": "【编者按】什么是信息，什么是知识？在 AI 时代，两者有怎样的差别，又有哪些知识是仍然值得拥有的？前所未有的效率工具让学科进步提速，但变化日新月异，想要辨明当下的发展方向也变得更加困难。 端传媒推出 「未来怎么学」 系列，关心 AI 时代的学习问题。我们希望搭建信息桥梁，在不同代际间开展对话，给「未来怎么学」带来一些启发。这一次，来自卡耐基美隆大学和慕尼黑大学的两位顶尖数学家，与我们分享了他们的思考。",
+        "body": [
+          "【编者按】什么是信息，什么是知识？在 AI 时代，两者有怎样的差别，又有哪些知识是仍然值得拥有的？前所未有的效率工具让学科进步提速，但变化日新月异，想要辨明当下的发展方向也变得更加困难。端传媒推出 「未来怎么学」 系列，关心 AI 时代的学习问题。",
+          "我们希望搭建信息桥梁，在不同代际间开展对话，给「未来怎么学」带来一些启发。这一次，来自卡耐基美隆大学和慕尼黑大学的两位顶尖数学家，与我们分享了他们的思考。欢迎参与 我们的问卷 ，留下你的困惑，我们会将这些问题传递给相应领域的研究者，再让答案漂回到你的手中。AI 正在以日行千里的速度改写人类数学史。",
+          "11 月 20 日，Anthropic 研究员莱文特·阿尔珀格（Levent Alpöge） 宣布 ，他与大语言模型 Claude 合作证明了黎曼猜想。仅仅次日，这一证明的 lean 形式化验证就由 Lean 与 Mathlib 社群检验通过，意味着证明的逻辑链条无误。这是继 2026 年 9 月 8 日，OpenAI 发布纳维–斯托克斯 (Navier–Stokes) 存在性与光滑性问题的解法之后，AI 公司第二次向千禧年大奖难题发起冲击。这些极有可能为航天、通讯等领域带来突破性进展的、人类公认最困难的七个关键数学问题，答案呼之欲出。但是摆在人类数学家面前真正的难题，或许已经悄然改变。"
+        ],
+        "source": "端傳媒",
+        "group": "端傳媒",
+        "link": "https://theinitium.com/20261216-international-math-after-proof-of-the-riemann-hypothesis/",
+        "category": "culture",
+        "categoryLabel": "文化",
+        "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/GettyImages-1012582692-1.jpg"
+      },
+      "stats": {
+        "visible": 38,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 17,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "紐約時報×5",
+          "華爾街見聞×3",
+          "端傳媒×3",
+          "BBC×2",
+          "cnBeta×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 3,
+        "groupCap": 8
+      }
+    },
+    "en": {
+      "lang": "en",
+      "headline": {
+        "title": "China says Trump and Xi agreed to ‘co-operate’ on chips",
+        "lead": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal, Chinese state media says",
+        "body": [
+          "US president offered to export more semiconductors despite scrutiny over Nvidia scandal, Chinese state media says"
+        ],
+        "source": "Financial Times",
+        "group": "FT",
+        "link": "https://www.ft.com/content/4dde5305-3c91-4275-b672-f2de32cfc536?syn-25a6b1a6=1",
+        "category": "business",
+        "categoryLabel": "Business",
+        "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fad43054a-e689-4f36-906b-e0484f6993b5.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+        "consensus": 5
+      },
+      "secondary": {
+        "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+        "lead": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing The future of AI safety",
+        "source": "Guardian World",
+        "group": "Guardian",
+        "link": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+        "category": "world",
+        "categoryLabel": "World",
+        "image": "https://i.guim.co.uk/img/media/b66fe537ddf2dc842bded63d8b2bb4d56bd89c04/397_0_3729_2984/master/3729.jpg?width=140&quality=85&auto=format&fit=max&s=89fa4c2c7129a21adc72174e3ba0d670",
+        "consensus": 5
+      },
+      "sections": [
+        {
+          "key": "world",
+          "label": "World",
+          "articles": [
+            {
+              "title": "‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda",
+              "lead": "In a video that has since been deleted, the Australian prime minister used a cover of Sweet Disposition, the original version of which is soundtracking the anti-AI campaign No AI’s to Take Get our weekend culture and",
+              "source": "Guardian World",
+              "group": "Guardian",
+              "link": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://i.guim.co.uk/img/media/d386d7b30dd979061d64f8c3dbc1a456b62131cf/528_0_8171_6537/master/8171.jpg?width=140&quality=85&auto=format&fit=max&s=3c44449e201d4fb839d0c19a529735b0",
+              "consensus": 5
+            },
+            {
+              "title": "One Couple’s Fight for Same-Sex Marriage Recognition in Japan",
+              "lead": "A court in Japan, where same-sex marriages are not legal, ordered a city to register one from France. The case is part of a wider debate over marriage equality.",
+              "source": "NYT World",
+              "group": "紐約時報",
+              "link": "https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11xp-japan-marriage/11xp-japan-marriage-mediumSquareAt3X-v2.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Xi, Trump agree chip cooperation as AI risks hang over G20 summit",
+              "lead": "China and the United States agreed to cooperate in the chip sector “to achieve mutual benefit and win-win results”, Chinese state media reported after Presidents Xi Jinping and Donald Trump met for the fourth time this",
+              "source": "SCMP",
+              "group": "SCMP",
+              "link": "https://www.scmp.com/plus/news/china/diplomacy/article/3378323/xi-trump-agree-chip-cooperation-ai-risks-hang-over-g20-summit",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/a19e21b9-257e-4902-a081-b9205d2c3e3c_64121146.jpg?itok=3MTizZ82&v=1797413229",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "Business",
+          "articles": [
+            {
+              "title": "'December is our harvest' - the traders making hay at the busiest time of year",
+              "lead": "Rising household bills have put more pressure on the cost of living, so are shoppers in Northern Ireland spending less?",
+              "source": "BBC Business",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o?at_medium=RSS&at_campaign=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90f3/live/1712e590-f8a6-11f1-8663-919d455a81d5.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Far-right German regional premier moves to dismantle public broadcasters",
+              "lead": "AfD leader of Saxony-Anhalt accuses public service media of being ‘woke, anti-German and manipulative’",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/03b48fc7-873f-4b03-886c-a5555da04d9c?syn-25a6b1a6=1",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fdb423369-ab8f-4467-976a-18704133da8d.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+              "consensus": 5
+            },
+            {
+              "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+              "lead": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+              "category": "business",
+              "categoryLabel": "Business",
+              "consensus": 5
+            },
+            {
+              "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+              "lead": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.",
+              "source": "BBC Business",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d34d/live/0fdb5ba0-f88c-11f1-8c6e-a14b8e065084.jpg"
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "Technology",
+          "articles": [
+            {
+              "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+              "lead": "Wikipedia’s publisher is grappling with significantly higher hardware costs because of competing demand from data centers. It’s just the latest challenge for the Wikimedia Foundation as the organization has come under",
+              "source": "Ars Technica",
+              "group": "Ars Technica",
+              "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg",
+              "consensus": 5
+            },
+            {
+              "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+              "lead": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
+              "source": "TechCrunch",
+              "group": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 4
+            },
+            {
+              "title": "The New York Times reaches AI licensing deal with Google",
+              "lead": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday . Under the multiyear agreement, Google can train its AI models on the NYT 's articles",
+              "source": "The Verge",
+              "group": "The Verge",
+              "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 2
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "articles": [
+            {
+              "title": "Japan’s ‘Rikuryu’ Olympic figure-skating pairs champions announce marriage",
+              "lead": "Riku Miura and Ryuichi Kihara's popularity surged after their Olympic success, with their joint nickname chosen as Japan's buzzword of the year.",
+              "source": "Japan Times",
+              "group": "Japan Times",
+              "link": "https://www.japantimes.co.jp/sports/2026/12/16/rikuryu-marriage/",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/16/579489.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Algeria’s Olympic champion Imane Khelif wins first professional boxing bout",
+              "lead": "Imane Khelif defeats Elsa Hemat by technical knockout in the sixth and final two-minute round in Paris.",
+              "source": "Al Jazeera",
+              "group": "Al Jazeera",
+              "link": "https://www.aljazeera.com/sports/2026/12/16/algerias-olympic-champion-imane-khelif-wins-first-professional-boxing-bout?traffic_source=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "consensus": 5
+            },
+            {
+              "title": "Cherki's perfect response serves as reminder of magical talent",
+              "lead": "After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3add/live/243f5cc0-f8d9-11f1-8709-8773894d26e4.jpg",
+              "consensus": 2
+            },
+            {
+              "title": "Who am I? Plus today's other quizzes",
+              "lead": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/articles/cklyej4xvny9o?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "Culture",
+          "articles": [
+            {
+              "title": "HBO’s ‘Harry Potter’ Release Will Include American and British Sign Language Versions",
+              "lead": "The new “Harry Potter” series will be released with American and British Sign Language versions, HBO have confirmed. The first two episodes of “Harry Potter and the Philosopher’s Stone",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/tv/global/hbo-harry-potter-american-british-sign-language-1236976384/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/HarryPotter-DominicMcLaughin-wand.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Jamie Dornan Says Body Dysmorphia Has ‘Plagued Me’ for ‘My Whole Adult Life,’ but Now Realizes ‘It Doesn’t Matter’: ‘I’m Not Losing Out on Jobs for Being Too Skinny’ or ‘Too Fat’",
+              "lead": "Jamie Dornan recently admitted he’s struggled with body dysmorphia his “whole adult life,” despite the fact that audiences might best know the leading man for his roles as Christian Grey in the “Fifty Shades of Grey”",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/film/news/jamie-dornan-body-dysmorphia-losing-jobs-too-skinny-too-fat-1236976319/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2304768135.jpg",
+              "consensus": 4
+            }
+          ]
+        },
+        {
+          "key": "science",
+          "label": "Science",
+          "articles": [
+            {
+              "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
+              "lead": "NASA’s Roman Space Telescope has demonstrated an extraordinary ability to block more than 99.9999% of a star’s light, potentially revealing distant planets previously impossible to photograph.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars",
+              "lead": "NASA’s Roman Space Telescope has pierced the dusty veil of the Orion Nebula, revealing newborn stars, planet-forming disks, and spectacular stellar jets across an unprecedented high-resolution panorama.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "Scientists discover the brain’s secret weapon against cancer",
+              "lead": "Scientists have discovered that the brain may possess a natural defense against aggressive brain tumors. While previous research has shown that certain types of brain activity can fuel cancer growth",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm",
+              "category": "science",
+              "categoryLabel": "Science"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Investors hunt for bonds poised to benefit from 2027 rate cuts",
+          "lead": "Australian and Norwegian bonds rally as traders look for economies",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/0f3f155a-5055-476a-a3db-350149d33a6c?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+          "lead": "Co-founder Jack Clark says the so-called \"singularity\" - which has",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Trump Ends G20 Summit With Criticism of Zelensky and Dinner With Xi",
+          "lead": "President Trump blamed the Ukrainian president for the ongoing war",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "NYT World",
+          "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit"
+        },
+        {
+          "title": "New Israeli foreign minister promises to crack down on settler violence",
+          "lead": "Yair Lapid hopes to rebuild EU relations even as new government backs",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Guardian World",
+          "link": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame"
+        },
+        {
+          "title": "How China’s demographic shift complicates its latest education reforms",
+          "lead": "China last year unveiled a blueprint to lead in education by 2035.",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "SCMP",
+          "link": "https://www.scmp.com/opinion/china-opinion/article/3378054/how-chinas-demographic-shift-complicates-its-latest-education-reforms"
+        },
+        {
+          "title": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
+          "lead": "Argentina's Milei rejects AI regulation at G20, backs Trump's stance",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance?traffic_source=rss"
+        },
+        {
+          "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
+          "lead": "The Securities and Exchange Commission told WisdomTree it can proceed",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html"
+        },
+        {
+          "title": "Visitors from Asia prop up Japan’s tourist arrivals by 3% in November",
+          "lead": "The country saw big increases in visitors from South Korea",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2026/12/16/japan/foreign-visitors-november/"
+        },
+        {
+          "title": "Nvidia reportedly pauses AI chip shipments to China",
+          "lead": "Nvidia is pausing shipments of several AI chips to China",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+        },
+        {
+          "title": "Emily Blunt Told Christopher Nolan Not to ‘Straightjacket’ Her ‘Oppenheimer’ Performance; He Then Asked, ‘Is That the Kind of Thing You’d Say to Your Husband on Set?’",
+          "lead": "Earlier this month, Christopher Nolan made headlines after saying",
+          "category": "culture",
+          "categoryLabel": "Culture",
+          "source": "Variety",
+          "link": "https://variety.com/2026/film/news/emily-blunt-christopher-nolan-oppenheimer-director-shut-up-1236976250/"
+        },
+        {
+          "title": "Earth’s oldest crystals are rewriting our planet’s origin story",
+          "lead": "Ancient crystals from Western Australia have revealed compelling",
+          "category": "science",
+          "categoryLabel": "Science",
+          "source": "ScienceDaily",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261212075415.htm"
+        },
+        {
+          "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+          "lead": "Google's spree of AI model releases continues today with Lyria 4",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
+        },
+        {
+          "title": "AI is getting smarter — and better at hiding what it’s up to",
+          "lead": "Recent advancements in AI are making agents not only smarter",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
+        },
+        {
+          "title": "Xi and Takaichi’s 90-second chat is longest encounter in a year",
+          "lead": "A 90-second encounter on the G20 sidelines was the leaders’ longest",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/331546c7-c924-4aed-a231-062578d433e4?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+          "lead": "The first part of the exchange has taken place in Belarus on Tuesday",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
+          "lead": "There is a seven-in-10 chance that the S&P 500 ends the year in the",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html"
+        }
+      ],
+      "supplement": {
+        "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
+        "lead": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years.",
+        "body": [
+          "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years.",
+          "The enormous creature lived 415 million years ago, before trees had even evolved.",
+          "Fossil evidence suggests it may have moved between water and land. Its remarkable size challenges long-standing assumptions about what allowed prehistoric creatures to become giants."
+        ],
+        "source": "ScienceDaily",
+        "group": "ScienceDaily",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+        "category": "science",
+        "categoryLabel": "Science",
+        "consensus": 5
+      },
+      "stats": {
+        "visible": 38,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 18,
+        "maxGroupShare": 13,
+        "categories": 7,
+        "topGroups": [
+          "ScienceDaily×5",
+          "BBC×4",
+          "Variety×3",
+          "FT×2",
+          "Guardian×2",
+          "SCMP×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  },
+  "meta": {
+    "generatedAt": "2026-12-16T09:43:36.612Z",
+    "sources": {
+      "configured": 36,
+      "ok": 36,
+      "zhSources": 20,
+      "enSources": 16,
+      "failed": []
+    },
+    "funnels": {
+      "zh": {
+        "fetched": 799,
+        "lang": 455,
+        "fresh": 402,
+        "denoised": 402,
+        "deduped": 383
+      },
+      "en": {
+        "fetched": 799,
+        "lang": 344,
+        "fresh": 323,
+        "denoised": 320,
+        "deduped": 314
+      }
+    },
+    "layout": {
+      "zh": {
+        "visible": 38,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 17,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "紐約時報×5",
+          "華爾街見聞×3",
+          "端傳媒×3",
+          "BBC×2",
+          "cnBeta×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 3,
+        "groupCap": 8
+      },
+      "en": {
+        "visible": 38,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 18,
+        "maxGroupShare": 13,
+        "categories": 7,
+        "topGroups": [
+          "ScienceDaily×5",
+          "BBC×4",
+          "Variety×3",
+          "FT×2",
+          "Guardian×2",
+          "SCMP×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  }
+}

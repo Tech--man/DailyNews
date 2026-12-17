@@ -1,0 +1,911 @@
+{
+  "issue": 93,
+  "date": "2026-12-17",
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "lunar": {
+    "zh": "农历冬月初九 · 大雪",
+    "en": "9th day of the 11th lunar month · Major Snow"
+  },
+  "editions": {
+    "zh": {
+      "lang": "zh",
+      "headline": {
+        "title": "中央气象台发布低温蓝色预警 今起将迎新一轮雨雪冰冻天气",
+        "lead": "中央气象台今早(17日)继续发布低温蓝色预警：受连续雨雪和冷空气的共同影响，预计今天8时到20日8时，贵州中北部、重庆南部和东部、云南北部、广西北部、江西西北部、安徽西南部、河南南部、青海中东部、宁夏、陕西、内蒙古中西部、山西西北部等地的日平均气温较历史同期偏低5℃以上。",
+        "body": [
+          "中央气象台今早(17日)继续发布低温蓝色预警：受连续雨雪和冷空气的共同影响，预计今天8时到20日8时，贵州中北部、重庆南部和东部、云南北部、广西北部、江西西北部、安徽西南部、河南南部、青海中东部、宁夏、陕西、内蒙古中西部、山西西北部等地的日平均气温较历史同期偏低5℃以上。"
+        ],
+        "source": "中國新聞網",
+        "group": "中新社",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-17/10750130.shtml",
+        "category": "top",
+        "categoryLabel": "要闻"
+      },
+      "secondary": {
+        "title": "“没必要当炮灰”：中国AI企业为何不愿使用国产芯片",
+        "lead": "美国收紧限制让中国企业更难获得英伟达芯片。一些中国创业者表示，虽然国产芯片成本更低，但由于其在设计和制造能力上仍有较大差距，他们仍然不愿使用这些本土替代品。 Dongyan Xu",
+        "source": "紐約時報中文",
+        "group": "紐約時報",
+        "link": "https://cn.nytimes.com/business/20261217/china-nvidia-ai-chips/?utm_source=RSS",
+        "category": "world",
+        "categoryLabel": "国际"
+      },
+      "sections": [
+        {
+          "key": "top",
+          "label": "要闻",
+          "articles": [
+            {
+              "title": "中央网信办今年累计受理网络谣言类举报超77万件",
+              "lead": "昨天(16日)，全国网络辟谣沙龙在陕西西安举行。2026年以来，全国网络辟谣联动机制持续发力，中央网信办违法和不良信息举报中心通过组织“辟谣侠”线下走访，联动各省网信辟谣直报点、开设涉AI应用乱象举报专区等综合手段，在整治伪科普、涉灾谣言、AI造谣等领域取得阶段性成效。",
+              "source": "中國新聞網",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750127.shtml",
+              "category": "top",
+              "categoryLabel": "要闻"
+            },
+            {
+              "title": "北京对“习特会”高度评价，但现实情况更为复杂",
+              "lead": "中国官方在通报中赞扬中美找到了“正确相处之道”，称两位领导人达成了“重要共识”。但在这些积极的措辞背后，中美在芯片、关键矿产出口等问题上分歧仍在。 Kenny Holston/The New York Times 周二晚，中国国家主席习近平与特朗普总统在佛罗里达州多拉尔共进晚餐前。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/world/20261217/china-trump-xi-dinner-g20/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "G20峰会落幕：俄乌战争、黄仁勋、高市早苗对华表态与AI监管等六大看点",
+              "lead": "在特朗普位于迈阿密的高尔夫球度假村举行的为期两天G20峰会落幕，乌克兰战争与美中关系成为讨论焦点，而人工智能监管方面则进展有限。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cm5y1nvp0l9go/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg"
+            },
+            {
+              "title": "唐宁街调查英国大使特朗普简报如何外泄",
+              "lead": "《泰晤士报》详细披露了披露了英国驻美大使向首相贝安德提交的一份备忘录。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cqlym31n3n1ko/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dc7d/live/98d9c9f0-f8cd-11f1-9c22-6372077a69e0.jpg"
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "财经",
+          "articles": [
+            {
+              "title": "英国11月CPI同比涨幅3.6% 央行加息预期仍存",
+              "lead": "中新社伦敦12月16日电 (记者 欧阳开宇)英国国家统计局16日公布数据显示，英国11月消费者价格指数(CPI)同比涨幅持平于3.6%，未如市场预期小幅上行。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750072.shtml",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "创业板算力ETF鹏华(158057)标的指数涨超1.8%，英伟达被曝为甲骨文提供157亿美元设备融资",
+              "lead": "消息面上，英伟达向甲骨文提供价值157亿美元的融资协议，用于购买数据中心设备；此外英伟达给予亚马逊一整年的时间来支付芯片款项。",
+              "source": "界面新聞",
+              "group": "界面",
+              "link": "https://www.jiemian.com/article/15456821.html",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "算力融资打开局面？高盛创建新架构激活“黄仁勋5000亿授信”，Anthropic“融资”170亿美元成首单",
+              "lead": "AI龙头Anthropic正寻求通过大规模债务融资扩充算力储备，若交易达成，将成为英伟达今年宣布的5000亿美元合作框架落地的首笔交易。 据美东时间12月16日周三的媒体报道，Anthropic正与贷款方洽谈筹集约170亿美元债务融资，所得资金将用于购买英伟达芯片。 高盛、阿波罗全球管理公司（Apollo Global Management）和黑石正在参与安排这笔融资的谈判。",
+              "source": "華爾街見聞",
+              "group": "華爾街見聞",
+              "link": "https://wallstreetcn.com/articles/3788281",
+              "category": "business",
+              "categoryLabel": "财经"
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "科技",
+          "articles": [
+            {
+              "title": "美国卡芯片，中国控制稀土和机器人",
+              "lead": "中国出台出口管制措施，涵盖机器狗，以及太阳能、生物制药和电池领域的尖端技术。中美正在多个产业设置壁垒，将供应链武器化，使其他国家不得不应对日益复杂的局面。 Wang Zhao/Agence France-Presse — Getty Images 深圳一家工厂的工人正在检查机器人。利用机器人提高工厂生产线的效率是北京政策制定者关注的重点之一。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/business/20261216/us-china-trade-war-chips-robots/?utm_source=RSS",
+              "category": "tech",
+              "categoryLabel": "科技"
+            },
+            {
+              "title": "AI应用与算力共振，南方基金旗下创业板人工智能ETF南方(159382)跟踪标的指数昨日收涨3.10%",
+              "lead": "截至2026年12月16日收盘，创业板人工智能ETF南方(159382)换手33.18%，成交5.09亿元，跟踪标的指数创业板人工智能指数(970070.SZ) 收涨3.10%。",
+              "source": "界面新聞",
+              "group": "界面",
+              "link": "https://www.jiemian.com/article/15456588.html",
+              "category": "tech",
+              "categoryLabel": "科技"
+            },
+            {
+              "title": "Anna’s Archive疑似遭执法行动后关闭",
+              "lead": "全球最大的影子图书馆之一Anna’s Archive日前宣布停止运营。该项目的志愿者团队表示，他们已经失去对服务器和数据的访问权限，并认为这是一次执法行动所致。团队在剩余域名上发布的公告中确认，成员人身安全无虞，但项目已无法继续运作。“这很可能意味着Anna’s Archive的终结。”团队在声明中写道。 阅读全文",
+              "source": "cnBeta",
+              "group": "cnBeta",
+              "link": "https://www.cnbeta.com.tw/articles/tech/1591118.htm",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 2
+            }
+          ]
+        },
+        {
+          "key": "world",
+          "label": "国际",
+          "articles": [
+            {
+              "title": "以军承认“意外”击中联合国哨所致人员伤亡 古特雷斯发声",
+              "lead": "中新网12月17日电 综合外媒报道，当地时间16日，以色列军方发言人称，以军当天在叙利亚南部发射的一枚炮弹偏离预定目标，“误击”了联合国哨所，并对此表示遗憾，承诺将展开调查。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750075.shtml",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "BBC新收费每户每年150英镑，为何难以说服英国民众？",
+              "lead": "为何英国政府和BBC要说服公众接受改革后的电视牌照费制度，将面临重重挑战？",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/ckge3l31rl20o/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9ab2/live/35f727a0-f93c-11f1-a11e-7d1d67700488.jpg"
+            },
+            {
+              "title": "美国忽视了人工智能最重大的风险",
+              "lead": "政府应要求科技公司在推进人工智能研发之前先加强内部安全。这既切断了中国追赶美国的主要途径，又为探索治理AI的方法赢得了时间。 Aaron Fernandez",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/opinion/20261216/ai-technology-china/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "G20峰会的五大要点：特朗普习近平“形影相伴”",
+              "lead": "特朗普宣称美国是“无可争议的世界领导者”。峰会期间，他始终把习近平安排在自己身旁；普京虽未到场，却能感受到他的存在。人工智能领域没有出台新的监管措施。 Kenny Holston/The New York Times 周一，特朗普总统与二十国集团峰会与会者在他位于佛罗里达州多拉尔的度假村合影。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/usa/20261216/g20-summit-trump-takeaways/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "文化",
+          "articles": [
+            {
+              "title": "当基因治疗遭遇信任危机，中国罕见病患者何去何从？",
+              "lead": "2026年11月13日，距「仇子龙事件」曝光近四个月后，上海市调查处置工作组正式公布了调查结果。仇子龙与团队主要成员杨侃被开除，5年内禁止承担或参与科技计划项目、评奖评优等，并被记入科研诚信严重失信行为数据库。新华医院科研部主任余永国被免职并降级、限期5年相关资格，多名伦理及研究管理相关责任人受到党纪政务处分或职务调整，相关医院受到行政处罚与整改要求。 这起事件中，一位6岁罕见病患儿在2025年3月接受仇子龙团队的基因编辑治疗试验后去世。",
+              "source": "端傳媒",
+              "group": "端傳媒",
+              "link": "https://theinitium.com/20261217-mainland-gene-therapy-and-rare-diseases/",
+              "category": "culture",
+              "categoryLabel": "文化",
+              "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/GettyImages-2235808614.jpg"
+            },
+            {
+              "title": "上海戏剧学院原创融合音乐剧《我是我的颜色》开启校园公演",
+              "lead": "中新网上海12月16日电 (记者 许婧)上海戏剧学院原创融合音乐剧《我是我的颜色》15日晚间在该校红楼黑匣子剧场迎来首场校园版公演。该剧是上戏2026年度重点创排项目，由上戏与上海西岸大剧院联合孵化，入选西岸大剧院“FLY PLAN”孵化计划。",
+              "source": "中新網文化",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cul/2026/12-16/10749968.shtml",
+              "category": "culture",
+              "categoryLabel": "文化"
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "体育",
+          "articles": [
+            {
+              "title": "马术、高尔夫、现代五项等或被逐出奥运会 奥运项目改革未来已来",
+              "lead": "今天凌晨，国际奥委会(IOC)抛出一记重磅炸弹：2032年布里斯班奥运会首批设项名单公布，38个分项获得直接推荐，而9个现有奥运分项则遗憾落选，进入最后阶段的“保级评估”。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-16/10749959.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            },
+            {
+              "title": "国际足联维持2030年世界杯48支参赛队规模",
+              "lead": "当地时间16日，国际足联已决定维持由西班牙、葡萄牙和摩洛哥联合主办的2030年男足世界杯采用48支参赛队的规模方案。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-17/10750069.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            }
+          ]
+        },
+        {
+          "key": "society",
+          "label": "民生",
+          "articles": [
+            {
+              "title": "这届年轻人，为何爱上“手搓”",
+              "lead": "近日，《咬文嚼字》编辑部发布2026年十大流行语，“手搓”一词登上榜单。某网络社交平台还将其确定为年度关键词，相关内容总观看量超70亿次。",
+              "source": "中新網社會",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/sh/2026/12-17/10750083.shtml",
+              "category": "society",
+              "categoryLabel": "民生"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "你身体内住著其他人的细胞，它们如何影响你的健康？",
+          "lead": "我们很多人身体内藏著别人的细胞，可能来自妈妈、消失双胞胎甚至性伴侣的「嵌合细胞」正悄悄影响伤口愈合、免疫与自体免疫疾病。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/cm0ev02wly1wo/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "通信ETF天弘(158110)今日重磅上市！AI浪潮走高持续推升算力需求，通信产业迎高景气窗口",
+          "lead": "公告显示，天弘中证全指通信设备交易型开放式指数证券投资基金（场内简称：通信ETF天弘，基金代码",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15456806.html"
+        },
+        {
+          "title": "全球股市全年涨幅接近“归零”，投行点评：市场已开始担忧增长，而美联储仍在谈论通胀",
+          "lead": "受AI交易受挫及经济增长担忧冲击，全球股市正处于抹去2026年全年涨幅的边缘。从美国到亚洲和欧洲，金融市场均出现剧烈波动",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3788300"
+        },
+        {
+          "title": "黄仁勋承认与其他外国女性有婚外情，再次引发质疑",
+          "lead": "知情人士透露，黄仁勋在国会闭门听证会上承认，曾与一名台湾女子以及至少另一名外国女子发生性关系。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/usa/20261216/nvidia-chief-affairs-testimony/?utm_source=RSS"
+        },
+        {
+          "title": "SpaceX携手博通研发自研AI芯片 力图降低对英伟达依赖",
+          "lead": "据两位知情人士透露，埃隆·马斯克旗下的SpaceX正在与博通合作开发一款人工智能芯片，此举可能减少SpaceX对英伟达的依赖。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "cnBeta",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1591120.htm"
+        },
+        {
+          "title": "欧盟成员国同意启动自己的载人航天项目",
+          "lead": "欧盟成员国同意启动自己的载人航天项目。周二 ESA 召集的成员国部长级会议批准了一项 2.6 亿欧元的启动资金。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "Solidot",
+          "link": "https://www.solidot.org/story?sid=86187"
+        },
+        {
+          "title": "观测到约-3℃ 超导转变，我国科研团队实现氢基超导新突破",
+          "lead": "IT之家 12 月 17 日消息，今天（17 日）上午，据新华社报道，吉林大学物理学院刘广韬和黄晓丽两个科研团队在氢基超导研究领域取得进展",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "IT之家",
+          "link": "https://www.ithome.com/1/043/210.htm"
+        },
+        {
+          "title": "早报｜国行iPhone可接收地震预警/民航局回应充电宝新规/汽车新国标要求保留实体按键",
+          "lead": "苹果缩减 Vision Pro 销售，美国 99% 门店已无法线上下单自提 汽车新国标要求保留实体操纵件，换挡、雨刷",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "愛范兒",
+          "link": "https://www.ifanr.com/1702057?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "title": "《季候风》翻红，香港流行文化仍受困本土",
+          "lead": "这座城市不缺乏年轻的有活力的创作者，他们需要曝光来建立文化影响力，可是同时，他们需要文化影响力才能获得曝光。",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261217-opinion-hongkong-pop-culture/"
+        },
+        {
+          "title": "A股热点前瞻丨高层调研部署“三农”工作；机构称光芯片或成AI时代核心元件",
+          "lead": "①高层调研部署“三农”工作，粮食安全再加固； ②光芯片2031年需求或达49.5亿颗，AI驱动高速扩容；",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "https://finance.eastmoney.com/news/11874,202612173957436115.html"
+        },
+        {
+          "title": "[分享创造] [开源自荐] Meeting.rs：我认为视频会议隐私是一种基本人权，所以做了一个永久免费的视频会议工具",
+          "lead": "一直以来，我有一个想法： 隐私不应该是一种付费特权，视频会议也不应该例外。 我们每天都在使用视频会议工具，但很多服务都需要注册账号",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "V2EX",
+          "link": "https://www.v2ex.com/t/1265334#reply1"
+        },
+        {
+          "title": "财报CT 发布 Python 零依赖 SDK 与远程免 Key MCP 服务：支持 5,580+ 家 A 股法定财报硬红线核查",
+          "lead": "财报CT（CaibaoCT）是一套面向 A 股上市公司公开财务报告的分析与核查工具。近日，财报CT 发布了 9.0.0 版本",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "開源中國",
+          "link": "https://www.oschina.net/news/504322"
+        },
+        {
+          "title": "G20峰会后美中关系走向何方？学者：不要抱有过多幻想",
+          "lead": "美中元首在G20峰会期间展现友好姿态，但并未实现重大突破。分析指出，双方结构性分歧难解，关系前景仍充满不确定性。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/cr4gn1ye1y85o/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "科创人工智能ETF富国(589380)跟踪指数已处近1年估值低位",
+          "lead": "截至2026年12月17日09:40，科创人工智能ETF富国(589380)跟踪指数已处近1年估值低位。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15456795.html"
+        },
+        {
+          "title": "巴菲特的遗产是如何分配的",
+          "lead": "根据巴菲特的遗嘱，他将大部分财富捐给了慈善事业，但也为家人、员工、他的桥牌搭档及一名CNBC主播留下了一笔可观的财产。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/business/20261216/warren-buffett-will-beneficiaries/?utm_source=RSS"
+        },
+        {
+          "title": "在韩中国留学生深伪案二审维持原判：影像未传播，侵害就较轻？｜Whatsnew",
+          "lead": "据韩联社 报道 ，12月15日，韩国首尔北部地方法院对一名30岁的中国籍博士研究生涉嫌制作深度伪造（deepfake）性剥削影像案作出二审宣",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261216-whatsnew-chinese-student-deepfake-colleague-south-korea-trial/"
+        }
+      ],
+      "supplement": {
+        "title": "【华尔街日报】测评人试驾中国 SUV 当场落泪的背后：欧洲汽车工业的扎心现实",
+        "lead": "编按：《华尔街日报》是全球最具影响力的财经媒体之一，每日产出大量深度报导，涵盖国际政治、商业财经与科技趋势。在「WSJ守护精选」栏目中，端传媒编辑每周二、四从中挑选涉及中国、科技、中美关系等华文读者最关心议题的报导。 汽车测评人托马斯・迈赫扎克（Thomas Majchrzak）正驾驶一辆中国 SUV 驶过德国汽车重镇科隆，就在他对这辆车赞不绝口的时候，一股莫名的伤感涌上心头。",
+        "body": [
+          "编按：《华尔街日报》是全球最具影响力的财经媒体之一，每日产出大量深度报导，涵盖国际政治、商业财经与科技趋势。在「WSJ守护精选」栏目中，端传媒编辑每周二、四从中挑选涉及中国、科技、中美关系等华文读者最关心议题的报导。",
+          "汽车测评人托马斯・迈赫扎克（Thomas Majchrzak）正驾驶一辆中国 SUV 驶过德国汽车重镇科隆，就在他对这辆车赞不绝口的时候，一股莫名的伤感涌上心头。当时他正驾驶着一辆配置拉满的理想 L8 Livis 在德国高速公路上飞驰。",
+          "他说，这是他开过的最好的汽车之一。这时他意识到，自己距离一个 象征西方汽车制造商所处困境的地标已经不远了 。「你知道，我当时只是在想，这车太棒了，以后还会有更多更好的汽车问世，而德国工厂却要关门，工人也会失业，」迈赫扎克用纸巾拭去眼角的泪花后说。"
+        ],
+        "source": "端傳媒",
+        "group": "端傳媒",
+        "link": "https://theinitium.com/20261217-wsj-chinese-ev-rise-european-auto-industry-crisis/",
+        "category": "culture",
+        "categoryLabel": "文化",
+        "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/-------------2026-12-16-------10.08.01-1.jpg"
+      },
+      "stats": {
+        "visible": 38,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 16,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "紐約時報×5",
+          "端傳媒×4",
+          "BBC×3",
+          "界面×2",
+          "華爾街見聞×2"
+        ],
+        "headlineTier": "lead",
+        "headlineConsensus": 1,
+        "groupCap": 8
+      }
+    },
+    "en": {
+      "lang": "en",
+      "headline": {
+        "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
+        "lead": "US prosecutor Jeanine Pirro claims Trump and his related businesses were denied banking due to ‘lawful beliefs, lawful speech",
+        "body": [
+          "US prosecutor Jeanine Pirro claims Trump and his related businesses were denied banking due to ‘lawful beliefs, lawful speech,’ and ‘lawful associations’ Sign up for the Breaking News US email Also from the US supreme court today, justices have agreed to hear a bid by Donald Trump ’s administration to throw out an $83.3m jury verdict ⁠against him for defaming New York-based writer E Jean Carroll in 2019 when he denied her rape allegation and said she made up the claim to boost sales of her book.",
+          "The ⁠high court took up the ⁠justice department’s appeal of ​a lower court’s decision rejecting its attempt to substitute the US government in place of Trump as the defendant in the case.",
+          "Continue reading..."
+        ],
+        "source": "Guardian World",
+        "group": "Guardian",
+        "link": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
+        "category": "world",
+        "categoryLabel": "World",
+        "image": "https://i.guim.co.uk/img/media/6ee289839dfd3bda7df1b0b79caf47cee9fdf00a/711_0_5419_4334/master/5419.jpg?width=140&quality=85&auto=format&fit=max&s=7dca20b90666623014f52b101aa73ebb",
+        "consensus": 5
+      },
+      "secondary": {
+        "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+        "lead": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+        "source": "BBC Business",
+        "group": "BBC",
+        "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+        "category": "business",
+        "categoryLabel": "Business",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
+        "consensus": 5
+      },
+      "sections": [
+        {
+          "key": "world",
+          "label": "World",
+          "articles": [
+            {
+              "title": "Israel approves new settlement expansion in occupied West Bank",
+              "lead": "Eisenkot administration welcomes plan for construction of thousands of homes as council grants official status to three ‘outposts’ Israel has approved the construction of thousands of homes in the occupied West Bank and",
+              "source": "Guardian World",
+              "group": "Guardian",
+              "link": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://i.guim.co.uk/img/media/55d911f9e8f2de2d60cd7a84dcc83535d444aea3/731_181_6439_5152/master/6439.jpg?width=140&quality=85&auto=format&fit=max&s=9b5328ded7b535b1025f3d36555db619",
+              "consensus": 5
+            },
+            {
+              "title": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
+              "lead": "Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.",
+              "source": "NYT World",
+              "group": "紐約時報",
+              "link": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16israel-violence-kpjc/16israel-violence-kpjc-mediumSquareAt3X.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "🔴French court sets stage for ruling on Le Pen embezzlement appeal before presidential election",
+              "lead": "",
+              "source": "France24",
+              "group": "France24",
+              "link": "https://www.france24.com/en/france/20261216-le-pen-seeks-to-overturn-embezzlement-conviction-ahead-of-french-presidential-election",
+              "category": "world",
+              "categoryLabel": "World",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "Business",
+          "articles": [
+            {
+              "title": "Argentina cancels 2027 primary elections in boost to Milei",
+              "lead": "Congress suspends contest as free-market leader seeks to avoid market turmoil ahead of October’s presidential vote",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/e8ebf4a9-e296-4b8d-a351-bdad5a1823ec?syn-25a6b1a6=1",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fba674637-367f-4113-a500-b679888c4072.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+              "consensus": 5
+            },
+            {
+              "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+              "lead": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+              "source": "BBC Business",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+              "lead": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+              "category": "business",
+              "categoryLabel": "Business",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "Technology",
+          "articles": [
+            {
+              "title": "Google scraps plan to force schools to allow AI summaries to use search",
+              "lead": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC).",
+              "source": "The Verge",
+              "group": "The Verge",
+              "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            },
+            {
+              "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+              "lead": "On Wednesday, Google agreed to pay $1 billion to resolve Federal Trade Commission claims that it deceptively rolled out Gemini to users under the age of 13 and improperly collected children's data.",
+              "source": "Ars Technica",
+              "group": "Ars Technica",
+              "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg",
+              "consensus": 5
+            },
+            {
+              "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+              "lead": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+              "source": "TechCrunch",
+              "group": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "articles": [
+            {
+              "title": "Young Africans hired to play video games for Chinese players",
+              "lead": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
+              "source": "BBC News",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/516d/live/49613700-f94a-11f1-8195-9b194497d3ab.png"
+            },
+            {
+              "title": "Watford owner Pozzo in talks to sell Championship club",
+              "lead": "Watford owner Gino Pozzo is in advanced talks over a takeover that would see his family's 14-year ownership come to an end.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/988c/live/e9bff5f0-f969-11f1-a11e-7d1d67700488.png"
+            },
+            {
+              "title": "O'Neill cited by SFA over criticism of referee in Hearts defeat",
+              "lead": "Celtic manager Martin O'Neill faces a potential touchline ban after being cited by the Scottish FA for comments he made following his side's Scottish Premiership defeat at Hearts last month.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/articles/cq39g887xeedo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/736f/live/24c57a40-f969-11f1-aa4a-73337801dd7a.jpg"
+            },
+            {
+              "title": "Scheffler equals Woods record with fifth PGA Tour award",
+              "lead": "Scottie Scheffler is crowned the PGA Tour's player of the year, equalling Tiger Woods' record of five consecutive wins.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/golf/articles/c6jd7mmm78yxo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e066/live/e023a560-f96d-11f1-bfa6-13e94cc62d08.jpg"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "Culture",
+          "articles": [
+            {
+              "title": "Clark Gable Resurrected by AI to Star in Microdrama; Actor’s Son Defends the Choice: ‘A Great Way to Keep My Father’s Legacy Alive’",
+              "lead": "Clark Gable, the actor known as the “King of Hollywood” who died in 1960, will posthumously star in a new microdrama thanks to AI — a decision his son, John Clark Gable",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/film/news/clarke-gable-resurrected-ai-microdrama-son-defends-choice-1236977414/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/11/Clark-Gable-Gone-with-the-Wind.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Film Independent Will ‘Not Be Programming’ Screenings at LACMA’s New Steve Tisch Theater Amid Epstein Connection",
+              "lead": "Film Independent will not be programming the new Steve Tisch Theater at the Los Angeles Museum of Art “as previously planned,” the organization confirmed Wednesday.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/film/news/film-independent-lacma-steve-tisch-theater-epstein-1236977322/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2025/06/Screenshot-2025-06-29-at-12.47.04 PM.png",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "science",
+          "label": "Science",
+          "articles": [
+            {
+              "title": "Scientists make healthier bread using an ingredient we usually throw away",
+              "lead": "A research team led by Professor Zhou Weibiao from the Department of Food Science and Technology at the NUS Faculty of Science has shown that compounds extracted from red dragon fruit peel can be incorporated into bread",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261214013837.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
+              "lead": "NASA’s Roman Space Telescope has demonstrated an extraordinary ability to block more than 99.9999% of a star’s light, potentially revealing distant planets previously impossible to photograph.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
+              "lead": "Researchers have uncovered a hidden vulnerability in bacteria: the same molecular gateway they use to obtain nutrients also lets toxic compounds and antibiotics sneak inside.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
+              "category": "science",
+              "categoryLabel": "Science"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+          "lead": "Google also said schools would be allowed to use its search engine",
+          "category": "society",
+          "categoryLabel": "Society",
+          "source": "BBC Business",
+          "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal",
+          "lead": "Deal would be the first part of an agreement Jensen Huang inked with",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Former US marines pilot Daniel Duggan extradited from Australia to US",
+          "lead": "Duggan, accused by the US of illegally training Chinese military",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Guardian World",
+          "link": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb"
+        },
+        {
+          "title": "Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says",
+          "lead": "The Israeli military said it had inadvertently fired an artillery",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "NYT World",
+          "link": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html"
+        },
+        {
+          "title": "Google agrees to $1bn settlement over AI use in schools",
+          "lead": "US regulator hails deal as a victory for parental control over how",
+          "category": "society",
+          "categoryLabel": "Society",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss"
+        },
+        {
+          "title": "Google to pay US$1 billion, let schools opt out of AI mode in US settlement",
+          "lead": "Alphabet’s Google has agreed to pay US$1 billion and let parents and",
+          "category": "society",
+          "categoryLabel": "Society",
+          "source": "SCMP",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3378384/google-pay-us1-billion-let-schools-opt-out-ai-mode-us-settlement"
+        },
+        {
+          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+          "lead": "Sworn statements from former OpenAI and Anthropic researchers raise",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+        },
+        {
+          "title": "Thursday's big stock stories: What’s likely to move the market in the next trading session",
+          "lead": "A rebound in tech shares lifted the major averages on Wednesday",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/16/thursdays-big-stock-stories-whats-likely-to-move-the-market.html"
+        },
+        {
+          "title": "Google agrees to $1 billion children's privacy settlement over AI search",
+          "lead": "Google agreed to pay $1 billion and allow schools to disable",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "France24",
+          "link": "https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search"
+        },
+        {
+          "title": "Trump faces Epstein files dilemma as deadline looms",
+          "lead": "The Epstein Files Transparency Act II was passed overwhelmingly by",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2026/12/17/world/politics/trump-epstein-files-deadline/"
+        },
+        {
+          "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+          "lead": "Reviews site RTINGS recently uncovered references to its benchmarks",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/"
+        },
+        {
+          "title": "I tested several cases for the Switch 2 and these are the best",
+          "lead": "You might find it kind of sad to put your hard-earned Switch 2 into a",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/reviews/691319/best-switch-2-cases"
+        },
+        {
+          "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+          "lead": "Scientists have discovered that sophisticated stone tools in central",
+          "category": "science",
+          "categoryLabel": "Science",
+          "source": "ScienceDaily",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm"
+        },
+        {
+          "title": "Howard Stanton Ex, Former Movie Gaffer, Dies at 95",
+          "lead": "Howard Stanton Ex, a former gaffer and lighting director, died Nov.",
+          "category": "culture",
+          "categoryLabel": "Culture",
+          "source": "Variety",
+          "link": "https://variety.com/2026/film/news/howard-stanton-ex-dead-movie-gaffer-1236977200/"
+        },
+        {
+          "title": "Anthropic data centre partner pays steep borrowing cost on $5bn debt sale",
+          "lead": "AI lab to cover higher interest costs through extra payments over the",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/6fbf3c08-04f2-4a45-9553-7e4ffdb92c02?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+          "lead": "New Israeli PM orders investigation as Syrian government condemns",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Guardian World",
+          "link": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria"
+        }
+      ],
+      "supplement": {
+        "title": "‘Avengers: Doomsday’ Sinks to MCU’s Lowest Rotten Tomatoes Score Ever at 45% on Night Before First Showtimes",
+        "lead": "“Avengers: Doomsday” is already making history for the Marvel Cinematic Universe ahead of opening in theaters, albeit not in the way Marvel Studios was probably hoping.",
+        "body": [
+          "“Avengers: Doomsday” is already making history for the Marvel Cinematic Universe ahead of opening in theaters, albeit not in the way Marvel Studios was probably hoping.",
+          "The comic book tentpole’s Rotten Tomatoes score has sunk to a 45% on the eve of Thursday preview screenings, making “Doomsday” the MCU’s lowest-rated movie ever on the popular […]"
+        ],
+        "source": "Variety",
+        "group": "Variety",
+        "link": "https://variety.com/2026/film/news/avengers-doomsday-mcu-lowest-rotten-tomatoes-score-1236977243/",
+        "category": "culture",
+        "categoryLabel": "Culture",
+        "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD020-e1797462889485.jpg",
+        "consensus": 5
+      },
+      "stats": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 19,
+        "maxGroupShare": 16,
+        "categories": 7,
+        "topGroups": [
+          "BBC×6",
+          "Variety×4",
+          "ScienceDaily×4",
+          "Guardian×2",
+          "France24×2",
+          "The Verge×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  },
+  "meta": {
+    "generatedAt": "2026-12-17T02:06:41.450Z",
+    "sources": {
+      "configured": 36,
+      "ok": 35,
+      "zhSources": 20,
+      "enSources": 16,
+      "failed": [
+        {
+          "name": "豆瓣",
+          "reason": "HTTP 403"
+        }
+      ]
+    },
+    "funnels": {
+      "zh": {
+        "fetched": 780,
+        "lang": 435,
+        "fresh": 342,
+        "denoised": 342,
+        "deduped": 331
+      },
+      "en": {
+        "fetched": 780,
+        "lang": 345,
+        "fresh": 327,
+        "denoised": 325,
+        "deduped": 318
+      }
+    },
+    "layout": {
+      "zh": {
+        "visible": 38,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 16,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "紐約時報×5",
+          "端傳媒×4",
+          "BBC×3",
+          "界面×2",
+          "華爾街見聞×2"
+        ],
+        "headlineTier": "lead",
+        "headlineConsensus": 1,
+        "groupCap": 8
+      },
+      "en": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 19,
+        "maxGroupShare": 16,
+        "categories": 7,
+        "topGroups": [
+          "BBC×6",
+          "Variety×4",
+          "ScienceDaily×4",
+          "Guardian×2",
+          "France24×2",
+          "The Verge×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  }
+}

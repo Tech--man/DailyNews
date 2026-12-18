@@ -1,0 +1,915 @@
+{
+  "issue": 94,
+  "date": "2026-12-18",
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "lunar": {
+    "zh": "农历冬月初十 · 大雪",
+    "en": "10th day of the 11th lunar month · Major Snow"
+  },
+  "editions": {
+    "zh": {
+      "lang": "zh",
+      "headline": {
+        "title": "“十五五”噪声治理出新方案 全国夜间声环境达标率2030年要达90%",
+        "lead": "夜间施工、飙车炸街、邻里装修，这些噪声困扰着不少居民。生态环境部等部门近日印发《“十五五” 噪声污染防治行动计划》，明确一系列务实举措，持续改善声环境，让大家睡得更安稳。",
+        "body": [
+          "夜间施工、飙车炸街、邻里装修，这些噪声困扰着不少居民。",
+          "生态环境部等部门近日印发《“十五五” 噪声污染防治行动计划》，明确一系列务实举措，持续改善声环境，让大家睡得更安稳。"
+        ],
+        "source": "中國新聞網",
+        "group": "中新社",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-18/10750772.shtml",
+        "category": "top",
+        "categoryLabel": "要闻",
+        "consensus": 2
+      },
+      "secondary": {
+        "title": "芯片制造商逃避监管多年，英伟达会是例外吗？",
+        "lead": "两年前，英特尔等公司曾因疏于审计分销商、忽视可疑销售等问题被国会质询，但许多大型芯片制造商至今仍未在公司最高管理层设立合规官，也没有企业因这些疏漏而受罚。 Eric Lee for The New York Times 英伟达首席执行官黄仁勋，摄于去年。该公司的芯片正处于美中围绕人工智能主导权展开的地缘政治较量的中心。",
+        "source": "紐約時報中文",
+        "group": "紐約時報",
+        "link": "https://cn.nytimes.com/technology/20261218/chips-china-russia-nvidia/?utm_source=RSS",
+        "category": "world",
+        "categoryLabel": "国际"
+      },
+      "sections": [
+        {
+          "key": "top",
+          "label": "要闻",
+          "articles": [
+            {
+              "title": "俄外交部：日方须以实际行动重新审视对俄政策",
+              "lead": "中新社莫斯科12月17日电 俄罗斯外交部发言人扎哈罗娃17日就日本驻俄大使武藤显的相关言论回答媒体提问时表示，只有日方以具体行动证明其重新审视了当前对俄不友好政策，恢复两国全面政治对话与经济往来的道路才可能开启。",
+              "source": "中國新聞網",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750763.shtml",
+              "category": "top",
+              "categoryLabel": "要闻"
+            },
+            {
+              "title": "联邦检察官介入两起纽约地铁袭击案",
+              "lead": "梁杰财案发生后，要求向地铁增派警力、出台更严厉法律追究暴力行为者责任的呼声不断。特朗普政府希望介入这类案件，他本人曾表示只要联邦政府介入，地铁犯罪就会消失。 Jefferson Siegel for The New York Times 纽约市警察局长杰西卡·蒂施与联邦官员共同宣布，就该市地铁系统的袭击案对两名男子提起指控。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/usa/20261217/subway-attacks-tisch-indictment-fbi/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "黄仁勋国会承认与更多外籍人士有过性关系 包含一台湾女性",
+              "lead": "在上周一场美国国会机密听证会中，辉达黄仁勋坦承，发生婚外性关系的数量超出先前说法，涉及多国女性，包含一名台湾女性。该公司与晶片出口监管问题也再度受质疑。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cw0744k81vmgo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg"
+            },
+            {
+              "title": "BBC新收费每户每年150英镑，为何难以说服英国民众？",
+              "lead": "为何英国政府和BBC要说服公众接受改革后的电视牌照费制度，将面临重重挑战？",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/ckge3l31rl20o/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9ab2/live/35f727a0-f93c-11f1-a11e-7d1d67700488.jpg"
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "财经",
+          "articles": [
+            {
+              "title": "菲律宾央行连续第五次加息 基准利率升至5.75%",
+              "lead": "中新社马尼拉12月17日电(记者 周璟)菲律宾中央银行17日宣布，将基准利率上调25个基点至5.75%，这是该行连续第五次加息，旨在遏制通胀压力。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750606.shtml",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "科技早报 | 快手因“幽灵外卖”被罚4.17亿元；TikTok回应欧盟委员会罚款19.1亿欧元",
+              "lead": "安克创新回应产品“8国停售”；恋与深空回应泄密事件：绝不姑息；苹果Vision Pro在中国区难觅现货；中兴架构调整。",
+              "source": "界面新聞",
+              "group": "界面",
+              "link": "https://www.jiemian.com/article/15460196.html",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 2
+            },
+            {
+              "title": "股价大涨近12%！英伟达变身“AI算力房东”：自持服务器、按时收租，新模式破解客户融资困局",
+              "lead": "英伟达正加速推进商业模式转型， 计划跳过传统的硬件销售环节， 转向持有算力基础设施并与云服务商分享收入。 据彭博援引知情人士透露，英伟达已开始向云计算服务商推介新的合作模式：由英伟达自持数据中心服务器，以租赁方式提供给云厂商使用，并根据后者向终端客户收取的GPU每小时费率进行收入分成。英伟达寻求云厂商就使用其最新Vera Rubin 200芯片作出多年期承诺。 这并非英伟达第一次向客户伸出援手。",
+              "source": "華爾街見聞",
+              "group": "華爾街見聞",
+              "link": "https://wallstreetcn.com/articles/3788377",
+              "category": "business",
+              "categoryLabel": "财经"
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "科技",
+          "articles": [
+            {
+              "title": "中信建投：高价值API抬升收入密度，自研芯片改善算力回报",
+              "lead": "",
+              "source": "界面新聞",
+              "group": "界面",
+              "link": "https://www.jiemian.com/article/15460707.html",
+              "category": "tech",
+              "categoryLabel": "科技"
+            },
+            {
+              "title": "本地跑大模型提速 1.6 倍：谷歌联手英伟达、苹果、英特尔，打通全平台 AI 算力",
+              "lead": "IT之家 12 月 18 日消息，谷歌开发者博客昨日（12 月 17 日）发布博文，宣布携手英伟达、苹果、英特尔公司， 增强跨平台端侧推理运行时 LiteRT，从而让 Gemma 4 在电脑上跑得更快、更省电。 IT之家注：LiteRT 是 Google AI Edge 推出的跨平台端侧推理运行时，能让 AI 模型不必依赖云端，直接在手机、电脑等设备上运行。 LiteRT 与芯片厂商合作，新增了三个桌面加速后端。",
+              "source": "IT之家",
+              "group": "IT之家",
+              "link": "https://www.ithome.com/1/043/801.htm",
+              "category": "tech",
+              "categoryLabel": "科技"
+            },
+            {
+              "title": "阿里、腾讯、字节据称寻求缩减韩国存储芯片订单，AI算力需求变化冲击长期采购计划",
+              "lead": "中国AI巨头对存储芯片的采购策略出现转变。 据12月17日周四的The Information报道，阿里巴巴、字节跳动和腾讯正寻求缩减此前与三星电子、SK海力士签订的多年期存储芯片采购承诺，其中部分企业还要求韩国厂商降价。这一变化折射出中国科技企业对AI基础设施需求的重新评估，也给此前持续紧张的存储芯片供需格局带来新的变量。",
+              "source": "華爾街見聞",
+              "group": "華爾街見聞",
+              "link": "https://wallstreetcn.com/articles/3788370",
+              "category": "tech",
+              "categoryLabel": "科技"
+            }
+          ]
+        },
+        {
+          "key": "world",
+          "label": "国际",
+          "articles": [
+            {
+              "title": "欧盟对俄罗斯发起第22轮制裁",
+              "lead": "中新社布鲁塞尔12月17日电 (记者 德永健)欧盟17日对俄罗斯发起第22轮制裁，涉及能源、金融、贸易、体育、签证等多个领域，同时将针对俄罗斯的经济制裁延长至2029年12月末。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750730.shtml",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "因涉华提问威胁杀掉记者 新西兰市长将接受冲突解决培训",
+              "lead": "奥克兰市长韦恩·布朗（Wayne Brown）事发时向提问记者连番爆粗，并发出死亡威胁。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cw4gnn562v56o/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/179e/live/20762ba0-f9dd-11f1-84f5-b94b3c47d8c3.jpg"
+            },
+            {
+              "title": "“没必要当炮灰”：中国AI企业为何不愿使用国产芯片",
+              "lead": "美国收紧限制让中国企业更难获得芯片。一些中国创业者表示，虽然国产芯片成本更低，但由于在设计和制造能力上仍有差距，他们仍然不愿使用这些本土替代品。 Dongyan Xu",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/business/20261217/china-nvidia-ai-chips/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "中国模式威胁全球经济？习近平以自由贸易捍卫者自居",
+              "lead": "中国听取了西方对中国出口激增的怨言，但明确表示无意迎合其要求。面对中国模式导致全球经济失衡的指责，习近平将自己塑造为自由贸易捍卫者，督促批评者让市场来决定。 Kenny Holston/The New York Times 周二，中国国家主席习近平与特朗普总统在后者位于佛罗里达州的度假村出席二十国集团领导人峰会。习近平主张，他对中国经济发展的愿景与其他国家的计划可以“并行不悖”。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/business/20261217/china-trade-exports-g20/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "文化",
+          "articles": [
+            {
+              "title": "「国潮」游戏出海：武侠复兴，还是红线下的生意经？",
+              "lead": "《影之刃零》游戏宣传。网上图片 12月11日的TGA（The Game Awards，世界游戏奖）年度颁奖典礼上，全球玩家期待数年的《GTA6》（Grand Theft Auto VI，以下简称《GTA6》）毫无悬念地横扫8项大奖。意外的是，在聚光灯另一端，中国武侠有了一席之地：动作游戏《影之刃零》获得了最佳动作奖，另一款多平台发行的武侠开放世界动作游戏《燕云十六声》则获得最佳移动游戏奖。",
+              "source": "端傳媒",
+              "group": "端傳媒",
+              "link": "https://theinitium.com/20261218-mainland-game-industry-wu-xia-road-to-the-world/",
+              "category": "culture",
+              "categoryLabel": "文化",
+              "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/2026-12-11T014216Z_851654872_RC2D5PA4JZK1_RTRMADP_3_GAMING-AWARDS.JPG"
+            },
+            {
+              "title": "中央广播电视总台羊年春晚吉祥物发布",
+              "lead": "中新网北京12月17日电 (记者 高凯)17日，中央广播电视总台《2027年春节联欢晚会》发布吉祥物形象。“美绵绵”“祥绵绵”“善绵绵”三只吉羊携手亮相。",
+              "source": "中新網文化",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cul/2026/12-17/10750589.shtml",
+              "category": "culture",
+              "categoryLabel": "文化"
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "体育",
+          "articles": [
+            {
+              "title": "举重多哈奥运资格赛：李雯雯夺冠 中国举重队获11金17银7铜",
+              "lead": "中新社北京12月17日电 当地时间16日，国际举联洛杉矶奥运会多哈资格赛落下帷幕。在女子86公斤以上级比赛中，中国队三位选手包揽金银铜牌。其中，李雯雯以315公斤夺得总成绩冠军。本次赛事中国队共斩获11金17银7铜，位列奥运级别金牌榜、奖牌榜榜首。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-17/10750326.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            },
+            {
+              "title": "2030年世界杯名额分配方案确定 中国队“抢票”难度几何？",
+              "lead": "中新网北京12月17日电(刘梦青)当地时间16日，国际足联理事会在卡塔尔多哈举行会议，确认2030年世界杯决赛圈依旧维持48队参赛规模，46个直通席位分配与2026年世界杯保持一致。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-17/10750720.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            }
+          ]
+        },
+        {
+          "key": "society",
+          "label": "民生",
+          "articles": [
+            {
+              "title": "中央气象台发布暴雪和冰冻预警 今明两天鄂湘皖有强降雪",
+              "lead": "中新网12月18日电 据中央气象台网站消息，昨天(17日)，全国大部地区雨雪强度不大，降雪主要出现在甘肃、宁夏、陕西、东北地区东部及长江中下游沿江一带，安徽南部、湖北东部、湖南南部、江西、广东北部等地出现大雨，局地暴雨。",
+              "source": "中新網社會",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/sh/2026/12-18/10750778.shtml",
+              "category": "society",
+              "categoryLabel": "民生"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "各国如何为公共广播服务筹措经费？",
+          "lead": "公共广播机构透过电视、广播及数位平台，制作新闻、教育及娱乐节目。BBC Verify深入研究了其他国家如何为公共广播服务筹措经费。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/cq8e007z83d8o/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Anthropic推出跨应用语音输入功能Quick Write",
+          "lead": "当地时间12月17日，Anthropic宣布在Claude桌面应用中以测试版推出Quick Write（快捷书写）功能。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15460704.html"
+        },
+        {
+          "title": "欧洲央行官员考虑进一步加息，通胀回落慢于预期",
+          "lead": "欧洲央行内部对货币政策前景存在分歧——部分官员为进一步收紧政策保留空间，另一些人则倾向于暂停加息。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3788373"
+        },
+        {
+          "title": "纽约州总检察长对英伟达展开调查",
+          "lead": "自黄仁勋与黄乐的关系曝光以来，英伟达和特朗普政府一直深陷危机，纽约州总检察长詹姆斯的调查标志着这场危机进一步升级。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/usa/20261217/nvidia-investigation-jensen-huang-ai-attorney-general/?utm_source=RSS"
+        },
+        {
+          "title": "美国国务院疑遭网络攻击，下线部分系统并展开调查",
+          "lead": "IT之家 12 月 18 日消息，北京时间今天（18 日）凌晨，路透社披露的美国国务院内部备忘录内容显示，因疑似发生网络安全事件",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "IT之家",
+          "link": "https://www.ithome.com/1/043/802.htm"
+        },
+        {
+          "title": "TikTok回应欧盟罚款19.1亿欧元：该决定基于政治原因而非客观证据 将上诉",
+          "lead": "12月17日，澎湃新闻记者获悉，欧盟委员会决定对TikTok处以19.1亿欧元的罚款。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "https://stock.eastmoney.com/news/1416,202612183958550857.html"
+        },
+        {
+          "title": "早报｜全球手机产量同比降近两成/微信语音新增清晰度增强/GTA6创美国首发销售纪录",
+          "lead": "苹果收紧 Apple 账户换区限制，新增 90 天等待期 集邦咨询：三季度全球智能手机产量同比减少近两成 微信语音新增「声音清晰度增强」",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "愛范兒",
+          "link": "https://www.ifanr.com/1702325?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "title": "中国团队在高压下观测到 270 K 及以上的超导转变",
+          "lead": "吉林大学两个科研团队在氢基超导研究领域取得新进展，均在高压条件下观测到 270K(约-3℃)及以上的超导转变",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "Solidot",
+          "link": "https://www.solidot.org/story?sid=86198"
+        },
+        {
+          "title": "当基因治疗遭遇信任危机，中国罕见病患者何去何从？",
+          "lead": "2026年11月13日，距「仇子龙事件」曝光近四个月后，上海市调查处置工作组正式公布了调查结果。",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261217-mainland-gene-therapy-and-rare-diseases/"
+        },
+        {
+          "title": "[问与答] 发个吃的",
+          "lead": "好像 ai 识别不出",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "V2EX",
+          "link": "https://www.v2ex.com/t/1265594#reply1"
+        },
+        {
+          "title": "Replit 收购开源 AI 编程工具 Cline，斥资近亿美元买下 17 人团队",
+          "lead": "人均 650 万美元。这是 Replit 为 Cline 的 17 名工程师和研究员付出的“价格”。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "開源中國",
+          "link": "https://www.oschina.net/news/504370/cline-joining-replit"
+        },
+        {
+          "title": "【新聊斋：新笑话！】 (评论: 新聊斋)",
+          "lead": "九阙 评论: 新聊斋 评价: 较差",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17960171/"
+        },
+        {
+          "title": "Meta支付180亿美元和解金后 推出首波青少年保护措施",
+          "lead": "Meta与美国多数州达成180亿美元天价和解后，针对青少年用户推出许多新设定，包括「停止滑动」提醒与家长掌控动态顺序，并呼吁其他社交平台跟进。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/c5m2ll9xx4rlo/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "两市融资余额增加34亿元",
+          "lead": "截至12月17日，上交所融资余额报11560.41亿元，较前一交易日增加21.74亿元；",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15460760.html"
+        },
+        {
+          "title": "大摩测算：2028年，Anthropic 80%算力将用于训练，谷歌是最大助力",
+          "lead": "算力如何在训练与推理之间分配，是AI行业最关键却最不透明的数字。摩根士丹利最新研究首次系统拆解了谷歌",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3788391"
+        },
+        {
+          "title": "北京对“习特会”高度评价，但现实情况更为复杂",
+          "lead": "中国官方在通报中赞扬中美找到了“正确相处之道”，称两位领导人达成了“重要共识”。但在这些积极的措辞背后，中美在芯片",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/world/20261217/china-trump-xi-dinner-g20/?utm_source=RSS"
+        }
+      ],
+      "supplement": {
+        "title": "You can see everything，真的如此吗？",
+        "lead": "编注：2026年秋天最受热议的纪录片，大概非《一切如你所见》（You Can See Everything，台译《袒裎相见》）莫属。这部A24出品、片长近三小时的电影，由喜剧演员内森·费尔德Nathan Fielder与纪录片导演兰斯·奥本海姆Lance Oppenheim联合执导，记录了血液检测公司Theranos创始人伊莉莎白·荷姆斯Elizabeth Holmes于2023年入狱前的最后34天，以及她入狱之后的种种……",
+        "body": [
+          "编注：2026年秋天最受热议的纪录片，大概非《一切如你所见》（You Can See Everything，台译《袒裎相见》）莫属。这部A24出品、片长近三小时的电影，由喜剧演员内森·费尔德Nathan Fielder与纪录片导演兰斯·奥本海姆Lance Oppenheim联合执导，记录了血液检测公司Theranos创始人伊莉莎白·荷姆斯Elizabeth Holmes于2023年入狱前的最后34天，以及她入狱之后的种种…… 医学：可见性和明晰性的神话 在谈论今年大热影片《一切如你所见》之前，我们首先需要谈论Elizabeth Holmes（以下简称EH）制造的神话。几年前，在初次完整了解过EH的事迹后，我的第一感受是疑惑：为什么美国人那么执着于用一滴血——而非一管血——达到检验目的？EH在演讲中反复提到静脉取血给人的物理创伤和心理压力，并获得热烈反响。",
+          "一滴血和一管血有那么大区别吗？如果一管血能告诉我们更多，那不好吗？难道，美国人那么怕痛吗？当我把这个疑惑跟一位从生物学转行的医学社会学教授分享时，她说：「因为人们相信科学是简单（simple）的。",
+          "」一滴血就足够，就是这么简单。为什么要一管血？——宇宙的真理应当有人能辨别的简洁轮廓。我想，这也是EH整个创业故事（今天我们称为骗局）成功背后的神话。"
+        ],
+        "source": "端傳媒",
+        "group": "端傳媒",
+        "link": "https://theinitium.com/20261218-opinion-you-can-see-everything-elizabeth-holmes/",
+        "category": "culture",
+        "categoryLabel": "文化",
+        "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/2-7.jpg"
+      },
+      "stats": {
+        "visible": 38,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 16,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "紐約時報×4",
+          "華爾街見聞×4",
+          "BBC×3",
+          "端傳媒×3",
+          "界面×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 2,
+        "groupCap": 8
+      }
+    },
+    "en": {
+      "lang": "en",
+      "headline": {
+        "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+        "lead": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+        "body": [
+          "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
+        ],
+        "source": "BBC News",
+        "group": "BBC",
+        "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "categoryLabel": "Top News",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+        "consensus": 5
+      },
+      "secondary": {
+        "title": "Lutnick blames Bessent and other Trump officials over Nvidia scandal",
+        "lead": "US attorney-general casts doubt on commerce secretary’s claim that the suspected spy Alice Huang will soon be indicted",
+        "source": "Financial Times",
+        "group": "FT",
+        "link": "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1",
+        "category": "business",
+        "categoryLabel": "Business",
+        "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Faa04be8e-4652-48ff-acd7-444462da71df.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+        "consensus": 5
+      },
+      "sections": [
+        {
+          "key": "world",
+          "label": "World",
+          "articles": [
+            {
+              "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+              "lead": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan",
+              "source": "Guardian World",
+              "group": "Guardian",
+              "link": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://i.guim.co.uk/img/media/dab6e6b50126053aa674795b479e15264c9785e0/772_0_3658_2926/master/3658.jpg?width=140&quality=85&auto=format&fit=max&s=dca0e06f2d1a0d1edc1bcdcfb526539f",
+              "consensus": 5
+            },
+            {
+              "title": "ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials",
+              "lead": "The International Criminal Court’s first public charges in Venezuela accuse two men of overseeing torture, rape and persecution. Both remain in government roles.",
+              "source": "NYT World",
+              "group": "紐約時報",
+              "link": "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://static01.nyt.com/images/2024/06/27/multimedia/17int-venezuela-icc/17int-venezuela-icc-mediumSquareAt3X.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+              "lead": "In an onstage interview, the Canadian leader warned it was possible to see 'urban centres and others being shut off'.",
+              "source": "Al Jazeera",
+              "group": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
+              "category": "world",
+              "categoryLabel": "World",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "Business",
+          "articles": [
+            {
+              "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+              "lead": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+              "source": "BBC Business",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Congress overrides Trump’s Epstein bill veto",
+              "lead": "Republican-controlled House and Senate overwhelmingly back legislation to force the release of more files",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/0deb55ce-39e2-401a-a71e-8ff22cd3678c?syn-25a6b1a6=1",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fddf48ffd-444a-4e1f-acdf-f199aa467abc.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+              "consensus": 5
+            },
+            {
+              "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+              "lead": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+              "category": "business",
+              "categoryLabel": "Business",
+              "consensus": 5
+            },
+            {
+              "title": "What we know about Andy Burnham's 10-year plan",
+              "lead": "Further announcements are expected today as Andy Burnham unveils his \"10-year plan\".",
+              "source": "BBC Business",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/videos/c6rrggzlx9v9o?at_medium=RSS&at_campaign=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93f0/live/cfc2b910-f9e8-11f1-a427-219a16e113e9.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "Technology",
+          "articles": [
+            {
+              "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+              "lead": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+              "source": "TechCrunch",
+              "group": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            },
+            {
+              "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+              "lead": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies.",
+              "source": "The Verge",
+              "group": "The Verge",
+              "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            },
+            {
+              "title": "Celebrate the holidays with this nanoscale Christmas tree",
+              "lead": "Physicists got into the holiday spirit by creating a Christmas tree out of a single molecule composed of 39 carbon atoms. They have dubbed their structure \"Christmascene",
+              "source": "Ars Technica",
+              "group": "Ars Technica",
+              "link": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/nanotree-1152x648-1797519408.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "articles": [
+            {
+              "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+              "lead": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/72ad/live/7f70b710-fa5a-11f1-8842-a7f17367fb32.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Fake Field Hockey Players Had One Goal: Getting to Arizona",
+              "lead": "After men posing as a coach, umpire, trainer and player failed to answer a U.S. official’s questions about the rules of the game, the Pakistani authorities arrested six in a visa fraud scheme.",
+              "source": "NYT World",
+              "group": "紐約時報",
+              "link": "https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17pakistan-hockey-kjzf/17pakistan-hockey-kjzf-mediumSquareAt3X.jpg"
+            },
+            {
+              "title": "Better than Sven's start but ultras unhappy - meet Serie A's shock leaders",
+              "lead": "With fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05fd/live/8044ea30-f89d-11f1-bf9a-b5a2f62eb40e.jpg"
+            },
+            {
+              "title": "Olympic gold medallist Dixon dies aged 91",
+              "lead": "Winter Olympic gold medallist Robin Dixon, known as Lord Glentoran, dies aged 91.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/articles/c84gnnv3925lo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa05/live/44a65710-fa47-11f1-b462-6bbda1ac84cb.jpg"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "Culture",
+          "articles": [
+            {
+              "title": "‘Drag Race Philippines All Stars’ Edition to Premiere on WOW Presents Plus in 2027 (EXCLUSIVE)",
+              "lead": "Mabuhay! “Drag Race Philippines” is getting its first All Stars edition. The series will premiere on WOW Presents Plus in 2027 and is set to feature a cast of returning queens.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/artisans/news/drag-race-philippines-all-stars-edition-2027-1236978356/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/Philippines-All-Stars-logo-announcement-3x4-1-e1797541250556.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Oscar Predictions: ‘You Can See Everything,’ Christopher Nolan, John Malkovich and Julianne Moore Lead as Precursors Head Into Holiday Break",
+              "lead": "Variety Awards Circuit section is the home for all awards news and related content throughout the year, featuring the following: the official predictions for the upcoming Oscars, Emmys, Grammys and Tony Awards ceremonies",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/lists/2027-oscars-predictions/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/split-image-1000-13-1.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "science",
+          "label": "Science",
+          "articles": [
+            {
+              "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+              "lead": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "A clever physics trick could capture the sunlight that solar panels miss",
+              "lead": "Researchers have devised a promising way to turn graphene into a more effective light-harvesting material using magnetic fields and electrical voltages.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261212075343.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+          "lead": "The US commerce secretary said senators were citing \"fake news\" while",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
+          "lead": "Nicolás Maduro and wife Cilia Flores face Manhattan hearing on",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Guardian World",
+          "link": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court"
+        },
+        {
+          "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
+          "lead": "Prime Minister Andy Burnham unveiled a proposal to abolish the",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "NYT World",
+          "link": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html"
+        },
+        {
+          "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+          "lead": "Nike's second-quarter earnings and revenue misses come as the company",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html"
+        },
+        {
+          "title": "Trump backs hypothetical Vance-Rubio joint ticket for 2028 presidential election",
+          "lead": "US President Donald Trump on Thursday floated Vice President JD Vance",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "France24",
+          "link": "https://www.france24.com/en/americas/20261217-trump-backs-hypothetical-vance-rubio-joint-ticket-for-2028-presidential-election"
+        },
+        {
+          "title": "Lutnick shifts blame for chip control gaps in combative defense",
+          "lead": "Commerce Secretary Howard Lutnick's attempt to shift responsibility",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2026/12/18/world/politics/lutnick-chip-control-gaps/"
+        },
+        {
+          "title": "New climate fund approves first tranche of $84m for five countries",
+          "lead": "Funds for Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu meet",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss"
+        },
+        {
+          "title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
+          "lead": "Nvidia leads way higher after weeks of volatile trading on Wall Street",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+          "lead": "Exasperated lawmakers want more answers about Nvidia's role in",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
+        },
+        {
+          "title": "I’ve tested many Switch 2 controllers, and these are the best",
+          "lead": "If you choose to get an extra controller for your Nintendo Switch 2",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/tech/791574/best-switch-2-controllers"
+        },
+        {
+          "title": "Eddie Murphy Drama Series ‘The Chairman’ Ordered at Peacock; Guy Ritchie to Direct, John-Henry Butterworth & Georgia Lee Board as Showrunners",
+          "lead": "Peacock has officially greenlit the drama series “The Chairman”",
+          "category": "culture",
+          "categoryLabel": "Culture",
+          "source": "Variety",
+          "link": "https://variety.com/2026/tv/news/eddie-murphy-the-chairman-peacock-guy-ritchie-butterworth-1236978377/"
+        },
+        {
+          "title": "ESA member states approve 1% of funding required for human spaceflight program",
+          "lead": "Government leaders from the European Space Agency's 23 member states",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/"
+        },
+        {
+          "title": "Vitamin B3 offers unexpected hope for children with a deadly genetic disease",
+          "lead": "Researchers have discovered that high-dose vitamin B3 may help",
+          "category": "science",
+          "categoryLabel": "Science",
+          "source": "ScienceDaily",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261215075914.htm"
+        },
+        {
+          "title": "Friday's big stock stories: What’s likely to move the market in the next trading session",
+          "lead": "The Dow Industrials rose more than 1,000 points and the Nasdaq",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/17/fridays-big-stock-stories-whats-likely-to-move-the-market.html"
+        },
+        {
+          "title": "New York passes bill targeting Amazon delivery model",
+          "lead": "Legislation backed by mayor Zohran Mamdani will make it mandatory for",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/83cd8f09-9775-43af-9fce-d1703a22faf0?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
+          "lead": "The app lets book lovers track their reading across e-books",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/"
+        }
+      ],
+      "supplement": {
+        "title": "Is ‘Digger’ Back From the Dead? Five Oscar Shortlists Have Tom Cruise’s Box Office Bomb in the Best Picture Conversation",
+        "lead": "The obituaries for “Digger” ran before the movie even opened. The Academy’s craft branches have proved once again that they don’t care.",
+        "body": [
+          "The obituaries for “Digger” ran before the movie even opened.",
+          "The Academy’s craft branches have proved once again that they don’t care.",
+          "The shortlists for the 99th Academy Awards landed earlier this week in 12 categories, and Alejandro G. Iñárritu’s comedic satire starring Tom Cruise as an oil tycoon turned up on five: cinematography, makeup […]"
+        ],
+        "source": "Variety",
+        "group": "Variety",
+        "link": "https://variety.com/2026/film/awards/digger-oscars-best-picture-tom-cruise-inarritu-shortlists-1236978442/",
+        "category": "culture",
+        "categoryLabel": "Culture",
+        "image": "https://variety.com/wp-content/uploads/2026/12/digger-2.jpg",
+        "consensus": 5
+      },
+      "stats": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 18,
+        "maxGroupShare": 16,
+        "categories": 7,
+        "topGroups": [
+          "BBC×6",
+          "Variety×4",
+          "TechCrunch×3",
+          "ScienceDaily×3",
+          "FT×2",
+          "紐約時報×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  },
+  "meta": {
+    "generatedAt": "2026-12-18T01:17:36.836Z",
+    "sources": {
+      "configured": 36,
+      "ok": 35,
+      "zhSources": 20,
+      "enSources": 16,
+      "failed": [
+        {
+          "name": "cnBeta",
+          "reason": "The operation was aborted due to timeout"
+        }
+      ]
+    },
+    "funnels": {
+      "zh": {
+        "fetched": 773,
+        "lang": 430,
+        "fresh": 337,
+        "denoised": 336,
+        "deduped": 314
+      },
+      "en": {
+        "fetched": 773,
+        "lang": 343,
+        "fresh": 326,
+        "denoised": 323,
+        "deduped": 315
+      }
+    },
+    "layout": {
+      "zh": {
+        "visible": 38,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 16,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "紐約時報×4",
+          "華爾街見聞×4",
+          "BBC×3",
+          "端傳媒×3",
+          "界面×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 2,
+        "groupCap": 8
+      },
+      "en": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 18,
+        "maxGroupShare": 16,
+        "categories": 7,
+        "topGroups": [
+          "BBC×6",
+          "Variety×4",
+          "TechCrunch×3",
+          "ScienceDaily×3",
+          "FT×2",
+          "紐約時報×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  }
+}

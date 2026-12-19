@@ -1,0 +1,905 @@
+{
+  "issue": 95,
+  "date": "2026-12-19",
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "lunar": {
+    "zh": "农历冬月十一 · 大雪",
+    "en": "11th day of the 11th lunar month · Major Snow"
+  },
+  "editions": {
+    "zh": {
+      "lang": "zh",
+      "headline": {
+        "title": "菲律宾前副总统莎拉：尚未考虑2028年总统选举",
+        "lead": "中新社马尼拉12月19日电 (记者 周璟)菲律宾前副总统莎拉·杜特尔特18日表示，已接受参议院弹劾法庭的裁决，目前尚未考虑2028年总统选举，杜特尔特家族也尚未讨论届时的参选人选。",
+        "body": [
+          "中新社马尼拉12月19日电 (记者 周璟)菲律宾前副总统莎拉·杜特尔特18日表示，已接受参议院弹劾法庭的裁决，目前尚未考虑2028年总统选举，杜特尔特家族也尚未讨论届时的参选人选。"
+        ],
+        "source": "中國新聞網",
+        "group": "中新社",
+        "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751450.shtml",
+        "category": "world",
+        "categoryLabel": "国际"
+      },
+      "secondary": {
+        "title": "现场图集：梁杰财葬礼在纽约举行",
+        "lead": "大批民众前来悼念，纽约市长和纽约州长等官员出席。市长马姆达尼在葬礼上致悼词，他形容梁杰财是一名努力打拼的移民，他身上体现了无数移民追求美好生活的梦想。 Lexi Parra/The New York Times",
+        "source": "紐約時報中文",
+        "group": "紐約時報",
+        "link": "https://cn.nytimes.com/usa/20261219/jacky-liang-funeral-photos/?utm_source=RSS",
+        "category": "world",
+        "categoryLabel": "国际"
+      },
+      "sections": [
+        {
+          "key": "top",
+          "label": "要闻",
+          "articles": [
+            {
+              "title": "西藏政银联合发布“非遗振兴贷” 现场首次授信金额达1.2亿元",
+              "lead": "中新网拉萨12月19日电 (卢鑫)18日，西藏自治区文化和旅游厅与中国农业银行西藏自治区分行在拉萨联合举行“非遗振兴贷”发布仪式。发布会现场还举行了现场授信仪式，现场首次授信53笔，金额达1.2亿元(人民币，下同)。",
+              "source": "中國新聞網",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751467.shtml",
+              "category": "top",
+              "categoryLabel": "要闻"
+            },
+            {
+              "title": "乌总统称与美方讨论延长停火的可能性",
+              "lead": "当地时间12月18日，乌克兰总统泽连斯基与记者交流时表示，乌方已与美国总统特朗普以及美方谈判代表讨论了在三次停火安排之后继续延长停火的可能性。 俄罗斯和乌克兰近期就今年年底和明年年初的停火安排达成一致。俄罗斯国防部14日宣布，从12月24日至2027年1月8日，将在特别军事行动的整条交火线上停火3次，每次持续2天。（央视新闻）",
+              "source": "界面新聞",
+              "group": "界面",
+              "link": "https://www.jiemian.com/article/15465718.html",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "芯片制造商逃避监管多年，英伟达会是例外吗？",
+              "lead": "两年前，英特尔等公司曾因疏于审计分销商、忽视可疑销售等问题被国会质询，但许多大型芯片制造商至今仍未在公司最高管理层设立合规官，也没有企业因这些疏漏而受罚。 Eric Lee for The New York Times 英伟达首席执行官黄仁勋，摄于去年。该公司的芯片正处于美中围绕人工智能主导权展开的地缘政治较量的中心。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/technology/20261218/chips-china-russia-nvidia/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "美国两党罕见联手推翻爱泼斯坦案否决 对特朗普意味著什么？",
+              "lead": "美国国会罕见跨党派反击，近乎一致推翻特朗普（川普）否决，强制公开更多爱泼斯坦档案。商务部长卢特尼克也遭两党严加质询，凸显总统权威受不小挑战。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/ck9q8832wzpro/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg"
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "财经",
+          "articles": [
+            {
+              "title": "上交所发布央国企上市公司并购重组典型案例汇编",
+              "lead": "中新网上海12月18日电 (高志苗)上海证券交易所18日发布消息称，上交所近日系统梳理编写了沪市央国企上市公司近年来实施的15个代表性并购重组案例，涵盖股东注资、吸收合并、资产置换、分拆借壳、跨境并购等多种交易类型，涉及多个行业领域，多维度展现央国企上市公司并购重组的实施路径和实践经验。",
+              "source": "中新網財經",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cj/2026/12-18/10751375.shtml",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "OpenAI推出语音模型GPT‑Live‑1.2，支持全双工视频",
+              "lead": "当地时间12月18日，OpenAI正式推出语音模型GPT‑Live‑1.2，并原生支持全双工视频。借助GPT‑Live‑1.2，ChatGPT可以同时听、说、看，并保持用户在使用早期GPT‑Live模型时已熟悉的自然来回交流。GPT‑Live‑1.2现已成为ChatGPT中Plus、Pro、Business和Enterprise用户的默认语音模型，并在iOS和Android上提供实时视频与屏幕共享功能。",
+              "source": "界面新聞",
+              "group": "界面",
+              "link": "https://www.jiemian.com/article/15465678.html",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 3
+            },
+            {
+              "title": "美联储“三把手”威廉姆斯放话：AI烧钱推高通胀，还得继续加息！",
+              "lead": "美联储威廉姆斯表示， 为维持美国经济供需平衡，美联储可能不得不进一步提高利率。 12月18日纽约联储行长兼FOMC副主席、永久票委威廉姆斯（John Williams）在接受CNBC采访时明确表示， 鉴于需求表现更为强劲，货币政策需要适度收紧，以确保需求与供给保持平衡。 他强调， 尽管能源和关税因素的缓和有望在未来帮助通胀降温，但目前强劲的需求正在持续推高通胀，其中人工智能（AI）领域的投资热潮是主要驱动因素。",
+              "source": "華爾街見聞",
+              "group": "華爾街見聞",
+              "link": "https://wallstreetcn.com/articles/3788473",
+              "category": "business",
+              "categoryLabel": "财经"
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "科技",
+          "articles": [
+            {
+              "title": "OpenAI发布GPT-Live-1.2：支持全双工实时视频 新增普通话音色",
+              "lead": "12月19日，OpenAI当地时间12月18日正式发布新一代语音模型 GPT-Live-1.2 ，原 生支持全双工实时视频（即像真人视频通话一样，能够同时听、说、看），并为ChatGPT新增包括普通话在内的15种音色。 阅读全文",
+              "source": "cnBeta",
+              "group": "cnBeta",
+              "link": "https://www.cnbeta.com.tw/articles/tech/1591492.htm",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 3
+            },
+            {
+              "title": "谷歌 Pixel 11a 手机曝光：Tensor G6 芯片、满电续航 36 小时、6.3 英寸屏幕",
+              "lead": "IT之家 12 月 19 日消息，网友 u/Alphabet_pasta 昨日（12 月 18 日）在 Reddit 社区发帖， 分享了一张在澳大利亚线下门店拍摄的互动展示屏照片，意外显示了谷歌 Pixel 11a 手机的规格信息。 IT之家附上相关截图如下： 根据页面信息显示，Pixel 11a 将搭载谷歌 Tensor G6 芯片，配备 8GB 内存和 6.3 英寸 Actua 显示屏。",
+              "source": "IT之家",
+              "group": "IT之家",
+              "link": "https://www.ithome.com/1/044/355.htm",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 2
+            },
+            {
+              "title": "“机器人世界杯”长沙开赛 中外青年开发者在“算法”里过招",
+              "lead": "中新网长沙12月18日电 (冯军)用同一款机器人踢足球比赛，比拼的不是硬件，而是算法的“聪明”程度。2026 RCAP亚太机器人世界杯长沙国际邀请赛17日至20日在湖南大学举行，来自巴西、葡萄牙、马来西亚、泰国的4支国际青年队伍与8支中国高校队伍同场竞技。",
+              "source": "中新網社會",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/sh/2026/12-18/10751272.shtml",
+              "category": "tech",
+              "categoryLabel": "科技"
+            }
+          ]
+        },
+        {
+          "key": "world",
+          "label": "国际",
+          "articles": [
+            {
+              "title": "日本北海道突发7.2级地震",
+              "lead": "中新网12月18日电 据日本媒体18日报道，日本北海道发生7.2级地震。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-18/10751360.shtml",
+              "category": "world",
+              "categoryLabel": "国际",
+              "consensus": 2
+            },
+            {
+              "title": "中方对联合国刚果（金）维和部队停火监督核查安排表示遗憾",
+              "lead": "",
+              "source": "界面新聞",
+              "group": "界面",
+              "link": "https://www.jiemian.com/article/15465700.html",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "卢特尼克在国会接受“拷问”，为芯片被走私至中国辩解",
+              "lead": "卢特尼克表示，英伟达芯片被中国获取并非商务部过错，芯片行业监管迟缓也与他无关。他将责任推给财政部和司法部等部门，但其说法未能消除两党议员的质疑。 Haiyun Jiang/The New York Times “是这样，走私总是会发生的，”商务部长霍华德·卢特尼克周四在参议院银行委员会谈及流入中国的先进人工智能芯片时说。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/usa/20261218/lutnick-nvidia-testimony-congress/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "取缔上议院、权力下放与火车票价：英国十年计划都有哪些内容",
+              "lead": "英国首相公布十年计划：废上议院改民选参议院、限制儿童手机、大举兴建社会住宅、免费巴士与能源公有化，誓言让英国重拾方向。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/c862pp11g1dwo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5f40/live/d0b20c30-fa16-11f1-83aa-1be806eb3ef7.jpg"
+            },
+            {
+              "title": "美国人口成长率创有纪录以来最低 迁出移民首次超过迁入",
+              "lead": "美国人口普查局最新数据显示，白宫打压移民的12个月期间，美人口成长率创有纪录以来最低，出境人数首度超越入境。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cm1wrrx3138go/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4eb7/live/ddd8b700-fa49-11f1-b462-6bbda1ac84cb.jpg"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "文化",
+          "articles": [
+            {
+              "title": "没有力量，也没有智慧，至少还有勇气——在2026年重玩《时之笛》",
+              "lead": "编注： 2026年是《萨尔达传说》系列40周年。11月5日，任天堂在Switch 2上推出《萨尔达传说：时之笛》重制版。原作1998年在任天堂64上发售，至今仍是Metacritic上评分最高的游戏。重制版重做了画面和操作，迷宫和流程大体沿用原作。发售4天，全球销量就超过520万套。",
+              "source": "端傳媒",
+              "group": "端傳媒",
+              "link": "https://theinitium.com/20261219-culture-zelda-ocarina-of-time-remake/",
+              "category": "culture",
+              "categoryLabel": "文化",
+              "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/GettyImages-2299610990.jpg"
+            },
+            {
+              "title": "科技手段助湖北两件国家一级文物元青花四爱图梅瓶“认亲”",
+              "lead": "中新社武汉12月18日电 (记者 梁婷)分藏于湖北省博物馆、武汉博物馆的两件元青花四爱图梅瓶，是目前所知仅存的两件同题材元青花人物梅瓶，均为中国国家一级文物。湖北省博物馆18日正式公布，借助科技手段证实二者为元代末年景德镇同一窑厂或相邻窑厂产出的作品，如同瓷坛“亲兄弟”。",
+              "source": "中新網文化",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cul/2026/12-18/10751218.shtml",
+              "category": "culture",
+              "categoryLabel": "文化"
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "体育",
+          "articles": [
+            {
+              "title": "女子中巡锦标赛：陈恩慧夺首胜 任怡嘉获封年度积分王",
+              "lead": "中新网广东珠海12月18日电 2026女子中巡锦标赛18日在广东珠海落幕。马来西亚华裔球员陈恩慧决赛轮打出71杆，以三轮208杆、低于标准杆5杆，1杆优势夺得女子中巡首胜。大连17岁选手任怡嘉获季军，并以明显优势加冕赛季积分王。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-18/10751409.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            },
+            {
+              "title": "陕西榆林天泽女篮主场不敌浙江稠州银行 遭遇赛季首场失利",
+              "lead": "中新网陕西榆林12月18日电 (记者 张一辰)2026#8209;2027赛季中国女子篮球联赛(WCBA)常规赛B组第六轮赛事17日晚间打响，坐镇主场的陕西榆林天泽女篮以68比84负于浙江稠州银行女篮，球队新赛季三连胜被终结。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-18/10750957.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "梁杰财出殡前夕 纽约法官下令释放15岁女孩",
+          "lead": "该名女孩是梁杰财在纽约市地铁被殴打致死案件中被起诉的三名青少年之一。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "语音AI迈向全双工时代！OpenAI推出GPT-Live-1.2，ChatGPT支持实时视频对话、能说普通话",
+          "lead": "OpenAI进一步向实时多模态交互迈进。美东时间12月18日周五，OpenAI宣布推出新一代语音模型GPT-Live-1.2",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3788467"
+        },
+        {
+          "title": "零售商提前泄露Pixel 11a规格 新机将搭载Tensor G6芯片并提升续航",
+          "lead": "澳大利亚电子产品零售商JB Hi-Fi疑似提前泄露了Google下一款中端Pixel手机的详细信息。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "cnBeta",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1591472.htm"
+        },
+        {
+          "title": "台湾“造芯”奇迹背后：商业眼光与政府扶持的结合",
+          "lead": "作为台湾半导体产业的核心，新竹科学园区的崛起使台湾成为人工智能热潮不可或缺的推动力量。商业眼光与政府扶持共同促成了这一成就。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/business/20261201/taiwan-chips-industrial-policy/?utm_source=RSS"
+        },
+        {
+          "title": "首批主动ETF上市近一月，部分基金持仓结构变动快",
+          "lead": "",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15465744.html"
+        },
+        {
+          "title": "美国国家安全局警告 AI 威胁后，微软宣布将加速部署后量子加密技术",
+          "lead": "IT之家 12 月 19 日消息，当地时间 18 日，微软宣布，加快为旗下关键产品和服务 部署安全性更高的后量子加密技术 。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "IT之家",
+          "link": "https://www.ithome.com/1/044/372.htm"
+        },
+        {
+          "title": "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线",
+          "lead": "看完前两天关于 Gemini 的爆料，我总算有点明白，为什么最近半年 Gemini 的崛起速度如此惊人。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "愛范兒",
+          "link": "https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "title": "思科 CVSS 10.0 防火墙高危漏洞正被利用",
+          "lead": "思科披露了其 Secure Firewall Adaptive Security Appliance (ASA)软件和 Cisco",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "Solidot",
+          "link": "https://www.solidot.org/story?sid=86209"
+        },
+        {
+          "title": "绿地控股拉响退市警报：股票收盘价首次低于1元 存在终止上市风险 曾是A股市值最大地产企业 现已蒸发超95%",
+          "lead": "12月18日， 绿地控股 (600606.SH)公告称，公司股票于2026年12月18日收盘价为0.98元/股，首次低于1元/股。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "https://finance.eastmoney.com/news/1345,202612183959231782.html"
+        },
+        {
+          "title": "赴日打工的中国年轻人：不是怕吃苦，而是逃不掉｜端闻 Podcast",
+          "lead": "开箱《倒数日志》领取你的圣诞礼物吧！ 立即开箱： https://theinitium.com/2026-december-countdow",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261218-initium-audio-international-young-chinese-people-go-t-japan-to-work-under-titp/"
+        },
+        {
+          "title": "[程序员] JEPA 表征王的项目开源了 https://github.com/zju3dv/SADL",
+          "lead": "https://github.com/zju3dv/SADL",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "V2EX",
+          "link": "https://www.v2ex.com/t/1265850#reply0"
+        },
+        {
+          "title": "年度韩剧预定！！ (评论: 梦响年代)",
+          "lead": "云与月亮狼 评论: 梦响年代 评价: 力荐",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17962165/"
+        },
+        {
+          "title": "美国国会通过法案禁售中国汽车至2042年",
+          "lead": "美国国会通过法案，禁止中国汽车进口与销售至2042年，以保护本土车厂。法案送交给特朗普决定是否签署生效。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/cm2kllw0702eo/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "仅次于疫情时期！美国养老金年底前或购入630亿美元股票，但反弹或削弱买盘规模",
+          "lead": "随着年底临近，华尔街预计美国养老金将在月末、季末和年末叠加的再平衡窗口期购入约630亿美元的美国股票",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3788475"
+        },
+        {
+          "title": "梁杰财案15岁涉案女孩获准回家候审",
+          "lead": "这名女孩面临袭击未遂、威胁等指控。布鲁克林家事法庭法官周四将其释放，等待明年年初的下一次庭审。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/usa/20261218/jacky-liang-15-year-old-released-subway-attack/?utm_source=RSS"
+        },
+        {
+          "title": "秘鲁前总统比斯卡拉上诉被驳，维持14年刑期",
+          "lead": "当地时间12月18日，秘鲁第三上诉法院驳回前总统马丁·比斯卡拉辩护团队提出的上诉，维持此前对其作出的14年监禁判决。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15465725.html"
+        }
+      ],
+      "supplement": {
+        "title": "这一周，不漏读： 在韩中国学生Deepfake案",
+        "lead": "这一周，许多熟悉的书店和图书馆接连告别。香港独立书店乐文书店、猎人书店分别确定了最后营业日。互联网上，收藏了数百万本中文图书的影子图书馆「安娜的档案」也宣布可能永久关闭。无需担心没时间跟上新闻——每逢东亚时间周一、周五，定时开启端周报，我们带你快速掌握近期的新闻关键时刻。 每份周报当中，端传媒图片编辑为我们精选数张全球新闻摄影作品，捕捉未及纳入报导的事件瞬间。",
+        "body": [
+          "这一周，许多熟悉的书店和图书馆接连告别。香港独立书店乐文书店、猎人书店分别确定了最后营业日。",
+          "互联网上，收藏了数百万本中文图书的影子图书馆「安娜的档案」也宣布可能永久关闭。无需担心没时间跟上新闻——每逢东亚时间周一、周五，定时开启端周报，我们带你快速掌握近期的新闻关键时刻。每份周报当中，端传媒图片编辑为我们精选数张全球新闻摄影作品，捕捉未及纳入报导的事件瞬间。",
+          "今天的题图来自路透社摄影记者Adnan Abidi：2026年12月17日，印度新德里，一个冬日的雾晨，一名女孩坐在亚穆纳河（Yamuna River）岸边的船上，让人为她拍照。本周速递要点｜Whatsnew Summary ☁中国维权 11月中国维权：陕西男子开挖掘机砸政务中心；退休计生干部要求养老待遇"
+        ],
+        "source": "端傳媒",
+        "group": "端傳媒",
+        "link": "https://theinitium.com/20261218-weekly/",
+        "category": "culture",
+        "categoryLabel": "文化",
+        "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/RC2E9PAE1PI0-2.jpg"
+      },
+      "stats": {
+        "visible": 38,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 16,
+        "maxGroupShare": 21,
+        "categories": 6,
+        "topGroups": [
+          "中新社×8",
+          "紐約時報×3",
+          "界面×3",
+          "BBC×3",
+          "華爾街見聞×3",
+          "端傳媒×3"
+        ],
+        "headlineTier": "lead",
+        "headlineConsensus": 1,
+        "groupCap": 8
+      }
+    },
+    "en": {
+      "lang": "en",
+      "headline": {
+        "title": "A little boy's thank you letter takes this Indian film to Oscars",
+        "lead": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
+        "body": [
+          "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors."
+        ],
+        "source": "BBC News",
+        "group": "BBC",
+        "link": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "categoryLabel": "Top News",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e8e/live/6ab39f90-fab4-11f1-83aa-1be806eb3ef7.jpg",
+        "consensus": 5
+      },
+      "secondary": {
+        "title": "Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief",
+        "lead": "Murder of Brian Thompson has become a flashpoint for public anger over the US healthcare system",
+        "source": "Financial Times",
+        "group": "FT",
+        "link": "https://www.ft.com/content/d0759818-9e46-4a9e-9f31-a156aa89bf61?syn-25a6b1a6=1",
+        "category": "business",
+        "categoryLabel": "Business",
+        "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F02377104-a8d2-45f1-adfd-45c081cabe02.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+        "consensus": 5
+      },
+      "sections": [
+        {
+          "key": "world",
+          "label": "World",
+          "articles": [
+            {
+              "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
+              "lead": "Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’",
+              "source": "Guardian World",
+              "group": "Guardian",
+              "link": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://i.guim.co.uk/img/media/7f4521033b6c41ad7c41f64b9938c367b81c8f36/499_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=e671fe114779126af0c530a3a6c5879e",
+              "consensus": 5
+            },
+            {
+              "title": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
+              "lead": "A wildfire killed 138 people two years ago in Chile. Investigators discovered that those whose job was to fight fires had actually started it.",
+              "source": "NYT World",
+              "group": "紐約時報",
+              "link": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-chile-firefighters-promo/18int-chile-firefighters-mlck-mediumSquareAt3X.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "US government to extend Trump tariff refunds to small importers",
+              "lead": "Small importers previously excluded from the government's electronic tariff refund system will now be given access.",
+              "source": "Al Jazeera",
+              "group": "Al Jazeera",
+              "link": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
+              "category": "world",
+              "categoryLabel": "World",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "Business",
+          "articles": [
+            {
+              "title": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
+              "lead": "Fed chair has demonstrated he is prepared to fight inflation even if it rankles Wall Street and Donald Trump",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fd5a8cd62-29bf-4275-909a-d672131732a0.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+              "consensus": 5
+            },
+            {
+              "title": "Late Christmas shopping surge 'essential' says retail association",
+              "lead": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
+              "source": "BBC Business",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9501/live/449a53a0-fb0c-11f1-a65e-c357c97eeb8b.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Bank stocks get another upgrade after record losing streak makes them cheap",
+              "lead": "Oppenheimer upgraded Wells Fargo & Company and Citigroup to outperform, a new note from one of its analysts shows.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/18/bank-stocks-get-upgrade-after-record-losing-streak-makes-them-cheap.html",
+              "category": "business",
+              "categoryLabel": "Business",
+              "consensus": 5
+            },
+            {
+              "title": "Scott Bessent’s ‘stealth QE’ is going into overdrive",
+              "lead": "And it’s already causing some funding market stresses",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/9662c4a1-b4af-405f-b1e5-65d3471a57a7",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fa5cb03fc-5764-472c-b691-43c6716cbb26.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "Technology",
+          "articles": [
+            {
+              "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+              "lead": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
+              "source": "TechCrunch",
+              "group": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            },
+            {
+              "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+              "lead": "Anthropic wants help from scientists. On Thursday, the AI giant released an open catalog of hundreds of potential discoveries generated by Claude and its in-house biologists.",
+              "source": "Ars Technica",
+              "group": "Ars Technica",
+              "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
+              "lead": "Woot says the Fire TV Stick 4K Plus should arrive in time for Christmas. | Image: The Verge If your holiday plans include catching up on your favorite shows",
+              "source": "The Verge",
+              "group": "The Verge",
+              "link": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "articles": [
+            {
+              "title": "Middlesex & Cornish guilty of conduct breaches against female staff",
+              "lead": "Middlesex and former club chief executive Andrew Cornish are found guilty of ECB conduct breaches towards female staff.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/cricket/articles/c5y4j4d47dg9o?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3c08/live/cad4a640-fb08-11f1-a65e-c357c97eeb8b.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "NIFL concerned by possible 'protests and blockades' before Linfield v Cliftonville",
+              "lead": "The Northern Ireland Football League (NIFL) says it will do \"everything within in its power to protect public safety\" and ensure there is no disorder surrounding Saturday's Irish Premiership game between Linfield and",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/articles/c68949w3gvqdo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/35ef/live/e2033020-faf4-11f1-80c4-a99833a66197.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "NIFL 'concerned' by planned protest before Linfield v Cliftonville",
+              "lead": "The Northern Ireland Football League (NIFL) says it will do \"everything within in its power to protect public safety\" and ensure there is no disorder surrounding Saturday's Irish Premiership game between Linfield and",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/articles/c68949w3gvqdo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/35ef/live/e2033020-faf4-11f1-80c4-a99833a66197.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "Culture",
+          "articles": [
+            {
+              "title": "Music Industry Moves: Grammy P&E Wing to Honor Jimmy Jam & Terry Lewis; BMG Announces Publishing Leadership for Americas; Warner Unveils Unified Sync Team",
+              "lead": "Ahead of the 2027 Grammys, the Recording Academy Producers & Engineers Wing will salute the legendary songwriting-production duo Jimmy Jam & Terry Lewis at its annual Grammy Week Celebration, taking place Wednesday, Feb.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/music/news/grammy-pe-wing-to-honor-jimmy-jam-terry-lewis-1236979340/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2022/11/CJP19022.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Samuel L. Jackson Grills Marvel After Nick Fury Misses Out on ‘Avengers: Doomsday,’ ‘Endgame’ and More: ‘How the F— Did I Miss That?’",
+              "lead": "Samuel L. Jackson gave rise to the birth of the Avengers on the big screen when he made his Marvel debut as S.H.I.E.L.D. director Nick Fury in the credits scene of 2008’s “Iron Man",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/film/news/samuel-l-jackson-marvel-avengers-doomsday-endgame-missing-nick-fury-1236979425/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/MCDMARV_WD016.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "science",
+          "label": "Science",
+          "articles": [
+            {
+              "title": "Scientists reveal the hidden cost of losing weight too quickly",
+              "lead": "Losing weight too quickly could mean sacrificing more than just unwanted fat. Researchers discovered that protein accounted for more than twice the proportion of early weight loss in men following a severely",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "Scientists discover a hidden threat to the Arctic’s elusive narwhals",
+              "lead": "Warming Arctic waters could intensify competition for food between seals and narwhals as the marine ecosystem undergoes dramatic changes.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "AI could spot early signs of Alzheimer’s in under a minute",
+              "lead": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer’s disease simply by analyzing how people speak.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+              "category": "science",
+              "categoryLabel": "Science"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+          "lead": "Before the sentence, Brian Thompson's family offered tearful",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Luigi Mangione’s sentencing marks end of two-year saga that shocked America",
+          "lead": "Mangione was sentenced to 35 years in prison for killing the",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Guardian World",
+          "link": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson"
+        },
+        {
+          "title": "Cambridge university chancellor investigated over sexual misconduct allegations",
+          "lead": "Lord Chris Smith has been under investigation about an incident at",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/a1911d95-dba4-4042-a1d8-c72cb88084d8?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Mexican Journalist Gets Justice Against the Man Convicted of Ordering Her Torture",
+          "lead": "Lydia Cacho, who fought for her case for decades",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "NYT World",
+          "link": "https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html"
+        },
+        {
+          "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+          "lead": "Andreessen Horowitz's star AI investor Martin Casado says of all the",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+        },
+        {
+          "title": "Luigi Mangione sentenced to more than 35 years for killing US health insurance CEO",
+          "lead": "Luigi Mangione was sentenced to more than 35 years in federal ⁠prison",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "SCMP",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3378682/luigi-mangione-sentenced-more-35-years-killing-us-health-insurance-ceo"
+        },
+        {
+          "title": "Luigi Mangione sentenced to more than 35 years after health exec killing",
+          "lead": "The case has fuelled a broader debate over public anger towards the",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss"
+        },
+        {
+          "title": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
+          "lead": "A US court on Friday sentenced Luigi Mangione to 35 years of prison",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "France24",
+          "link": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing"
+        },
+        {
+          "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+          "lead": "The National Security Agency flagged AI discoveries as it urged",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
+        },
+        {
+          "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+          "lead": "Manufacturing and disposing of plastics pump carbon dioxide into the",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"
+        },
+        {
+          "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+          "lead": "Vampire Survivors developer Poncle's next title is Vampire Party",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle"
+        },
+        {
+          "title": "SAG-AFTRA’s Top Spokesperson to Step Aside in February",
+          "lead": "Pam Greenwalt, the head of communications and marketing at SAG-AFTRA",
+          "category": "culture",
+          "categoryLabel": "Culture",
+          "source": "Variety",
+          "link": "https://variety.com/2026/film/news/sag-aftra-pam-greenwalt-spokesperson-step-aside-1236979394/"
+        },
+        {
+          "title": "This australian frog has a hidden color-shifting superpower",
+          "lead": "An endangered Australian frog has been hiding a remarkable optical",
+          "category": "science",
+          "categoryLabel": "Science",
+          "source": "ScienceDaily",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm"
+        },
+        {
+          "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+          "lead": "Luigi Mangione was sentenced to more than 35 years in prison after",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
+          "lead": "Special forces operative made more than $400",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+          "lead": "Wall Street projects trillion-dollar revenues for Anthropic",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+        }
+      ],
+      "supplement": {
+        "title": "New BAFTA Game Awards Chair on ‘GTA 6’ Launch’s ‘Hugely Pivotal’ Impact on British Gaming Industry, Plans for Anniversary Show",
+        "lead": "The Game Awards may be over, but the video-game-industry awards season is just beginning. The BAFTA Game Awards unveiled its 2027 longlist Dec. 8, which included 12 nods for “Grand Theft Auto VI.",
+        "body": [
+          "The Game Awards may be over, but the video-game-industry awards season is just beginning.",
+          "The BAFTA Game Awards unveiled its 2027 longlist Dec. 8, which included 12 nods for “Grand Theft Auto VI.” Created by Rockstar Games North, the title won eight awards at The Game Awards in Los Angeles on Dec.",
+          "10. While published […]"
+        ],
+        "source": "Variety",
+        "group": "Variety",
+        "link": "https://variety.com/2026/gaming/news/bafta-game-awards-gta-6-british-gaming-charu-desodt-1236978788/",
+        "category": "culture",
+        "categoryLabel": "Culture",
+        "image": "https://variety.com/wp-content/uploads/2026/11/GTA-6-3.jpg",
+        "consensus": 5
+      },
+      "stats": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 18,
+        "maxGroupShare": 14,
+        "categories": 7,
+        "topGroups": [
+          "BBC×5",
+          "Variety×4",
+          "ScienceDaily×4",
+          "FT×3",
+          "TechCrunch×3",
+          "Al Jazeera×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  },
+  "meta": {
+    "generatedAt": "2026-12-19T01:03:55.953Z",
+    "sources": {
+      "configured": 36,
+      "ok": 36,
+      "zhSources": 20,
+      "enSources": 16,
+      "failed": []
+    },
+    "funnels": {
+      "zh": {
+        "fetched": 795,
+        "lang": 455,
+        "fresh": 354,
+        "denoised": 353,
+        "deduped": 336
+      },
+      "en": {
+        "fetched": 795,
+        "lang": 340,
+        "fresh": 324,
+        "denoised": 322,
+        "deduped": 318
+      }
+    },
+    "layout": {
+      "zh": {
+        "visible": 38,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 16,
+        "maxGroupShare": 21,
+        "categories": 6,
+        "topGroups": [
+          "中新社×8",
+          "紐約時報×3",
+          "界面×3",
+          "BBC×3",
+          "華爾街見聞×3",
+          "端傳媒×3"
+        ],
+        "headlineTier": "lead",
+        "headlineConsensus": 1,
+        "groupCap": 8
+      },
+      "en": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 18,
+        "maxGroupShare": 14,
+        "categories": 7,
+        "topGroups": [
+          "BBC×5",
+          "Variety×4",
+          "ScienceDaily×4",
+          "FT×3",
+          "TechCrunch×3",
+          "Al Jazeera×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  }
+}

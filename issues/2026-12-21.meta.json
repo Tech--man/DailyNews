@@ -1,0 +1,75 @@
+{
+  "generatedAt": "2026-12-21T00:58:46.330Z",
+  "sources": {
+    "configured": 36,
+    "ok": 34,
+    "zhSources": 20,
+    "enSources": 16,
+    "failed": [
+      {
+        "name": "界面新聞",
+        "reason": "fetch failed"
+      },
+      {
+        "name": "紐約時報中文",
+        "reason": "The operation was aborted due to timeout"
+      }
+    ]
+  },
+  "funnels": {
+    "zh": {
+      "fetched": 746,
+      "lang": 405,
+      "fresh": 301,
+      "denoised": 301,
+      "deduped": 281
+    },
+    "en": {
+      "fetched": 746,
+      "lang": 341,
+      "fresh": 251,
+      "denoised": 248,
+      "deduped": 244
+    }
+  },
+  "layout": {
+    "zh": {
+      "visible": 38,
+      "sections": 6,
+      "briefs": 16,
+      "groups": 12,
+      "maxGroupShare": 21,
+      "categories": 6,
+      "topGroups": [
+        "中新社×8",
+        "BBC×5",
+        "東方財富×4",
+        "華爾街見聞×4",
+        "端傳媒×4",
+        "cnBeta×3"
+      ],
+      "headlineTier": "lead",
+      "headlineConsensus": 1,
+      "groupCap": 8
+    },
+    "en": {
+      "visible": 35,
+      "sections": 6,
+      "briefs": 16,
+      "groups": 17,
+      "maxGroupShare": 14,
+      "categories": 7,
+      "topGroups": [
+        "BBC×5",
+        "Variety×4",
+        "SCMP×3",
+        "CNBC×3",
+        "FT×2",
+        "Guardian×2"
+      ],
+      "headlineTier": "consensus+lead",
+      "headlineConsensus": 5,
+      "groupCap": 7
+    }
+  }
+}

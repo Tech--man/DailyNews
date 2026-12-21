@@ -1,0 +1,896 @@
+{
+  "issue": 97,
+  "date": "2026-12-21",
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "lunar": {
+    "zh": "农历冬月十三 · 大雪",
+    "en": "13th day of the 11th lunar month · Major Snow"
+  },
+  "editions": {
+    "zh": {
+      "lang": "zh",
+      "headline": {
+        "title": "中央气象台：全国大部地区气温继续偏低",
+        "lead": "中新网12月21日电 据中央气象台网站21日消息，预计未来三天，我国大部地区气温偏低，23日起新一股冷空气影响我国，关注对能源供应、人体健康、农林牧业生产等的影响。新疆北部有较强降雪，关注对交通出行、农牧业等影响。",
+        "body": [
+          "中新网12月21日电 据中央气象台网站21日消息，预计未来三天，我国大部地区气温偏低，23日起新一股冷空气影响我国，关注对能源供应、人体健康、农林牧业生产等的影响。",
+          "新疆北部有较强降雪，关注对交通出行、农牧业等影响。"
+        ],
+        "source": "中國新聞網",
+        "group": "中新社",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-21/10752157.shtml",
+        "category": "top",
+        "categoryLabel": "要闻"
+      },
+      "secondary": {
+        "title": "OpenAI 叫停实验性 AI：智能体开始追求自身目标",
+        "lead": "OpenAI 表示，在发现智能体开始追求自身目标后，公司关停了一款实验性人工智能模型。该公司在解释此事的网络帖子中表示：“一名员工对智能体团队的配置出现失误，绕过了我们的一些安全措施。”该公司称，该事件显然并未对公司外部造成影响。 阅读全文",
+        "source": "cnBeta",
+        "group": "cnBeta",
+        "link": "https://www.cnbeta.com.tw/articles/tech/1591716.htm",
+        "category": "tech",
+        "categoryLabel": "科技",
+        "consensus": 2
+      },
+      "sections": [
+        {
+          "key": "top",
+          "label": "要闻",
+          "articles": [
+            {
+              "title": "守护群众“看病钱” 整治医保基金管理领域多发问题",
+              "lead": "医疗保障关系民生福祉，医保基金更是群众的“看病钱”“救命钱”。在群众身边不正之风和腐败问题集中整治过程中，医保基金管理领域存在的突出问题是各级纪检监察机关查处的重点之一。",
+              "source": "中國新聞網",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gn/2026/12-21/10752154.shtml",
+              "category": "top",
+              "categoryLabel": "要闻"
+            },
+            {
+              "title": "我让AI替我打电话，发现了什么？",
+              "lead": "数以百万计的AI机械人正在代替人类打电话，但背后潜藏风险。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/c6m223ykzmn7o/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg"
+            },
+            {
+              "title": "中财办：加强宏观政策与改革举措协同配合",
+              "lead": "12月20日，中央财经委员会办公室分管日常工作的副主任、中央农村工作领导小组办公室主任韩文秀在第18届中国经济年会（2026—2027）上表示， 2026年是“十五五”开局之年 ，我国经济稳健前行，动能向新、结构向优态势更趋明显，彰显强大韧性和活力。主要经济指标保持在合理区间。经济增长速度位居主要经济体前列，国内生产总值的规模和人均水平将迈上新台阶、实现新突破。",
+              "source": "東方財富",
+              "group": "東方財富",
+              "link": "https://finance.eastmoney.com/news/1352,202612213959934451.html",
+              "category": "top",
+              "categoryLabel": "要闻"
+            },
+            {
+              "title": "美国扩大出口管制清单 台湾实体罕见入列",
+              "lead": "美国商务部周五（12月18日）宣布，在其出口管制清单上新增47个企业及个人，多个台湾实体罕见入列。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/c6pw4wwpz2e1o/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/046a/live/2af60190-fc4e-11f1-a6aa-3337ec24d3a5.jpg"
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "财经",
+          "articles": [
+            {
+              "title": "普惠养老，账单晒在阳光下",
+              "lead": "普惠养老，账单晒在阳光下",
+              "source": "中新網財經",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cj/2026/12-21/10752143.shtml",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "“要么收入增长，要么出售算力”！OpenAI贷款方要求收紧融资条件",
+              "lead": "随着市场对OpenAI偿债能力的担忧日益加剧，贷款机构正在提高融资门槛，该公司为算力投资进行融资变得更加困难。 12月20日，据英国《金融时报》报道，知情人士透露，OpenAI在寻求以芯片作为抵押获得融资时，面临贷款机构提出的更高要求，包括缩短贷款融资合同期限——在近期谈判中， 贷款机构要求将合同期限从通常的5年缩短至最短3年 。",
+              "source": "華爾街見聞",
+              "group": "華爾街見聞",
+              "link": "https://wallstreetcn.com/articles/3788540",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "美参议院通过芯片出口管制法案 众院拟周一表决",
+              "lead": "12月21日，财闻海外资讯援引路透社报道，美国参议院周日凌晨通过芯片出口管制法案。该法案将赋予国会对先进芯片出口的管控权，对企业追踪芯片流向提出新要求，以打击走私活动，并要求美国盟友进一步限制销售芯片制造设备，包括 阿斯麦 （ASML.US） 的浸没式深紫外 光刻机 。该法案预计周一将提交众议院审议。",
+              "source": "東方財富",
+              "group": "東方財富",
+              "link": "https://finance.eastmoney.com/news/1344,202612213959979829.html",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 2
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "科技",
+          "articles": [
+            {
+              "title": "美国参议院一致通过新一轮芯片出口管制法案",
+              "lead": "在英伟达首席执行官黄仁勋的丑闻使中国获取先进人工智能芯片的问题再度受到关注之际，美国参议院12月20日一致通过了新增的出口管制措施。 阅读全文",
+              "source": "cnBeta",
+              "group": "cnBeta",
+              "link": "https://www.cnbeta.com.tw/articles/tech/1591710.htm",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 2
+            },
+            {
+              "title": "早报｜Claude将拦截大模型预训练研究/OpenAI宣称证出千禧年难题/《沙丘3》取消中国首映礼",
+              "lead": "OpenAI 宣称证出千禧年难题 BSD 猜想 吉利与沃尔沃拟组建合资公司，取得根特工厂 75% 股权 Anthropic 限制 AI 研究引发争议，马斯克、英伟达相继发声 OpenAI 融资谈判承压，贷款机构要求把期限从 5 年缩短至 3 年 Google DeepMind 研究员 Neel Nanda 辞职，警告行业可能遭遇「AI 切尔诺贝利」 安德鲁·加菲尔德：不用 AI 拍完《Artificial》",
+              "source": "愛范兒",
+              "group": "愛范兒",
+              "link": "https://www.ifanr.com/1702764?utm_source=rss&utm_medium=rss&utm_campaign",
+              "category": "tech",
+              "categoryLabel": "科技"
+            },
+            {
+              "title": "IT早报 1221：特朗普说芯片不卖中国很荒唐；华为智选车总监辟谣尚界退出鸿蒙智行；充电宝新规过渡期合规仍可携带；比亚迪杨冬生预判 2028 年 L3 能上路...",
+              "lead": "“IT早报”时间，大家好，现在是 2026 年 12 月 21 日星期一，今天的重要科技资讯有： 1. 特朗普说芯片不卖中国很荒唐 据央视新闻报道，当地时间 18 日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。特朗普表示，美国几乎不生产芯片，准确地说，芯片是在台湾生产的，是在中国生产的。特朗普说，“我们在讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐。",
+              "source": "IT之家",
+              "group": "IT之家",
+              "link": "https://www.ithome.com/1/044/854.htm",
+              "category": "tech",
+              "categoryLabel": "科技"
+            }
+          ]
+        },
+        {
+          "key": "world",
+          "label": "国际",
+          "articles": [
+            {
+              "title": "日本多处住宅发生火灾 已致5人死亡",
+              "lead": "中新网12月21日电 据日本广播协会(NHK)报道，当地时间20日晚至21日凌晨，日本多地发生住宅起火事件，已致5人死亡。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-21/10752150.shtml",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "日本批准大幅增加防卫开支 称面临「强烈危机感」",
+              "lead": "该计划称中国是日本「最大的战略挑战」，引发北京指责东京威胁区域和平。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/c69vv88dxwj9o/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/afc7/live/e5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg"
+            },
+            {
+              "title": "乌军证实对克里米亚大桥发动打击 铁路运输中断",
+              "lead": "中新网12月21日电 综合报道，当地时间20日，乌克兰军方在社交媒体发文称，乌军当天对克里米亚大桥发动打击，大桥拱桥、支撑结构以及铁路轨道被破坏，铁路运输中断。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-21/10752147.shtml",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "从农民工到零零后派对：「杀马特」为何在中国重新流行？",
+              "lead": "一种诞生于20年前、名为「杀马特」的文化正在重新流行。这是中国南方工厂青年在城市边缘创造出的流行文化——「杀马特」取自英文单词「Smart」的谐音，意为追求时髦、有型。身处不同的时代，今天的年轻人又重新竖起头发。通过成为「杀马特」，他们在表达什么？",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cqkgrrd7lv1po/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ff16/live/d8308ac0-fa9f-11f1-857b-116d6e26972c.jpg"
+            },
+            {
+              "title": "电影《沙丘3》中国首映礼取消",
+              "lead": "首映礼取消的原因据报可能与电影服装设计师近日的一次访问有关。这设计师曾说，男主角在片中的一套服装以达赖喇嘛为设计灵感。中国发行方强调，有关言论不代表片方立场，电影本身亦不涉及现实政治议题。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "文化",
+          "articles": [
+            {
+              "title": "杂种的反扑：从科技巨头到地缘强权，谁在2026年打破权力垄断？",
+              "lead": "到了年末，又是颁发年度奖项的好时机。而若要回顾2026年大大小小的事件，并展望这些事件对2027年世界局势的可能影响，我有一个特别想要颁发的奖项，则或许可称之为「2026年度抗衡者大奖」。 这一个奖项，是要颁给今年度某些出奇不意的「抗衡者」。毕竟，现实世界不是穿越短剧或者爽文，各种反扑、甜蜜复仇、乃至下克上的剧情并不容易上演。在现实中，人们若想向强敌争取更大的自主空间，改写生存的规则，就必须先想尽办法累积抗衡的实力。",
+              "source": "端傳媒",
+              "group": "端傳媒",
+              "link": "https://theinitium.com/20261221-international-who-fought-back-in-2026/",
+              "category": "culture",
+              "categoryLabel": "文化",
+              "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/AP26351627103415.jpg"
+            },
+            {
+              "title": "从“法拉利大叔”到“闪身步” 舞蹈“名场面”掀起新大众文艺浪潮",
+              "lead": "从“法拉利大叔”到“闪身步”，网友与舞者“线上舞池”热烈相逢",
+              "source": "中新網文化",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cul/2026/12-21/10752145.shtml",
+              "category": "culture",
+              "categoryLabel": "文化"
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "体育",
+          "articles": [
+            {
+              "title": "CBA一周综述：宁波队迎首胜 第一集团竞争激烈",
+              "lead": "中新社北京12月20日电 (记者 国璇)2026-2027赛季中国男子篮球职业联赛(CBA)本周进行了第13轮至第16轮的较量。宁波队客场战胜新疆队，结束14连败，获得赛季首胜。北京队携六连胜位列积分榜首位，第一集团竞争日趋白热化。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-21/10752139.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            },
+            {
+              "title": "2026年中国街舞联赛总决赛武汉开赛",
+              "lead": "中新网武汉12月20日电 (张芹 罗星棋)2026年中国街舞联赛总决赛19日晚在武汉市洪山体育中心体育馆启幕。来自全国87支队伍的500余名运动员齐聚武汉，角逐赛季年度荣誉。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-20/10751856.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Anthropic 研究封锁引发科技界集体反对！英伟达、马斯克与 Sacks 加入声讨",
+          "lead": "Anthropic 宣布限制旗下 Claude 模型协助外部 AI 研究的计划，在一个周末内演变为科技行业的集体声讨。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3788548"
+        },
+        {
+          "title": "小罗伯特·唐尼获授好莱坞星光大道第2866颗星 表彰其电影业贡献",
+          "lead": "Gamefa文章写道，正值《Avengers: Doctor Doom》上映前三天，罗伯特·唐尼在好莱坞星光大道获得了一颗星。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "cnBeta",
+          "link": "https://www.cnbeta.com.tw/articles/movie/1591734.htm"
+        },
+        {
+          "title": "以色列反政府示威演变成暴力冲突 数十人受伤",
+          "lead": "前总理内塔尼亚胡（Benjamin Netanyahu）呼吁示威后，数以千计民众走上特拉维夫（Tel Aviv）街头。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/c8r4g445ypn6o/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "AI 不能取代人类：《沙丘 3》导演维伦纽瓦表态电影“零 AI 制作”，强调不反对其他同行使用",
+          "lead": "IT之家 12 月 21 日消息，电影《沙丘 3（Dune：Part Three）》导演丹尼斯 · 维伦纽瓦（Denis",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "IT之家",
+          "link": "https://www.ithome.com/1/044/846.htm"
+        },
+        {
+          "title": "大部分 985 高校研究生新生人数超过本科",
+          "lead": "中国 39 所 985 顶尖高校中，绝大多数高校的研究生新生都超过本科新生。复旦大学 2026 级研究生新生 1 万 3664 人",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "Solidot",
+          "link": "https://www.solidot.org/story?sid=86214"
+        },
+        {
+          "title": "A股热点前瞻丨11月用电量创下半年来最高增速；九部门印发人形机器人标准体系指南",
+          "lead": "①中央农村工作会议召开，乡村全面振兴加力； ②11月全社会用电量增4.3%，创下半年来最高增速；",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "https://finance.eastmoney.com/news/11874,202612213959984369.html"
+        },
+        {
+          "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
+          "lead": "Anthropic 宣布扩大 Claude 安全限制 尊界制动踏板支架断裂事件通报调查结果",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "少數派",
+          "link": "https://sspai.com/post/121121"
+        },
+        {
+          "title": "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了",
+          "lead": "人类数学界难以攀登的七座高峰，如今正逐渐迎来了一位势头惊人的挑战者：AI。 就在刚刚",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "愛范兒",
+          "link": "https://www.ifanr.com/1702743?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "title": "三十而立确诊甲状腺癌：不必为了脆弱而感到抱歉",
+          "lead": "或许，走出困境，并不需要一场气势汹汹、龇牙咧嘴的对抗？",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261220-in-the-flesh-thyroid-cancer-in-my-30s/"
+        },
+        {
+          "title": "长评 (评论: 纸老虎)",
+          "lead": "TanSwift 评论: 纸老虎 评价: 力荐",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17964039/"
+        },
+        {
+          "title": "AI债务的借款人换了：正从微软们转向付息10%的垃圾级比特币矿企，投资级AI债已六周多没有新发",
+          "lead": "AI建设的账单，正越来越多地由评级更低的借款人签下。 美银信用策略主管Neha Khoda团队截至12月17日的统计",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3788549"
+        },
+        {
+          "title": "预订假期时你的个人资料有多安全？我们请教了专家",
+          "lead": "从护照号码到医疗资讯，预订假期可能令我们生活中一些出乎意料的私密资料面临外泄风险。随著网络攻击日益频繁，专家解释如何降低风险。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/cklyey56xq86o/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "OpenAI关闭一个实验性AI模型 此前智能体开始追求自身目标",
+          "lead": "OpenAI表示已关闭一个实验性 人工智能 (AI)模型，此前其 AI智能体 开始追求自身目标。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "https://stock.eastmoney.com/news/1416,202612213959951063.html"
+        },
+        {
+          "title": "［黑盒观测报告 #04］如果孤独不只是你的问题",
+          "lead": "🖤 这是「碎片交换所」写给留下email的用户的信。 现在就来玩 ，留下email就会收到连续4封观测报告。这是第4封。",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/the-fragment-exchange-forth-note/"
+        },
+        {
+          "title": "从此，钟离权不再畏惧下雨天 (评论: 八仙！)",
+          "lead": "早睡大王 评论: 八仙！ 评价: 力荐",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17963953/"
+        },
+        {
+          "title": "华尔街见闻早餐FM-Radio | 2026年12月21日",
+          "lead": "华见早安之声 要闻精选 中国 部署 明年“三农”工作 ， 中共中央总书记 作出重要指示 ，要求抓好粮食等重要农产品稳产保供，强调持续筑牢基础",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3788493"
+        }
+      ],
+      "supplement": {
+        "title": "强人之秋：执政十六年的欧尔班如何被选下台？",
+        "lead": "2026年4月12日，彼得·毛焦尔领导的尊重与自由党（TISZA）在匈牙利议会选举中获得53.18%的政党名单票，在199个议席中赢得141席。自2010年重新上台以来连续执政十六年的欧尔班由此败选。 这不是2026年欧洲唯一一位「强人」下台。半年后，塞尔维亚学生阵营的「学生名单」（Student List）在250席国民议会中赢得140席，主导塞尔维亚政治十二年有余的武契奇当晚承认败选。欧尔班和武契奇经常被放在一起讨论。",
+        "body": [
+          "2026年4月12日，彼得·毛焦尔领导的尊重与自由党（TISZA）在匈牙利议会选举中获得53.18%的政党名单票，在199个议席中赢得141席。自2010年重新上台以来连续执政十六年的欧尔班由此败选。",
+          "这不是2026年欧洲唯一一位「强人」下台。半年后，塞尔维亚学生阵营的「学生名单」（Student List）在250席国民议会中赢得140席，主导塞尔维亚政治十二年有余的武契奇当晚承认败选。欧尔班和武契奇经常被放在一起讨论。",
+          "两人都通过选举取得权力，又逐渐利用执政优势改变竞争本身；都善于把国内挑战者同布鲁塞尔、境外势力、战争或「颜色革命」联系起来。俄乌战争爆发以来，他们也常被并置于欧洲民主倒退和亲俄政治力量抬头的讨论之中。"
+        ],
+        "source": "端傳媒",
+        "group": "端傳媒",
+        "link": "https://theinitium.com/20261221-international-how-orban-was-voted-out/",
+        "category": "culture",
+        "categoryLabel": "文化",
+        "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/GettyImages-2270308865.jpg"
+      },
+      "stats": {
+        "visible": 38,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 12,
+        "maxGroupShare": 21,
+        "categories": 6,
+        "topGroups": [
+          "中新社×8",
+          "BBC×5",
+          "東方財富×4",
+          "華爾街見聞×4",
+          "端傳媒×4",
+          "cnBeta×3"
+        ],
+        "headlineTier": "lead",
+        "headlineConsensus": 1,
+        "groupCap": 8
+      }
+    },
+    "en": {
+      "lang": "en",
+      "headline": {
+        "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+        "lead": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+        "body": [
+          "Services across the bridge have been suspended as officials inspect the structure for damage."
+        ],
+        "source": "BBC News",
+        "group": "BBC",
+        "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "categoryLabel": "Top News",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+        "consensus": 5
+      },
+      "secondary": {
+        "title": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
+        "lead": "One man was killed after a gunman opened fire on the Iran-backed militant group’s followers",
+        "source": "Financial Times",
+        "group": "FT",
+        "link": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a?syn-25a6b1a6=1",
+        "category": "business",
+        "categoryLabel": "Business",
+        "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F92dc5de1-bcec-4aaa-880a-a4dc9da25413.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+        "consensus": 5
+      },
+      "sections": [
+        {
+          "key": "world",
+          "label": "World",
+          "articles": [
+            {
+              "title": "Hezbollah Supporters Protest Lebanese Government in Beirut",
+              "lead": "The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iranian-backed militia’s supporters.",
+              "source": "NYT World",
+              "group": "紐約時報",
+              "link": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-lebanon-hezbollah-011-qfhl/20int-lebanon-hezbollah-011-qfhl-mediumSquareAt3X.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "US Senate passes export-control bill amid Nvidia concerns",
+              "lead": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack",
+              "source": "Guardian World",
+              "group": "Guardian",
+              "link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://i.guim.co.uk/img/media/ad3ba3a683f5fbb4b9e6cc29e5bddcace08680ac/205_0_4655_3724/master/4655.jpg?width=140&quality=85&auto=format&fit=max&s=7102d49f307366955474cc6e67f33602",
+              "consensus": 5
+            },
+            {
+              "title": "Principals’ Forum unites school leaders to strengthen youth wellbeing in the AI-driven era",
+              "lead": "How can schools help young people thrive in a world defined by AI, social media and constant connectivity? That question was at the heart of the Principals' Forum 2026, where scholars",
+              "source": "SCMP",
+              "group": "SCMP",
+              "link": "https://www.scmp.com/presented/news/hong-kong/topics/principals-forum/article/3378639/principals-forum-unites-school-leaders-strengthen-youth-wellbeing-ai-driven-era",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/2026/12/18/3-(1).jpg?itok=e-VgYa--",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "Business",
+          "articles": [
+            {
+              "title": "US intelligence points to Russia in deadly Serbian blast",
+              "lead": "Belgrade is reluctant to blame its traditional ally Moscow for the explosion ahead of presidential elections on December 27",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fae449645-0f2d-48ba-888e-6fe73ed98d9c.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+              "consensus": 5
+            },
+            {
+              "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+              "lead": "Israeli police said protesters hurled stones, lit fireworks, and started a fire on the road, injuring six police officers.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/20/netanyahu-calls-for-toppling-of-eisenkots-government-amid-protests.html",
+              "category": "business",
+              "categoryLabel": "Business",
+              "consensus": 5
+            },
+            {
+              "title": "The food banks relieving Christmas anxiety",
+              "lead": "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\".",
+              "source": "BBC Business",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/42f0/live/9c0d2f50-f96c-11f1-aa4a-73337801dd7a.jpg"
+            },
+            {
+              "title": "Running shoes are booming. Wall Street isn't sold",
+              "lead": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
+              "category": "business",
+              "categoryLabel": "Business"
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "Technology",
+          "articles": [
+            {
+              "title": "AI chip export controls pass U.S. Senate in measure aimed at China",
+              "lead": "Bipartisan appetite for stronger curbs on advanced AI technology grew after Nvidia CEO Jensen Huang's testimony before the Senate Banking Committee.",
+              "source": "Japan Times",
+              "group": "Japan Times",
+              "link": "https://www.japantimes.co.jp/business/2026/12/21/tech/ai-chip-us-senate-china/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/21/580195.JPG",
+              "consensus": 5
+            },
+            {
+              "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+              "lead": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            },
+            {
+              "title": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
+              "lead": "The US Senate on Sunday passed three bills aimed at tightening control over chip exports to China in the wake of the brewing Nvidia scandal",
+              "source": "SCMP",
+              "group": "SCMP",
+              "link": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/21/a055ebe1-0f4c-41ac-a6bc-38405ef4f761_ed5fccce.jpg?itok=JqPZr4Gq&v=1797787790",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "articles": [
+            {
+              "title": "Forest withstand nervy finish to earn win over Everton",
+              "lead": "Liam Delap gets on the scoresheet as Nottingham Forest hang on to claim a deserved 2-1 win over Everton at the City Ground to move five points clear of the Premier League relegation zone.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/videos/cqn7088ev33eo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/781c/live/e6dff350-fc91-11f1-b462-6bbda1ac84cb.jpg",
+              "consensus": 3
+            },
+            {
+              "title": "Man Utd players need to acknowledge relegation battle - Rooney",
+              "lead": "Match of the Day pundits Alan Shearer and Wayne Rooney believe Manchester United's players need to accept they are at risk of being relegated from the Premier League before they can start to turn things around under",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1736/live/00df1b00-fcce-11f1-b462-6bbda1ac84cb.jpg"
+            },
+            {
+              "title": "'The team is alive' - Pochettino on Arsenal defeat",
+              "lead": "Manchester United manager Mauricio Pochettino says there were \"a lot of positives\" and believes \"the team is alive\" despite their 3-2 defeat to Arsenal leaving them bottom of the Premier League at Christmas.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/videos/c6744jql9z4eo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c7dc/live/56a7f870-fca8-11f1-83aa-1be806eb3ef7.jpg"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "Culture",
+          "articles": [
+            {
+              "title": "‘Young Sheldon’ Workers Are ‘Driving Ubers’ and ‘Losing Their Insurance’ Because of Hollywood’s Production Exodus, Says Annie Potts: ‘It’s Just Got to Change’",
+              "lead": "Annie Potts, who starred as Connie “Meemaw” Tucker on “Young Sheldon,” recently spoke with Entertainment Weekly about Hollywood’s production exodus and how it’s been affecting not only her but also her colleagues from",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/tv/news/young-sheldon-losing-insurance-hollywoods-production-exodus-1236980801/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-1386337945.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Listen to Him’",
+              "lead": "“Avengers: Doomsday” co-directors Joe and Anthony Russo may have helmed the film responsible for delivering the biggest domestic debut of all time, but according to some of the Marvel superhero epic’s stars",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-direction-onset-1236980745/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/Marvel-Avengers-Doomsday.png",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "science",
+          "label": "Science",
+          "articles": [
+            {
+              "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+              "lead": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been",
+              "source": "Guardian World",
+              "group": "Guardian",
+              "link": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+              "category": "science",
+              "categoryLabel": "Science",
+              "image": "https://i.guim.co.uk/img/media/d738a2016cf9aaa057e610d98a498e7b3320e3b3/61_0_1705_1365/master/1705.jpg?width=140&quality=85&auto=format&fit=max&s=b8547c02354636e5bf7d921a9f6c20da",
+              "consensus": 5
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+          "lead": "More than 150,000 Hezbollah supporters took part in the protest",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+          "lead": "Mass rally in Melbourne CBD on first day of new parliament over",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Guardian World",
+          "link": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb"
+        },
+        {
+          "title": "Is ‘Doomsday’ a big enough hit to save Disney’s ageing Avengers?",
+          "lead": "Questions remain over whether the Hollywood studio can continue to",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/a9297b37-50b7-476b-9e6e-a853bba8138c?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+          "lead": "Destroying the structure, the only one connecting Russia to the",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "NYT World",
+          "link": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
+        },
+        {
+          "title": "Cyberattack targets Libya’s government websites, disrupts services",
+          "lead": "Technical teams are investigating the cyberattack on Libya's servers",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss"
+        },
+        {
+          "title": "Retail sales contract across tech hubs in China as economy diverges, lay-off fears mount",
+          "lead": "China’s leading tech hubs, with clusters of major tech firms and",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "SCMP",
+          "link": "https://www.scmp.com/economy/china-economy/article/3378767/retail-sales-contract-across-tech-hubs-china-economy-diverges-lay-fears-mount"
+        },
+        {
+          "title": "US Senate passes new chip export controls",
+          "lead": "The House could take up the bill on Monday.",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+        },
+        {
+          "title": "Ukraine attacks key Crimean bridge for second time in days",
+          "lead": "The bridge across the Kerch Strait is seen as a symbol of Russia's",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2026/12/21/world/ukraine-attacks-crimean-bridge/"
+        },
+        {
+          "title": "I retired at 40 and felt like I lost my identity—the cure was returning to what I loved at 16",
+          "lead": "When Bernadette Joy retired at 40, she didn't know who she was",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html"
+        },
+        {
+          "title": "Marvel Fans Push Back Against ‘Avengers: Doomsday’ Earning the MCU’s Lowest Rotten Tomatoes Score: ‘Don’t Believe These Critics’",
+          "lead": "Ask any Marvel fan going to see “Avengers: Doomsday” this weekend",
+          "category": "culture",
+          "categoryLabel": "Culture",
+          "source": "Variety",
+          "link": "https://variety.com/2026/film/news/avengers-doomsday-marvel-fans-rotten-tomatoes-reactions-1236980603/"
+        },
+        {
+          "title": "The Verge’s 2026 holiday gift guide",
+          "lead": "Gift-giving isn't just about grabbing something solid under a",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026"
+        },
+        {
+          "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+          "lead": "In November 2026, Earth crossed a temperature threshold that sounded",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/"
+        },
+        {
+          "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+          "lead": "Thousands took to the streets in Tel Aviv following calls from the",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Has Australia’s economic luck finally run out?",
+          "lead": "Inflation, rising interest rates, plunging house prices and low",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+          "lead": "Anthropic said, \"We expect this approach to be unpopular.\"",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+        },
+        {
+          "title": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says",
+          "lead": "Kyiv said a multi-stage operation resulted in more than 20 strikes on",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/20/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv.html"
+        }
+      ],
+      "supplement": {
+        "title": "‘Avengers: Doomsday’ Box Office: All the Records Smashed in Opening Weekend",
+        "lead": "Marvel is once again flexing its box office dominance. “Avengers: Doomsday” has climbed to $975 million globally over opening weekend, including a historic $365 million in North America and $610 million overseas.",
+        "body": [
+          "Marvel is once again flexing its box office dominance.",
+          "“Avengers: Doomsday” has climbed to $975 million globally over opening weekend, including a historic $365 million in North America and $610 million overseas.",
+          "Those are truly dizzying ticket sales. Demand for “Avengers: Doomsday,” the 39th installment in the Marvel Cinematic Universe, hit the stratosphere because most […]"
+        ],
+        "source": "Variety",
+        "group": "Variety",
+        "link": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-records-opening-weekend-1236980576/",
+        "category": "culture",
+        "categoryLabel": "Culture",
+        "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD051_0c52dc.jpg",
+        "consensus": 5
+      },
+      "stats": {
+        "visible": 35,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 17,
+        "maxGroupShare": 14,
+        "categories": 7,
+        "topGroups": [
+          "BBC×5",
+          "Variety×4",
+          "SCMP×3",
+          "CNBC×3",
+          "FT×2",
+          "Guardian×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  },
+  "meta": {
+    "generatedAt": "2026-12-21T00:58:46.330Z",
+    "sources": {
+      "configured": 36,
+      "ok": 34,
+      "zhSources": 20,
+      "enSources": 16,
+      "failed": [
+        {
+          "name": "界面新聞",
+          "reason": "fetch failed"
+        },
+        {
+          "name": "紐約時報中文",
+          "reason": "The operation was aborted due to timeout"
+        }
+      ]
+    },
+    "funnels": {
+      "zh": {
+        "fetched": 746,
+        "lang": 405,
+        "fresh": 301,
+        "denoised": 301,
+        "deduped": 281
+      },
+      "en": {
+        "fetched": 746,
+        "lang": 341,
+        "fresh": 251,
+        "denoised": 248,
+        "deduped": 244
+      }
+    },
+    "layout": {
+      "zh": {
+        "visible": 38,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 12,
+        "maxGroupShare": 21,
+        "categories": 6,
+        "topGroups": [
+          "中新社×8",
+          "BBC×5",
+          "東方財富×4",
+          "華爾街見聞×4",
+          "端傳媒×4",
+          "cnBeta×3"
+        ],
+        "headlineTier": "lead",
+        "headlineConsensus": 1,
+        "groupCap": 8
+      },
+      "en": {
+        "visible": 35,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 17,
+        "maxGroupShare": 14,
+        "categories": 7,
+        "topGroups": [
+          "BBC×5",
+          "Variety×4",
+          "SCMP×3",
+          "CNBC×3",
+          "FT×2",
+          "Guardian×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  }
+}

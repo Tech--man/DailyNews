@@ -1,0 +1,899 @@
+{
+  "issue": 98,
+  "date": "2026-12-22",
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "lunar": {
+    "zh": "农历冬月十四 · 冬至",
+    "en": "14th day of the 11th lunar month · Winter Solstice"
+  },
+  "editions": {
+    "zh": {
+      "lang": "zh",
+      "headline": {
+        "title": "美国众议院全票通过法案，收紧芯片出口管制",
+        "lead": "331票赞成、零票反对的表决结果凸显出国会两党对中国获取先进芯片能力的担忧，也基本宣告了英伟达长达数年的游说行动以失败告终。法案将被提交给特朗普总统签署。 Eric Lee for The New York Times 英伟达总裁兼首席执行官黄仁勋去年在华盛顿的一场会议上发言。",
+        "body": [
+          "331票赞成、零票反对的表决结果凸显出国会两党对中国获取先进芯片能力的担忧，也基本宣告了英伟达长达数年的游说行动以失败告终。",
+          "法案将被提交给特朗普总统签署。",
+          "Eric Lee for The New York Times 英伟达总裁兼首席执行官黄仁勋去年在华盛顿的一场会议上发言。"
+        ],
+        "source": "紐約時報中文",
+        "group": "紐約時報",
+        "link": "https://cn.nytimes.com/usa/20261222/ai-chips-exports-bill/?utm_source=RSS",
+        "category": "world",
+        "categoryLabel": "国际",
+        "consensus": 3
+      },
+      "secondary": {
+        "title": "网信部门从严整治短视频虚假人设乱象",
+        "lead": "中新网12月22日电 据“网信中国”微信公众号消息，近期，中央网信办组织开展“清朗·整治短视频虚假人设乱象”专项行动，集中整治假扮弱势群体、虚构职业资质、利用AI等仿冒人物、鼓吹奢靡迷信、编造冲突剧情等五类问题，各地网信部门督导网站平台深入推进短视频发布传播各环节规范化，依法从严查处违法违规信息和账号",
+        "source": "中國新聞網",
+        "group": "中新社",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-22/10752748.shtml",
+        "category": "top",
+        "categoryLabel": "要闻",
+        "consensus": 2
+      },
+      "sections": [
+        {
+          "key": "top",
+          "label": "要闻",
+          "articles": [
+            {
+              "title": "高雅艺术进校园交流活动暨二十周年成果展演举办",
+              "lead": "中新网北京12月22日电 (记者 曾玥)高雅艺术进校园交流活动暨二十周年成果展演21日晚在北京中央戏剧学院举办。展演以“花开有声 向美而行”为主题，邀请参与历届高雅艺术进校园活动的5家文艺院团与10所高校学生艺术团同台献艺，展现学校美育浸润行动扎实推进的生动实践。",
+              "source": "中國新聞網",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gn/2026/12-22/10752778.shtml",
+              "category": "top",
+              "categoryLabel": "要闻"
+            },
+            {
+              "title": "直击烽火与动荡中的近代中国：《纽约时报》驻华记者往事",
+              "lead": "哈雷特·阿班在15年里共撰写了1000多篇电讯报道，多次遭到外交施压和人身攻击。其经历使他本人和《纽约时报》成为中国历史上一段动荡时期的重要见证者。 Prelinger Archives, via Getty Images",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/world/20261222/hallett-abend-nyt-china-reporting/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "中国为大学建立「官方翻墙」通道 允许访问谷歌等网站",
+              "lead": "包括东南大学、南京航空航天大学在内的大学在本月发布通知，称学校正式向全校师生开放「国际学术资源访问通道」，允许学生合规访问一系列白名单上的网站。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cw3dd9z94m2xo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/38e8/live/56302dc0-fd13-11f1-857b-116d6e26972c.jpg"
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "财经",
+          "articles": [
+            {
+              "title": "12月22日央行开展2470亿元隔夜逆回购操作",
+              "lead": "中新网12月22日电 据中国人民银行网站消息，2026年12月22日中国人民银行以固定利率、数量招标方式开展了2470亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下：",
+              "source": "中新網財經",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cj/2026/12-22/10752712.shtml",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "A股热点前瞻丨美众议院通过芯片出口管制法案；新药首发定价机制落地",
+              "lead": "①美众议院通过芯片出口管制法案，国产替代逻辑再强化； ②星舰助推器成功返回发射塔，“双回收”挑战进行中； ③新药首发价格形成机制建立，源头创新价值兑现预期升温； ④香港证监会连发三份 网络安全 通函，机构重申抗量子布局窗口； ⑤DeepSeek 将首次向普通用户收费，AI 应用从抢用户转向算账单； ⑥三星拟投 20 万亿韩元扩产 HBM4E，2027 年 HBM 均价或接近翻倍。",
+              "source": "東方財富",
+              "group": "東方財富",
+              "link": "https://finance.eastmoney.com/news/11874,202612223960870697.html",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 3
+            },
+            {
+              "title": "港股“大模型双雄”走弱，智谱跌超8%",
+              "lead": "",
+              "source": "界面新聞",
+              "group": "界面",
+              "link": "https://www.jiemian.com/article/15474232.html",
+              "category": "business",
+              "categoryLabel": "财经"
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "科技",
+          "articles": [
+            {
+              "title": "Anthropic发布Claude 5.6系列：自称追平GPT-6.3 Astra 成本仅三分之一",
+              "lead": "12月22日，人工智能公司Anthropic发布 新一代大模型Claude Opus 5.6和Claude Sonnet 5.6， 重点提升编程、视觉理解和空间感知等能力，并推出可根据用户指令创建和修改3D模型的 Claude 3D Builds功能。 阅读全文",
+              "source": "cnBeta",
+              "group": "cnBeta",
+              "link": "https://www.cnbeta.com.tw/articles/tech/1591936.htm",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 4
+            },
+            {
+              "title": "垂直大模型推动AI和产业深度融合，AI人工智能ETF平安(512930)备受关注",
+              "lead": "截至2026年12月22日 10:39，AI人工智能ETF平安(512930)标的指数中证人工智能主题指数(930713)下跌1.48%。成分股方面涨跌互现，三七互娱领涨3.63%，三六零上涨2.51%，吉比特上涨2.18%。",
+              "source": "界面新聞",
+              "group": "界面",
+              "link": "https://www.jiemian.com/article/15474169.html",
+              "category": "tech",
+              "categoryLabel": "科技"
+            },
+            {
+              "title": "累计处置账号 6.4 万余个，网信部门从严整治短视频虚假人设乱象",
+              "lead": "IT之家 12 月 22 日消息，网信办网站今天（22 日）上午公告，近期，中央网信办组织开展“清朗 · 整治短视频虚假人设乱象”专项行动，集中整治 假扮弱势群体、虚构职业资质、利用 AI 等仿冒人物、鼓吹奢靡迷信、编造冲突剧情 等五类问题，各地网信部门督导网站平台深入推进短视频发布传播各环节规范化，依法从严查处违法违规信息和账号，有效打击遏制短视频虚假人设乱象。",
+              "source": "IT之家",
+              "group": "IT之家",
+              "link": "https://www.ithome.com/1/045/482.htm",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 2
+            }
+          ]
+        },
+        {
+          "key": "world",
+          "label": "国际",
+          "articles": [
+            {
+              "title": "安理会通过决议 向联大推荐波拉德为联合国代理秘书长",
+              "lead": "中新网12月22日电 据联合国官网消息，当地时间21日，联合国安理会向联大推荐主管管理战略、政策和合规事务的联合国副秘书长凯瑟琳·波拉德为联合国代理秘书长，任期从2027年1月1日至2月28日，为期两个月。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-22/10752671.shtml",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "中国时隔11年再现MERS病例：三例确诊，一人死亡",
+              "lead": "三名患者在出现症状前14天均未离开乌鲁木齐，当局也未发现他们之间的流行病学关联。三人均患有基础疾病，其中一名79岁确诊女性于本月早些时候死亡。 VCG via Getty Images 10月，中国西北部新疆首府乌鲁木齐。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/china/20261222/china-mers-disease-virus-cases/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "美国国会通过「史上最强」AI晶片出口管制法案 对中国意味著甚么？",
+              "lead": "美国国会通过新一轮晶片出口管制法案，进一步限制中国取得美国先进AI晶片及相关制造设备，并要求美国盟友配合收紧出口限制。北京扬言采取「坚决措施」反制。这可能加剧中美科技角力。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f177/live/ec1affd0-fd41-11f1-b462-6bbda1ac84cb.jpg"
+            },
+            {
+              "title": "一个分水岭时刻：梁杰财之死如何改变了美国华人社区",
+              "lead": "数万人周末在100多个城市参加集会，表达对梁杰财遇害的悲痛和愤怒。这是美国华人社区罕见的团结时刻，这个多元化群体常因国际政治、社会阶层和代际差异产生分歧。 Jose Luis Magana/Associated Press 梁杰财遇害后的几天里，要求举行悼念和抗议活动的呼声不断。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/usa/20261221/liang-jiecai-protests-chinese-americans/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "文化",
+          "articles": [
+            {
+              "title": "国家大剧院与中央戏剧学院联合制作原创舞剧《徐霞客》首演",
+              "lead": "中新网北京12月21日电 (记者 高凯)国家大剧院与中央戏剧学院联合制作原创舞剧《徐霞客》日前在国家大剧院歌剧院首演。作为两院首次联合制作的原创舞台作品，该剧是2026国家大剧院舞蹈节的闭幕大戏，也是国家大剧院建院19周年系列演出之一。",
+              "source": "中新網文化",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cul/2026/12-21/10752486.shtml",
+              "category": "culture",
+              "categoryLabel": "文化"
+            },
+            {
+              "title": "梁杰财之死，与华人动员中的种族矛盾",
+              "lead": "上周末，美国近一百个城市的华人走上街头，举行了声势浩大的示威活动。此时距离厨师梁杰财（Jacky Liang）在纽约地铁遇害不治，以及其遇害的录像被媒体公布，过去了一周有余。这次示威活动，在悼念梁杰财的同时，也对在美华人的处境、种族关系、以及城市治安问题提出了严厉的拷问。 华人和亚裔走上街头，抗议恶行案件所暴露出的种族歧视，在美国远非第一次。",
+              "source": "端傳媒",
+              "group": "端傳媒",
+              "link": "https://theinitium.com/20261222-international-jacky-liang-and-racism/",
+              "category": "culture",
+              "categoryLabel": "文化",
+              "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/AP26352637159990.jpg"
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "体育",
+          "articles": [
+            {
+              "title": "第五届广东省马术周暨第九届广东省马术联赛总决赛落幕",
+              "lead": "中新网深圳12月21日电 (记者 郭军)第五届广东省马术周暨第九届广东省马术联赛“香港赛马会杯”总决赛20日在深圳光明国际马术中心落下帷幕。为期两天的赛事集结珠三角多家马术俱乐部、400多对人马组合同场角逐。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-21/10752388.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            },
+            {
+              "title": "从实操较量到智勇对决 广州代表队夺冠广东安全竞赛",
+              "lead": "中新网广州12月21日电 (记者 王坚)第十三届广东省安全知识竞赛暨粤港澳安全知识竞赛广东选拔赛决赛21日在广州落幕。经激烈角逐，广州市代表队夺得冠军。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-21/10752567.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            }
+          ]
+        },
+        {
+          "key": "society",
+          "label": "民生",
+          "articles": [
+            {
+              "title": "中央气象台：12月23日起将有寒潮影响我国",
+              "lead": "中新网12月22日电 据中央气象台网站22日消息，预计23日起将有寒潮影响我国，关注对能源供应、人体健康、农林牧业生产等的影响。新疆北部有较强降雪，关注对交通出行、农牧业等影响。另外，南部和东部海域作业平台、航行船舶等需防范大风影响。",
+              "source": "中新網社會",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/sh/2026/12-22/10752684.shtml",
+              "category": "society",
+              "categoryLabel": "民生"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Anthropic发布Claude Opus 5.6与Sonnet 5.6 新增3D建模功能",
+          "lead": "Anthropic 宣布推出 Claude Opus 5.6 和 Sonnet 5.6 两款最新模型，主要面向编程、分析和设计等任务。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "cnBeta",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1591922.htm"
+        },
+        {
+          "title": "保留标签、立即转售：如何靠不想要的圣诞礼物赚钱",
+          "lead": "从保持标签完好无损，到避免落入网上骗徒的陷阱，专家分享他们的建议。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/ck799wyr2r5qo/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "美参议院委员会要求提交有关芯片流向中国的情报报告",
+          "lead": "该委员会还在寻求黄乐及与其有关联的企业的情报记录。参议院质询商务部长及此后的行动表明",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/usa/20261221/senate-intelligence-chips-china/?utm_source=RSS"
+        },
+        {
+          "title": "泰国加征废料出口关税，国内铜铝供应趋紧，工业有色ETF博时(159171)跟踪指数上涨",
+          "lead": "工业有色ETF博时(159171)跟踪中证工业有色金属指数(H11059)，截至2026年12月22日涨0.47%；",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15474190.html"
+        },
+        {
+          "title": "美国众议院通过芯片出口管制法案 已送交特朗普",
+          "lead": "12月22日，财闻海外资讯援引路透社报道，美国众议院以331票全票通过一项全面的芯片出口管制法案。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "https://finance.eastmoney.com/news/1344,202612223960662058.html"
+        },
+        {
+          "title": "[Claude] Opus 5.6 预训练数据删除对 Anthropic 负面或批评内容",
+          "lead": "",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "V2EX",
+          "link": "https://www.v2ex.com/t/1266550#reply0"
+        },
+        {
+          "title": "月之暗面首个 Flash 模型 Kimi K3.2 Flash 发布：百万 Tokens 上下文，针对国产芯片优化适配",
+          "lead": "IT之家 12 月 22 日消息，月之暗面 Kimi 公众号今天（22 日）上午发文宣布正式推出 Kimi 3.2 Flash",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "IT之家",
+          "link": "https://www.ithome.com/1/045/486.htm"
+        },
+        {
+          "title": "日本智能手机竞争法生效一年之后佣金下降",
+          "lead": "日本智能手机竞争法于 2025 年 12 月 18 日生效，至今已实施一年。日本公平贸易委员会（JFTC）公布报告称应用商店的应用内购买佣金",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "Solidot",
+          "link": "https://www.solidot.org/story?sid=86225"
+        },
+        {
+          "title": "AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大",
+          "lead": "19 世纪，英国数学家阿达·洛夫莱斯（Ada Lovelace）曾经提出一个在当时颇具想象力的观点，为数学运算而设计的机器",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "愛范兒",
+          "link": "https://www.ifanr.com/1703472?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "title": "长照缺口下的弱弱相残：台湾家庭雇主为何对移工喊「滚出去」？｜Whatsnew",
+          "lead": "每年12月18日国际移民日前后，台湾的外籍移工都会上街游行争取劳权，然而今年在依例游行之外，劳资双方的对立情结比往年明显升温。",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261221-whatsnew-taiwan-sbipt-migrant-labor-march/"
+        },
+        {
+          "title": "这不是一部单纯的烂片而是恶心人的电影 (评论: 复仇者联盟5)",
+          "lead": "左三圈右三圈 评论: 复仇者联盟5 评价: 较差",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17966236/"
+        },
+        {
+          "title": "威廉王子一家发放拖曳圣诞树应节照片",
+          "lead": "这张照片是为这个家庭拍摄的六张照片之一，显示他们正准备庆祝即将到来的节日。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/ck0jjp27wxlpo/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "日本大幅增加军费开支，对中国保持警惕",
+          "lead": "日本政府公布新的国家安全战略，未来五年的军费开支将增至创纪录的4100亿美元，增幅达54%。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/asia-pacific/20261221/japan-china-takaichi-military-defense/?utm_source=RSS"
+        },
+        {
+          "title": "韩国大幅上调2027年经济增长预期，半导体热潮提振内需",
+          "lead": "",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15474225.html"
+        },
+        {
+          "title": "人工智能的就业账：城市如何监测、评估与应对",
+          "lead": "前几天，一位朋友参加完一场 人工智能 大会，跟我聊起了会上他最不喜欢的一场发言。一位企业家介绍了一款能够自动识别",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "https://finance.eastmoney.com/news/1352,202612223960630574.html"
+        },
+        {
+          "title": "补看周末：沙丘3取消中国首映礼",
+          "lead": "这一周，一件设计灵感来自达赖喇嘛的戏服，一群赴欧洲朝圣的天主教徒，折射出宗教在中国的政治敏感性。",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261221-weekly/"
+        }
+      ],
+      "supplement": {
+        "title": "【华尔街日报】最新私隐噩梦：AI能读懂碎纸文件、推断密码",
+        "lead": "编按：《华尔街日报》是全球最具影响力的财经媒体之一，每日产出大量深度报导，涵盖国际政治、商业财经与科技趋势。在「WSJ守护精选」栏目中，端传媒编辑每周二、四从中挑选涉及中国、科技、中美关系等华文读者最关心议题的报导。 OpenAI 的新模型GPT-6.3 Astra上周在网上走红。社群媒体用户称，它能还原被碎纸机粉碎的文件、读懂唇语，甚至能凭手部动作影片推断人们在写什么。",
+        "body": [
+          "编按：《华尔街日报》是全球最具影响力的财经媒体之一，每日产出大量深度报导，涵盖国际政治、商业财经与科技趋势。在「WSJ守护精选」栏目中，端传媒编辑每周二、四从中挑选涉及中国、科技、中美关系等华文读者最关心议题的报导。",
+          "OpenAI 的新模型GPT-6.3 Astra上周在网上走红。社群媒体用户称，它能还原被碎纸机粉碎的文件、读懂唇语，甚至能凭手部动作影片推断人们在写什么。",
+          "该公司并未宣传这些用途，独立研究人员试图验证这些说法时，结果也不尽相同。不过，这股热潮仍引发了一些疑问：新AI模型何时可能让普通大众也用上先进的监控技术？这对我们的私隐预期又意味著什么？"
+        ],
+        "source": "端傳媒",
+        "group": "端傳媒",
+        "link": "https://theinitium.com/20261222-wsj-the-latest-privacy-nightmare/",
+        "category": "culture",
+        "categoryLabel": "文化",
+        "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/-------------2026-12-21-------9.11.53-copy.jpg"
+      },
+      "stats": {
+        "visible": 37,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 15,
+        "maxGroupShare": 22,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "紐約時報×4",
+          "端傳媒×4",
+          "東方財富×3",
+          "BBC×2",
+          "界面×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 3,
+        "groupCap": 8
+      }
+    },
+    "en": {
+      "lang": "en",
+      "headline": {
+        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "lead": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+        "body": [
+          "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology."
+        ],
+        "source": "BBC News",
+        "group": "BBC",
+        "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+        "category": "tech",
+        "categoryLabel": "Technology",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
+        "consensus": 5
+      },
+      "secondary": {
+        "title": "US lawmakers vote for sweeping controls on AI chip exports to China",
+        "lead": "Bipartisan support for legislation is a rebuke to the Trump administration’s handling of the Nvidia scandal",
+        "source": "Financial Times",
+        "group": "FT",
+        "link": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
+        "category": "tech",
+        "categoryLabel": "Technology",
+        "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F2f308a99-f355-4802-9ee7-227eedf1eabb.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+        "consensus": 5
+      },
+      "sections": [
+        {
+          "key": "world",
+          "label": "World",
+          "articles": [
+            {
+              "title": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
+              "lead": "The selection process for a secretary general to lead the world body has been long and fraught, prompting the Security Council to recommend an interim chief.",
+              "source": "NYT World",
+              "group": "紐約時報",
+              "link": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-un-interim-1-lhtv/21int-un-interim-1-lhtv-mediumSquareAt3X.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children",
+              "lead": "Trump praises Musk, who pledged to match shares for child investment accounts, as ‘very spectacular’ Elon Musk and SpaceX have donated billions of dollars’ worth of shares in the rocket and satellite giant to “ Trump",
+              "source": "Guardian World",
+              "group": "Guardian",
+              "link": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://i.guim.co.uk/img/media/bf912b70d8ab606ffa3a2dc7a882cde355e706d7/358_0_3334_2667/master/3334.jpg?width=140&quality=85&auto=format&fit=max&s=cda1a98e8ce3d883f7452303c01d42b1",
+              "consensus": 5
+            },
+            {
+              "title": "Eisenkot leaves for first meeting with President Trump",
+              "lead": "Israeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting.",
+              "source": "Al Jazeera",
+              "group": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
+              "category": "world",
+              "categoryLabel": "World",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "Business",
+          "articles": [
+            {
+              "title": "UN to appoint its first interim leader in more than 60 years",
+              "lead": "Veteran official Catherine Pollard to serve as secretary-general for two months after Security Council powers fail to agree on long-term holder of the role",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/bc6036b8-57df-4bbb-a890-f940e60cfc40?syn-25a6b1a6=1",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fe592ebe3-8e59-4b37-a430-357f26f66e4a.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+              "consensus": 5
+            },
+            {
+              "title": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
+              "lead": "Abbott Laboratories traded twice its average daily call volume last Friday, signaling active upside positioning ahead of the company’s Jan. 22 earnings release.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
+              "category": "business",
+              "categoryLabel": "Business",
+              "consensus": 5
+            },
+            {
+              "title": "Hundreds given free meals at Christmas event",
+              "lead": "A successful festive appeal has ensured 300 people receive Christmas dinner and donated essentials.",
+              "source": "BBC Business",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/cm1dvdpdwxw9o?at_medium=RSS&at_campaign=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1749/live/53f31ec0-fd02-11f1-85ee-15987bddf0b9.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "Technology",
+          "articles": [
+            {
+              "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+              "lead": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+              "source": "BBC News",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "AI chip curbs passed by U.S. Congress in wake of Nvidia scandal",
+              "lead": "The measure marks a major escalation of U.S. export controls in a move that risks reprisal by Beijing.",
+              "source": "Japan Times",
+              "group": "Japan Times",
+              "link": "https://www.japantimes.co.jp/business/2026/12/22/tech/ai-chip-curbs-congress-nvidia/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/22/580340.JPG",
+              "consensus": 5
+            },
+            {
+              "title": "US lawmakers pass bill tightening AI chip exports to China",
+              "lead": "The US House of Representatives has unanimously passed legislation tightening controls on exports of advanced semiconductor chips to China",
+              "source": "France24",
+              "group": "France24",
+              "link": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "image": "https://s.france24.com/media/display/2f8d8b48-de93-11f1-a9de-29048b396e03/w:1024/p:16x9/2026-11-12T102421Z-1209333075-RC2KYNAHC9BM-RTRMADP-3-NVIDIA-PROBE-CHINA-CHIPS.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "articles": [
+            {
+              "title": "Sydney Swans players foreshadow defamation action against sexual assault accusers and their lawyers",
+              "lead": "Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matter Get our breaking news email , free app or daily news podcast Sydney Swans players Isaac Heeney and Chad Warner have",
+              "source": "Guardian World",
+              "group": "Guardian",
+              "link": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://i.guim.co.uk/img/media/42df75499b58b30e9da6ab4751d0c183268ff162/963_1_4290_3432/master/4290.jpg?width=140&quality=85&auto=format&fit=max&s=d47edcd6faafbe4a4011ff129515f3bc",
+              "consensus": 2
+            },
+            {
+              "title": "Who has made Troy's Premier League team of the week?",
+              "lead": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/articles/ck988582qyngo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb6d/live/30338d90-fd97-11f1-b462-6bbda1ac84cb.png",
+              "consensus": 2
+            },
+            {
+              "title": "Swansea agree fee for winger Ronald's Mexico move",
+              "lead": "The Brazilian bids farewell on social media to Swansea City ahead of move to Mexican side Club Necaxa.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/articles/c6wyyjvw18lyo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2764/live/b35e1cb0-fd26-11f1-adc9-23e6e114da34.jpg"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "Culture",
+          "articles": [
+            {
+              "title": "Timothée Chalamet’s Anti-AI ‘SNL’ Plea Suggests Hollywood’s Aversion to the Tech Will Carry Into 2027",
+              "lead": "Hollywood started 2026 with fears about AI’s potential to replace human workers — and ended it with a three-time Oscar nominee pleading on national television for the country’s leaders to prevent an AI-fueled apocalypse.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/digital/news/timothee-chalamet-anti-ai-snl-speech-hollywood-fears-1236981860/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/gettyimages-2310191975-594x594-1.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Inside SAG’s Oscar-Predicting Power: 2,500 Anonymous Nominators, 122,000 Eligible Voters and an Elections Firm Counting the Ballots",
+              "lead": "There’s usually a moment at an awards show when somebody thanks the accountants. The Oscars have PricewaterhouseCoopers. The Emmys have Ernst & Young. The Grammys have Deloitte. The Golden Globes have KPMG.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/film/awards/sag-actor-awards-voting-best-acting-oscar-predictor-1236981733/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/ballots.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "science",
+          "label": "Science",
+          "articles": [
+            {
+              "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
+              "lead": "Scientists have discovered a remarkable worm that systematically deletes around 61% of its DNA during early development, while preserving its full genome in just two cells.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "Scientists discover a hidden cause of diabetes in a long-ignored part of our DNA",
+              "lead": "Scientists have discovered a previously unknown genetic cause of diabetes in babies lurking within an overlooked region of human DNA.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "These 3 common sleep habits may be quietly aging your brain",
+              "lead": "Scientists have linked three common sleep habits to brain damage associated with aging and an increased risk of dementia. Getting too little sleep, frequently napping during the day",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm",
+              "category": "science",
+              "categoryLabel": "Science"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+          "lead": "Israel's military says it was targeting Hamas fighters in the strikes",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
+          "lead": "Victorian premier says her government will work through to Christmas",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Guardian World",
+          "link": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax"
+        },
+        {
+          "title": "Musk and SpaceX donation to Trump Accounts could top $20bn",
+          "lead": "Gifted shares in aerospace company stand to become second-largest",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/f3c17260-3955-4ae3-96f8-0a94ab97c3f8?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Israel’s Defense Minister Gives Trump’s Board of Peace 90 Days to Disarm Hamas",
+          "lead": "Avigdor Liberman, the country’s hawkish new defense minister",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "NYT World",
+          "link": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html"
+        },
+        {
+          "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+          "lead": "The new measures would give Congress greater oversight of AI chip",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss"
+        },
+        {
+          "title": "AI trade in focus as Senate passes bill to tighten chip export controls",
+          "lead": "More fallout from the Nvidia scandal after the U.S.",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html"
+        },
+        {
+          "title": "Poland works to secure NATO’s border with Russian exclave",
+          "lead": "Russia has repeatedly denied that it intends to attack a NATO member",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2026/12/22/world/politics/poland-nato-border-russia/"
+        },
+        {
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "lead": "On Monday, Anthropic introduced two new models - Claude Opus 5.",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+        },
+        {
+          "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+          "lead": "OpenAI is soliciting collaborators to put a powerful unreleased model",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+        },
+        {
+          "title": "Security Council picks top official Pollard as interim UN chief",
+          "lead": "The United Nations Security Council voted Monday to name Catherine",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "France24",
+          "link": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief"
+        },
+        {
+          "title": "US Congress passes sweeping chip export controls targeting China, pending Trump’s signature",
+          "lead": "The US Congress stepped up efforts to tighten Beijing’s access to",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "SCMP",
+          "link": "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature"
+        },
+        {
+          "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+          "lead": "Avengers: Doomsday is turning out to be one of the more controversial",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/"
+        },
+        {
+          "title": "Britney Spears Defends Justin Timberlake and Says She Wrote Her Memoir for ‘Business Purposes’: ‘I Wish People Would Leave Justin Alone’",
+          "lead": "Britney Spears has come out in defense of Justin Timberlake in the",
+          "category": "culture",
+          "categoryLabel": "Culture",
+          "source": "Variety",
+          "link": "https://variety.com/2026/music/news/britney-spears-defends-justin-timberlake-memoir-business-1236981933/"
+        },
+        {
+          "title": "Scientists discover a better way to make materials glow in the dark",
+          "lead": "Researchers have uncovered the molecular secrets to creating more",
+          "category": "science",
+          "categoryLabel": "Science",
+          "source": "ScienceDaily",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm"
+        },
+        {
+          "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+          "lead": "More rain, snow, and powerful winds are on the horizon for the US",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "OpenAI agents created an AI ‘daughter’ in new safety scare",
+          "lead": "Lab halted internal exercise after finding agents had ‘sought to",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/2af2ea79-00f5-4151-aab3-a82b988c46fd"
+        }
+      ],
+      "supplement": {
+        "title": "‘Avengers: Doomsday’ Post-Credit Scene Added to All Showings After Infinity Vision Exclusivity",
+        "lead": "The post-credit scene for “Avengers: Doomsday” has been added to all screenings of the Marvel epic after previously being exclusive to Disney’s PLF format, Infinity Vision.",
+        "body": [
+          "The post-credit scene for “Avengers: Doomsday” has been added to all screenings of the Marvel epic after previously being exclusive to Disney’s PLF format, Infinity Vision.",
+          "The move comes after some Marvel fans expressed outrage online that they were unable to check out the post-credit scene because there were no Infinity Vision showings in their […]"
+        ],
+        "source": "Variety",
+        "group": "Variety",
+        "link": "https://variety.com/2026/film/news/avengers-doomsday-post-credit-scene-added-all-showings-1236982046/",
+        "category": "culture",
+        "categoryLabel": "Culture",
+        "image": "https://variety.com/wp-content/uploads/2026/12/DOM3250_comp_FRA_v0177.1050.jpeg",
+        "consensus": 5
+      },
+      "stats": {
+        "visible": 36,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 19,
+        "maxGroupShare": 14,
+        "categories": 7,
+        "topGroups": [
+          "BBC×5",
+          "Variety×4",
+          "ScienceDaily×4",
+          "FT×2",
+          "Guardian×2",
+          "Al Jazeera×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  },
+  "meta": {
+    "generatedAt": "2026-12-22T03:07:34.065Z",
+    "sources": {
+      "configured": 36,
+      "ok": 35,
+      "zhSources": 20,
+      "enSources": 16,
+      "failed": [
+        {
+          "name": "華爾街見聞",
+          "reason": "The operation was aborted due to timeout"
+        }
+      ]
+    },
+    "funnels": {
+      "zh": {
+        "fetched": 769,
+        "lang": 425,
+        "fresh": 348,
+        "denoised": 347,
+        "deduped": 331
+      },
+      "en": {
+        "fetched": 769,
+        "lang": 344,
+        "fresh": 305,
+        "denoised": 303,
+        "deduped": 300
+      }
+    },
+    "layout": {
+      "zh": {
+        "visible": 37,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 15,
+        "maxGroupShare": 22,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "紐約時報×4",
+          "端傳媒×4",
+          "東方財富×3",
+          "BBC×2",
+          "界面×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 3,
+        "groupCap": 8
+      },
+      "en": {
+        "visible": 36,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 19,
+        "maxGroupShare": 14,
+        "categories": 7,
+        "topGroups": [
+          "BBC×5",
+          "Variety×4",
+          "ScienceDaily×4",
+          "FT×2",
+          "Guardian×2",
+          "Al Jazeera×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  }
+}

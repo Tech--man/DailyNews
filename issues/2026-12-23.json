@@ -1,0 +1,894 @@
+{
+  "issue": 99,
+  "date": "2026-12-23",
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "lunar": {
+    "zh": "农历冬月十五 · 冬至",
+    "en": "15th day of the 11th lunar month · Winter Solstice"
+  },
+  "editions": {
+    "zh": {
+      "lang": "zh",
+      "headline": {
+        "title": "商务部：前11个月消费品以旧换新带动销售超2.2万亿元",
+        "lead": "中新网12月23日电 据商务部网站消息，商务部消费促进司负责人谈2026年1-11月我国消费市场情况。1-11月，我国消费市场规模稳步扩大，提质升级步伐加快，社会消费商品和服务零售总额同比(下同)增长2.5%。",
+        "body": [
+          "中新网12月23日电 据商务部网站消息，商务部消费促进司负责人谈2026年1-11月我国消费市场情况。",
+          "1-11月，我国消费市场规模稳步扩大，提质升级步伐加快，社会消费商品和服务零售总额同比(下同)增长2.5%。"
+        ],
+        "source": "中國新聞網",
+        "group": "中新社",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753291.shtml",
+        "category": "top",
+        "categoryLabel": "要闻",
+        "consensus": 2
+      },
+      "secondary": {
+        "title": "中国、欧盟和日本一致反对美国限制芯片出口法案",
+        "lead": "美国竞争对手与合作伙伴之间这种罕见的一致立场反映出外界对华盛顿技术遏制战略的普遍反弹。此举不仅可能打破脆弱的美中贸易休战，也将欧洲和日本企业夹在了中间。 Philip Cheung for The New York Times 获众议院和参议院一致通过的美国新立法旨在严厉打击最先进半导体流向中国的问题。",
+        "source": "紐約時報中文",
+        "group": "紐約時報",
+        "link": "https://cn.nytimes.com/business/20261223/ai-chips-export-us-china-eu-japan/?utm_source=RSS",
+        "category": "world",
+        "categoryLabel": "国际"
+      },
+      "sections": [
+        {
+          "key": "top",
+          "label": "要闻",
+          "articles": [
+            {
+              "title": "12月23日央行开展1170亿元隔夜逆回购操作",
+              "lead": "中新网12月23日电 据中国人民银行网站消息，2026年12月23日中国人民银行以固定利率、数量招标方式开展了1170亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下：",
+              "source": "中國新聞網",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753293.shtml",
+              "category": "top",
+              "categoryLabel": "要闻"
+            },
+            {
+              "title": "圣诞节放假期间，饮食和健身习惯会受多大影响？",
+              "lead": "糖分与脂肪大举入侵，膳食纤维却缺席——营养师与私人教练解析，这几周的放纵饮食会对我们的身体造成什么影响。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cm4ggl73k3n7o/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f820/live/0239b890-fdf8-11f1-857b-116d6e26972c.jpg"
+            },
+            {
+              "title": "英伟达如何通过游说和影响力攻势重塑人工智能规则",
+              "lead": "黄仁勋的婚外情只是故事的一部分。英伟达发起了一场隐秘且影响力深远的行动，最终导致特朗普政府的出口管制政策发生重大转变。但这场影响力行动最终也反噬了其发起者。 Kenny Holston/The New York Times 本月早些时候，英伟达首席执行官黄仁勋在众议院情报常设特别委员会的一次闭门机密听证会上作证后离开国会山。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/technology/20261222/nvidia-secretive-influence-campaign/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "直击烽火与动荡中的近代中国：《纽约时报》驻华记者往事",
+              "lead": "哈雷特·阿班在15年里共撰写了1000多篇电讯报道，多次遭到外交施压和人身攻击。其经历使他本人和《纽约时报》成为中国历史上一段动荡时期的重要见证者。 Prelinger Archives, via Getty Images",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/world/20261222/hallett-abend-nyt-china-reporting/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "财经",
+          "articles": [
+            {
+              "title": "宁夏小麦新品种“宁春73号”拍出102万元 刷新宁夏粮食作物品种转化纪录",
+              "lead": "中新网银川12月23日电 (记者 于晶)12月22日，2026年宁夏东西部科技成果转移转化与人才对接活动·第四届宁夏高校院所科技成果竞拍会在银川举办。宁夏农林科学院选育的小麦新品种“宁春73号”以102万元成交，创下宁夏粮食作物品种拍卖单项转化金额新纪录。",
+              "source": "中新網財經",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753264.shtml",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "Anthropic研究加密货币抵御量子攻击，比特币急拉超7%",
+              "lead": "Anthropic发布有关数字钱包抗量子计算安全的研究后，比特币应声反弹，但年底规模庞大的期权到期与市场流动性收缩，仍令加密市场面临多重下行压力。 12月22日纽约午后时段交易中， 比特币急涨超7%，突破4.8万美元关口。随后亚太时段继续拉升突破4.95万美元，随后涨势稍缓、截至发稿报48650美元。 与此同时，隐私币Zcash日内暴涨超30%，报301美元。",
+              "source": "華爾街見聞",
+              "group": "華爾街見聞",
+              "link": "https://wallstreetcn.com/articles/3788712",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 2
+            },
+            {
+              "title": "新一股寒潮来袭，多地气温将创今年下半年来新低",
+              "lead": "今日（12月23日），我国中东部气温稳中有升，同时新一股寒潮开始影响新疆。明天至26日，寒潮将影响中东部地区，多地气温将创今年下半年来新低，公众请注意防寒保暖。降水方面，今明天，北方多地将有降雪，南方阴雨范围较大，多以小雨雪为主，后天我国降水将明显缩减。",
+              "source": "界面新聞",
+              "group": "界面",
+              "link": "https://www.jiemian.com/article/15478568.html",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 2
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "科技",
+          "articles": [
+            {
+              "title": "宫本茂在《塞尔达传说》真人电影直面会上致敬山姆·尼尔",
+              "lead": "任天堂今天早些时候在一场特别直面会上公布了真人电影《塞尔达传说》的首支预告片，并揭晓了更多演员阵容。已故演员萨姆·尼尔在片中饰演海拉鲁国王罗姆。影片将于明年4月30日上映。 阅读全文",
+              "source": "cnBeta",
+              "group": "cnBeta",
+              "link": "https://www.cnbeta.com.tw/articles/movie/1592148.htm",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 2
+            },
+            {
+              "title": "研究人员开发出最节能的大模型",
+              "lead": "加州圣克鲁兹的研究人员开发出一种号称最节能的大模型，摒弃了计算成本极高的矩阵乘法，运行在英特尔的新神经形态芯片之上。该大模型每秒生成 100 个 token 仅需 2.5 瓦。传统​语言模型利用矩阵乘法处理信息，这一过程非常耗能。一个拥有 27 亿参数的传统大模型仅为了生成并存储下一个 token 就需要进行大约 27 亿次乘法运算，而生成每一个后续 token 时这一过程又会重复一遍。",
+              "source": "Solidot",
+              "group": "Solidot",
+              "link": "https://www.solidot.org/story?sid=86233",
+              "category": "tech",
+              "categoryLabel": "科技"
+            },
+            {
+              "title": "【IT之家开箱】REDMI Note 18 Pro Max 手机实拍：深沉蓝打底，白渐变赋予灵气",
+              "lead": "12 月 22 日，主打抗摔长续航的 REDMI Note 系列终于在年底迎来更新，IT之家提前拿到了“超大杯”款 REDMI Note 18 Pro Max，其主打卖点便是搭载了 10000mAh 超大电池，继续发力长续航赛道，追求三天一充的持久体验。先给大家分享一波它的图赏吧。 REDMI Note 18 Pro Max 初上手比较朴素，大尺寸的直板 + 直边设计，迎合主流设计的同时也给人续航上的安全感。",
+              "source": "IT之家",
+              "group": "IT之家",
+              "link": "https://www.ithome.com/1/046/053.htm",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 2
+            }
+          ]
+        },
+        {
+          "key": "world",
+          "label": "国际",
+          "articles": [
+            {
+              "title": "马斯克发文祝贺美“星舰”首次在同一任务中实现助推器及飞船回收",
+              "lead": "中新网12月23日电 综合外媒报道，美国企业家马斯克旗下美国太空探索技术公司(SpaceX)“星舰”飞船22日返回位于得克萨斯州的发射基地，最终被发射塔机械臂捕获回收，完成了第16次试飞任务。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-23/10753234.shtml",
+              "category": "world",
+              "categoryLabel": "国际",
+              "consensus": 2
+            },
+            {
+              "title": "不满前座乘客调低椅背，男子机上打人致航班折返终被判监",
+              "lead": "一名男子因不满前座乘客将椅背向后调低而挥拳打人，导致原定飞往印度的酷航客机折返新加坡。他其后还袭击了另一名乘客及一名警员。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cmd998jyeylno/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg"
+            },
+            {
+              "title": "卢特尼克在国会接受“拷问”，为芯片被走私至中国辩解",
+              "lead": "卢特尼克表示，英伟达芯片被中国获取并非商务部过错，芯片行业监管迟缓也与他无关。他将责任推给财政部和司法部等部门，但其说法未能消除两党议员的质疑。 Haiyun Jiang/The New York Times “是这样，走私总是会发生的，”商务部长霍华德·卢特尼克周四在参议院银行委员会谈及流入中国的先进人工智能芯片时说。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/usa/20261218/lutnick-nvidia-testimony-congress/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "伊朗僵局、盟友不满、中国难题：美国外交“灾难之年”？",
+              "lead": "特朗普将2026年视为展示美国实力的一年。然而一年即将告终，美国仍陷于伊朗战争泥潭，盟友对美国领导权展开静默抵制，与中国缓和关系的努力也因英伟达丑闻受挫。 Kenny Holston/The New York Times 上周，特朗普总统在佛罗里达州出席二十国集团峰会。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/usa/20261222/trump-china-iran-ukraine-world/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "文化",
+          "articles": [
+            {
+              "title": "“三星堆与金沙的宝藏”特展亮相巴黎",
+              "lead": "中新社巴黎12月22日电 (记者 李洋)“三星堆与金沙的宝藏——引人入胜的中华文明”特展当地时间22日在位于巴黎的法国吉美国立亚洲艺术博物馆亮相。",
+              "source": "中新網文化",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cul/2026/12-23/10753238.shtml",
+              "category": "culture",
+              "categoryLabel": "文化"
+            },
+            {
+              "title": "「不要政治化」可能吗？梁杰财之死，与海外华人的组织困境",
+              "lead": "2026年11月25日晚，42岁的华人厨师梁杰财在纽约地铁遇袭，九天后伤重不治。三名涉案青少年已被拘捕，警方尚未认定案件涉及种族仇恨动机。12月12日至13日，美国各地及欧洲多座城市相继举行悼念集会。端传媒联系了巴黎、阿姆斯特丹、柏林和伦敦的组织者与参与者，记录下同一场悼念在四座城市的不同样貌。当人们说「亚裔」﹑「华人」团结反对Asian Hate，这个「亚裔」﹑「华人」是谁？从 白纸 到梁杰财，这似乎是海外组织者永远的难题。",
+              "source": "端傳媒",
+              "group": "端傳媒",
+              "link": "https://theinitium.com/20261223-international-the-organizing-dilemma-of-overseas-east-asian/",
+              "category": "culture",
+              "categoryLabel": "文化",
+              "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/GettyImages-2309206973-4.jpg"
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "体育",
+          "articles": [
+            {
+              "title": "5省23支篮球队齐聚怒江大峡谷 体育为媒促“三交”",
+              "lead": "中新网云南怒江12月22日电 (和雄勇 王玉林)21日晚，2026年“民族团结杯”怒江大峡谷篮球邀请赛在云南省怒江州泸水市开幕。来自云南、湖南、四川、甘肃、青海5省的23支代表队齐聚，在奔涌的怒江之畔展开角逐，点燃峡谷赛场。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-22/10753145.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            },
+            {
+              "title": "2026年“环云南”国际公路自行车赛暨ACC格兰芬多亚洲系列赛保山站举行",
+              "lead": "中新网保山12月22日电 2026年“环云南”国际公路自行车赛暨ACC格兰芬多亚洲系列赛22日在保山展开精彩角逐。来自21支车队的国内外职业车手与骑行爱好者齐聚于此，于田园乡野间踏车寻景。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-22/10753158.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            }
+          ]
+        },
+        {
+          "key": "society",
+          "label": "民生",
+          "articles": [
+            {
+              "title": "新一股寒潮来袭多地气温将创新低 北方部分地区有降雪",
+              "lead": "中国天气网讯 今天(12月23日)，我国中东部气温稳中有升，同时新一股寒潮开始影响新疆。明天至26日，寒潮将影响中东部地区，多地气温将创今年下半年来新低，公众请注意防寒、保暖。降水方面，今明天，北方多地将有降雪，南方阴雨范围较大，多以小雨雪为主，后天我国降水将明显缩减。",
+              "source": "中新網社會",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/sh/2026/12-23/10753261.shtml",
+              "category": "society",
+              "categoryLabel": "民生",
+              "consensus": 2
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "宫本茂谈《塞尔达传说》真人电影：团队为游戏元素取舍讨论许久",
+          "lead": "《塞尔达传说》系列创始人宫本茂透露，他和任天堂花了很长时间与真人电影制作团队一起讨论，决定把系列游戏中的哪些元素搬上大银幕。 阅读全文",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "cnBeta",
+          "link": "https://www.cnbeta.com.tw/articles/movie/1592128.htm"
+        },
+        {
+          "title": "美国众议院全票通过法案，收紧芯片出口管制",
+          "lead": "331票赞成、零票反对的表决结果凸显出国会两党对中国获取先进芯片能力的担忧，也基本宣告了英伟达长达数年的游说行动以失败告终。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/usa/20261222/ai-chips-exports-bill/?utm_source=RSS"
+        },
+        {
+          "title": "BBC数据分析：霍尔木兹海峡船舶袭击密度再创新高",
+          "lead": "据报在12月14日至20日期间，有13艘船只在霍尔木兹海峡及波斯湾北部遇袭，其中大部分是运油轮。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "一塔双捕！“星舰”首次在同一任务中回收助推器及飞船，马斯克回应",
+          "lead": "马斯克表示，可重复使用是实现多行星生命的关键突破。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15478214.html"
+        },
+        {
+          "title": "芯片股拖累美股下挫，纳指跌超1%终结四连涨，原油涨超3%，黄金三连跌",
+          "lead": "美国会通过芯片管制法案，叠加英伟达信用评级遭下调，美股三大指数结束连续四个交易日的上涨，半导体、AI基础设施及存储芯片股集体走低。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3788662"
+        },
+        {
+          "title": "商务部：1-11 月消费品以旧换新带动相关商品销售超 2.2 万亿元，惠及超 2.8 亿人次",
+          "lead": "IT之家 12 月 23 日消息，今天（23 日）上午，商务部消费促进司负责人谈到了 2026 年 1-11 月我国消费市场情况。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "IT之家",
+          "link": "https://www.ithome.com/1/046/050.htm"
+        },
+        {
+          "title": "定价 12888 元，元点把迪士尼「瓦力」搬进现实，这次机器人不急着帮你干活",
+          "lead": "12 月 22 日，乐享科技旗下消费级具身智能品牌 Zeroth 元点机器人正式启动「瓦力领养计划」",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "愛范兒",
+          "link": "https://www.ifanr.com/1703809?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "title": "数说科技：向 ChatGPT 提问一次，约等于看15秒电视？",
+          "lead": "编按：「 数说科技 」是端传媒的注册免费栏目，每周三更新。从一个数字出发，用1500字解析科技话题，追踪值得关注的 AI 趋势。",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261223-tech-in-numbers-chatgpt-ai-energy-consumption/"
+        },
+        {
+          "title": "派早报：《塞尔达传说》真人电影预告公布等",
+          "lead": "小米发布 REDMI Note 18 系列，华硕 ROG 发布 CES 2027 OLED 显示器等。 查看全文",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "少數派",
+          "link": "https://sspai.com/post/121293"
+        },
+        {
+          "title": "化学家将空气中的二氧化碳转变为可回收塑料",
+          "lead": "塑料的制造和废弃处理都会向大气排放二氧化碳。日本化学家 Shohei Inoue 早在 1972 年就提出一种逆向流程",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "Solidot",
+          "link": "https://www.solidot.org/story?sid=86234"
+        },
+        {
+          "title": "美股暴跌、加息、通胀多重打击！美国12月消费者信心大跳水 创6年多来最大降幅",
+          "lead": "最新调查数据显示，今年上半月，美国消费者信心较上月大幅下挫，民众对收入、商业环境以及就业市场的短期预期明显转差。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "https://futures.eastmoney.com/news/1765,202612233962107311.html"
+        },
+        {
+          "title": "怀玉·玉折篇重看分集短评 (评论: 咒术回战 第二季)",
+          "lead": "遂意之心 评论: 咒术回战 第二季 评价: 还行",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17967925/"
+        },
+        {
+          "title": "中国时隔11年再现MERS病例：三例确诊，一人死亡",
+          "lead": "三名患者在出现症状前14天均未离开乌鲁木齐，当局也未发现他们之间的流行病学关联。三人均患有基础疾病，其中一名79岁确诊女性于本月早些时候死亡。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/china/20261222/china-mers-disease-virus-cases/?utm_source=RSS"
+        },
+        {
+          "title": "日本男子虐杀55只仓鼠拍摄「粉碎影片」被判监禁",
+          "lead": "该名36岁学校雇员被控在一处酒店房间内，与两名女子合谋杀害该55只仓鼠。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/ck1ll4vvdp8mo/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "王俊凯演唱会大电影成“贺岁档top2”，“演唱会”将成影院“第二曲线”？",
+          "lead": "当演唱会开始进入电影院，究竟只是一种依赖粉丝、乐迷圈层的阶段性产品，还是能够成为院线稳定的补充业态？",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15477532.html"
+        },
+        {
+          "title": "人类航天史首次！SpaceX星舰实现“双回收”，马斯克距离“火箭技术的圣杯”又近一步",
+          "lead": "SpaceX迎来历史性突破。全球推力最大的运载火箭“星舰”首次在同一次飞行任务中实现两级完整回收，向马斯克设想的火箭完全",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3788710"
+        }
+      ],
+      "supplement": {
+        "title": "梁杰财之死，与华人动员中的种族矛盾",
+        "lead": "上周末，美国近一百个城市的华人走上街头，举行了声势浩大的示威活动。此时距离厨师梁杰财（Jacky Liang）在纽约地铁遇害不治，以及其遇害的录像被媒体公布，过去了一周有余。这次示威活动，在悼念梁杰财的同时，也对在美华人的处境、种族关系、以及城市治安问题提出了严厉的拷问。 华人和亚裔走上街头，抗议恶行案件所暴露出的种族歧视，在美国远非第一次。",
+        "body": [
+          "上周末，美国近一百个城市的华人走上街头，举行了声势浩大的示威活动。此时距离厨师梁杰财（Jacky Liang）在纽约地铁遇害不治，以及其遇害的录像被媒体公布，过去了一周有余。",
+          "这次示威活动，在悼念梁杰财的同时，也对在美华人的处境、种族关系、以及城市治安问题提出了严厉的拷问。华人和亚裔走上街头，抗议恶行案件所暴露出的种族歧视，在美国远非第一次。",
+          "端不久前的 文章 就总结了从2016年梁彼得案到2021年亚特兰大按摩店枪击案，再到梁杰财被杀案的十年以来，华人政治动员的历史。那篇文章的最后则提出了一个我们必须回答的根本问题：沉默的华人为什么站了出来？当华人站了出来，他们在为谁发声？"
+        ],
+        "source": "端傳媒",
+        "group": "端傳媒",
+        "link": "https://theinitium.com/20261222-international-jacky-liang-and-racism/",
+        "category": "culture",
+        "categoryLabel": "文化",
+        "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/AP26352637159990.jpg"
+      },
+      "stats": {
+        "visible": 38,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 16,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "紐約時報×5",
+          "華爾街見聞×3",
+          "端傳媒×3",
+          "BBC×2",
+          "cnBeta×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 2,
+        "groupCap": 8
+      }
+    },
+    "en": {
+      "lang": "en",
+      "headline": {
+        "title": "Houthis and Yemen government trade blame after strike kills 17",
+        "lead": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+        "body": [
+          "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area."
+        ],
+        "source": "BBC News",
+        "group": "BBC",
+        "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "categoryLabel": "Top News",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b897/live/9c697230-fe24-11f1-857b-116d6e26972c.jpg",
+        "consensus": 5
+      },
+      "secondary": {
+        "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+        "lead": "The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
+        "source": "NYT World",
+        "group": "紐約時報",
+        "link": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+        "category": "world",
+        "categoryLabel": "World",
+        "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-israel-netanyahu-01-ftqp/22int-israel-netanyahu-01-ftqp-mediumSquareAt3X.jpg",
+        "consensus": 5
+      },
+      "sections": [
+        {
+          "key": "world",
+          "label": "World",
+          "articles": [
+            {
+              "title": "Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.",
+              "lead": "The Mexican authorities charged the author of a 2013 novel with inspiring a crime that took place last year.",
+              "source": "NYT World",
+              "group": "紐約時報",
+              "link": "https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-mexico-author-pmlq/22int-mexico-author-pmlq-mediumSquareAt3X.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
+              "lead": "Ministers in new Israeli government have acknowledged ‘human tragedy’ but envoy says essential goods still denied The cold has killed a 12-day-old boy in Gaza, the fifth child to die from hypothermia there this winter",
+              "source": "Guardian World",
+              "group": "Guardian",
+              "link": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://i.guim.co.uk/img/media/6b4cd4e10ad1767deb64f3ff4908b2e5131578fb/235_0_5593_4475/master/5593.jpg?width=140&quality=85&auto=format&fit=max&s=3bc215949afc4960481b878735aa2fae",
+              "consensus": 5
+            },
+            {
+              "title": "Anti-Eisenkot government protests in Israel",
+              "lead": "Thousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government.",
+              "source": "Al Jazeera",
+              "group": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
+              "category": "world",
+              "categoryLabel": "World",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "Business",
+          "articles": [
+            {
+              "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
+              "lead": "Exclusive: UK is already member of Pacific partnership and wants Milei’s government to stop threats against islands’ economy and people Britain is poised to block Argentina’s bid to join a Pacific trade deal potentially",
+              "source": "Guardian World",
+              "group": "Guardian",
+              "link": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://i.guim.co.uk/img/media/07b088f3f86725989c5b84b97b47b2078557c75c/368_0_7285_5829/master/7285.jpg?width=140&quality=85&auto=format&fit=max&s=932d767ea0c78a40e4d24aad0f858b97",
+              "consensus": 5
+            },
+            {
+              "title": "Trump says ‘no immediate plan’ to take new military action in Iran with Israel",
+              "lead": "US president confirms Washington will stop annual aid after meeting with new prime minister Gadi Eisenkot",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F1acecd52-1cd9-4864-b559-b5195c15f3e2.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+              "consensus": 5
+            },
+            {
+              "title": "Roblox sued for 'empty promises' over child safety",
+              "lead": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+              "source": "BBC Business",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "Technology",
+          "articles": [
+            {
+              "title": "China and EU criticise US move to restrict AI chip exports",
+              "lead": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+              "source": "BBC News",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "China’s scrappy AI industry rewires for a world without Nvidia chips",
+              "lead": "The fear is that being cut off from Nvidia's most advanced chips will cost China the artificial intelligence race.",
+              "source": "Japan Times",
+              "group": "Japan Times",
+              "link": "https://www.japantimes.co.jp/business/2026/12/23/tech/china-ai-industry-without-nvidia/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/23/580631.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+              "lead": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "articles": [
+            {
+              "title": "The coach leaving his hometown club for the unknown in Romania",
+              "lead": "Coventry coach Alex Rae on his decision to quit the Champ title contenders for Rapid Bucharest in Romania.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwdrrl74mkj6o?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5620/live/82f2a710-fd69-11f1-9a65-0bf1ce1069b4.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Court upholds Rubiales conviction over World Cup kiss",
+              "lead": "Spain's Supreme Court upholds the conviction of former football federation president Luis Rubiales who was found guilty of sexually assaulting national team captain Jenni Hermoso.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "'He's been running around like a young lad' - Henderson set for Ulster return",
+              "lead": "Ulster captain Iain Henderson could make his long-awaited return from injury in Sunday's United Rugby Championship against Connacht.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/crkgg9ql9j8xo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d06c/live/9cacadd0-fe05-11f1-8035-77e944f4cbcf.jpg"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "Culture",
+          "articles": [
+            {
+              "title": "Sweating It Out: The Best Home Saunas to Try Out The Latest Wellness Craze",
+              "lead": "Home saunas, once relegated to the Hollywood elite, have become increasingly more mainstream alongside the popularity of the overarching wellness industry.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/shopping/news/best-home-saunas-buy-online-1235955729/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2024/03/Screen-Shot-2024-03-29-at-3.42.07-PM.png",
+              "consensus": 5
+            },
+            {
+              "title": "‘Tomb Raider: Legacy of Atlantis’ Star on Reloading Croft Manor for Remake, How Lara’s Origin Story Is a ‘Perfect Swan Dive’ Into ‘Catalyst’ Game",
+              "lead": "“Tomb Raider” fans are less than two months away from the release of “Legacy of Atlantis,” a reimagined version of the iconic video game franchise’s original 1996 title.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/gaming/news/tomb-raider-legacy-of-atlantis-lara-croft-manor-catalyst-1236983098/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/Tomb-Raider-Legacy-of-Atlantis.png",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "science",
+          "label": "Science",
+          "articles": [
+            {
+              "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+              "lead": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+              "lead": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+              "category": "science",
+              "categoryLabel": "Science"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+          "lead": "The strikes on bridges come as Ukraine says it has successfully",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+          "lead": "Nvidia chips were found this year in Iranian drones that were used to",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "NYT World",
+          "link": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html"
+        },
+        {
+          "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+          "lead": "US president welcomes new Israeli prime minister to Mar-a-Lago",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Guardian World",
+          "link": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
+        },
+        {
+          "title": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
+          "lead": "Researchers at METR say tech company’s most advanced models are",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1"
+        },
+        {
+          "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
+          "lead": "Condos still offer a more affordable path to homeownership than",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html"
+        },
+        {
+          "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+          "lead": "Officials say one person was killed in a ballistic missile attack on",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss"
+        },
+        {
+          "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+          "lead": "Astronauts aboard the International Space Station will conduct two",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/"
+        },
+        {
+          "title": "US Congress passes bill to ban prediction market bets on war and death",
+          "lead": "US lawmakers drew an explicit red line against bets about war",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "SCMP",
+          "link": "https://www.scmp.com/news/us/politics/article/3379047/us-congress-passes-bill-ban-prediction-market-bets-war-and-death"
+        },
+        {
+          "title": "How the Nvidia scandal rattled the US in the AI race with China",
+          "lead": "A romantic affair, an alleged spy and microchips smuggled to China…",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "France24",
+          "link": "https://www.france24.com/en/business/20261222-how-the-nvidia-scandal-rattled-the-us-in-the-ai-race-with-china"
+        },
+        {
+          "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+          "lead": "Developers can now delegate coding tasks, review pull requests",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+        },
+        {
+          "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
+          "lead": "Nintendo is capping off The Legend of Zelda 's 40th anniversary in a",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer"
+        },
+        {
+          "title": "Taylor Sheridan Refuses to Attend Premieres in Los Angeles Because of Hollywood’s ‘Corrupting, Superficial Nature’",
+          "lead": "One of Hollywood’s biggest hitmakers would rather not step foot in",
+          "category": "culture",
+          "categoryLabel": "Culture",
+          "source": "Variety",
+          "link": "https://variety.com/2026/tv/news/taylor-sheridan-refuses-la-premieres-hollywood-1236983078/"
+        },
+        {
+          "title": "This bacteria-powered computer gets more powerful as it grows",
+          "lead": "Scientists have created a living computer that uses rapidly",
+          "category": "science",
+          "categoryLabel": "Science",
+          "source": "ScienceDaily",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm"
+        },
+        {
+          "title": "Democrats vow to block Trump administration’s cut-price sale of Red Cross HQ",
+          "lead": "Incoming congressional representatives pledge to fight ‘self-dealing’",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/08d6c2f7-a5a5-47fa-bd1a-ffc2865f2af8?syn-25a6b1a6=1"
+        },
+        {
+          "title": "AI export curbs hit global chip stocks, spark diplomatic pushback",
+          "lead": "Wall Street looks set for a mixed open on Tuesday",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html"
+        },
+        {
+          "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+          "lead": "This week, Congress unanimously passed a sweeping package of AI chip",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/"
+        }
+      ],
+      "supplement": {
+        "title": "MCU Will ‘Simplify Down to a Singular Universe’ After ‘Avengers: Secret Wars’ Reset, Vows Marvel Boss Kevin Feige",
+        "lead": "With the record-breaking release of “Avengers: Doomsday” underway and “Secret Wars” coming in one year, the Marvel Cinematic Universe’s divisive exploration of the multiverse is officially coming to an end.",
+        "body": [
+          "With the record-breaking release of “Avengers: Doomsday” underway and “Secret Wars” coming in one year, the Marvel Cinematic Universe’s divisive exploration of the multiverse is officially coming to an end.",
+          "That means a franchise-wide reset is on the way post-“Secret Wars,” which is what Marvel Studios boss Kevin Feige has been touting in various interviews […]"
+        ],
+        "source": "Variety",
+        "group": "Variety",
+        "link": "https://variety.com/2026/film/news/mcu-simplify-one-universe-avengers-secret-wars-reset-kevin-feige-1236983205/",
+        "category": "culture",
+        "categoryLabel": "Culture",
+        "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD020_308844-e1797975136834.jpg",
+        "consensus": 5
+      },
+      "stats": {
+        "visible": 35,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 19,
+        "maxGroupShare": 17,
+        "categories": 7,
+        "topGroups": [
+          "BBC×6",
+          "Variety×4",
+          "ScienceDaily×3",
+          "紐約時報×2",
+          "Guardian×2",
+          "Al Jazeera×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  },
+  "meta": {
+    "generatedAt": "2026-12-23T01:59:46.031Z",
+    "sources": {
+      "configured": 36,
+      "ok": 36,
+      "zhSources": 20,
+      "enSources": 16,
+      "failed": []
+    },
+    "funnels": {
+      "zh": {
+        "fetched": 799,
+        "lang": 455,
+        "fresh": 373,
+        "denoised": 373,
+        "deduped": 353
+      },
+      "en": {
+        "fetched": 799,
+        "lang": 344,
+        "fresh": 311,
+        "denoised": 306,
+        "deduped": 299
+      }
+    },
+    "layout": {
+      "zh": {
+        "visible": 38,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 16,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "紐約時報×5",
+          "華爾街見聞×3",
+          "端傳媒×3",
+          "BBC×2",
+          "cnBeta×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 2,
+        "groupCap": 8
+      },
+      "en": {
+        "visible": 35,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 19,
+        "maxGroupShare": 17,
+        "categories": 7,
+        "topGroups": [
+          "BBC×6",
+          "Variety×4",
+          "ScienceDaily×3",
+          "紐約時報×2",
+          "Guardian×2",
+          "Al Jazeera×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  }
+}

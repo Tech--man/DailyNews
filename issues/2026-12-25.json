@@ -1,0 +1,913 @@
+{
+  "issue": 101,
+  "date": "2026-12-25",
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "lunar": {
+    "zh": "农历冬月十七 · 冬至",
+    "en": "17th day of the 11th lunar month · Winter Solstice"
+  },
+  "editions": {
+    "zh": {
+      "lang": "zh",
+      "headline": {
+        "title": "硕博培养新模式！“学位+急需高层次人才培养专项”管理办法来了",
+        "lead": "近日，国务院学位委员会印发《“学位+急需高层次人才培养专项”管理办法(试行)》。这意味着，面向博士、硕士研究生的人才培养模式又多了一种新探索。什么是“学位+急需高层次人才培养专项”？有哪些特点？",
+        "body": [
+          "近日，国务院学位委员会印发《“学位+急需高层次人才培养专项”管理办法(试行)》。",
+          "这意味着，面向博士、硕士研究生的人才培养模式又多了一种新探索。",
+          "什么是“学位+急需高层次人才培养专项”？有哪些特点？"
+        ],
+        "source": "中國新聞網",
+        "group": "中新社",
+        "link": "https://www.chinanews.com.cn/edu/2026/12-25/10754560.shtml",
+        "category": "top",
+        "categoryLabel": "要闻",
+        "consensus": 2
+      },
+      "secondary": {
+        "title": "梁杰财之死令我最难以释怀的一点",
+        "lead": "语言隔阂塑造着我们看待彼此的方式。用第二语言英语生活的梁杰财在生命的最后时刻是否曾说过什么？他的话又是否会有人愿意倾听？ Charly Triballeau/Agence France-Presse &mdash; Getty Images",
+        "source": "紐約時報中文",
+        "group": "紐約時報",
+        "link": "https://cn.nytimes.com/opinion/20261224/liang-jiecai-jacky-language/?utm_source=RSS",
+        "category": "world",
+        "categoryLabel": "国际"
+      },
+      "sections": [
+        {
+          "key": "top",
+          "label": "要闻",
+          "articles": [
+            {
+              "title": "最高人民法院发布《人民法院工作发展“十五五”规划（2026—2030年）》",
+              "lead": "为扎实推进“十五五”时期人民法院各项工作，更好发挥司法服务保障经济社会发展职能作用，结合人民法院工作实际，最高人民法院近日印发《人民法院工作发展“十五五”规划(2026—2030年)》。",
+              "source": "中國新聞網",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754583.shtml",
+              "category": "top",
+              "categoryLabel": "要闻"
+            },
+            {
+              "title": "格鲁吉亚颁令禁止代孕 一对中国夫妇设法带胚胎逃难",
+              "lead": "自12月初起，在格鲁吉亚安排代孕或招募代孕母亲均属犯罪，最高可判处六年监禁。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cqwyy9pexn9wo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f9c7/live/089b86c0-fb03-11f1-a65e-c357c97eeb8b.jpg"
+            },
+            {
+              "title": "美国接管委内瑞拉：“准殖民”、交易和被遗忘的民主",
+              "lead": "马杜罗政权倒台一年后，委内瑞拉实际上已成为美国的附庸国。特朗普边缘化该国民主反对派领导人，将民主过渡搁置一旁，把重心放在石油交易和私下达成的合同上。 Todd Heisler/The New York Times 今年早些时候，委内瑞拉代理总统德尔西·罗德里格斯在米拉弗洛雷斯宫。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/world/20261224/venezuela-trump-maduro-rodriguez-oil/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "美国「史上最强」AI晶片出口管制法案在东南亚的三个「不可能」",
+              "lead": "专家警告，现有的漏洞和海关执法面临的挑战，将削弱美国限制向中国销售晶片的努力。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/c6799npy208ro/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg"
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "财经",
+          "articles": [
+            {
+              "title": "当电力装备遇上算力浪潮 如何把传统优势转化为“新动能”",
+              "lead": "在一座百兆瓦级算力园区里，电费约占运维成本的60%。",
+              "source": "中新網財經",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754485.shtml",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "机器人启动“涨价”叙事？暴涨后机器人板块回调整固，拓普集团跌超3%，机器人ETF汇添富(159213)指数跌1%！月之暗面组建具身智能研究团队",
+              "lead": "岁末年初，机器人板块再度火热，昨日机器人ETF汇添富（159213）标的指数为代表的机器人板块收涨近5%，今日（12.25）回调整固，机器人ETF汇添富（159213）标的指数低开，现跌1%。",
+              "source": "界面新聞",
+              "group": "界面",
+              "link": "https://www.jiemian.com/article/15487637.html",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "知名科技投资人：AI攻击激增，网络安全成2027年顶级投资主题",
+              "lead": "随着人工智能技术大幅降低网络攻击门槛，网络安全板块正引发机构资金的高度关注。知名科技投资人、FirstMark Capital创始合伙人Rick Heitzmann将网络安全列为2027年首要投资主题，旗下机构已在该板块积极布局。他预计，AI驱动的攻击频率上升将持续推动行业需求扩张，并带动板块并购加速。 据CNBC报道，Heitzmann于12月22日（周二）接受该媒体采访时表示，AI技术的扩散正在同步壮大攻击方的力量。",
+              "source": "華爾街見聞",
+              "group": "華爾街見聞",
+              "link": "https://wallstreetcn.com/articles/3788874",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 2
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "科技",
+          "articles": [
+            {
+              "title": "美国国会不顾总统否决威胁 继续推进更严格的芯片法案",
+              "lead": "据政治新闻网站Politico 12月24日报道，两党议员表示，他们已着手为明年准备更严厉的芯片法案。本周国会刚向总统特朗普递交了一项限制半导体出口的重要一揽子法案，特朗普有可能否决该法案；中国也威胁要采取报复措施。但报道指出，这两点都不会减缓由英伟达丑闻推动的立法行动。 阅读全文",
+              "source": "cnBeta",
+              "group": "cnBeta",
+              "link": "https://www.cnbeta.com.tw/articles/tech/1592492.htm",
+              "category": "tech",
+              "categoryLabel": "科技"
+            },
+            {
+              "title": "盖世小鸡 × 《人中之龙》联名款 G7 Pro 手柄国行上市，549 元",
+              "lead": "IT之家 12 月 25 日消息，盖世小鸡 (GameSir) 与世嘉经典游戏 IP《人中之龙》（如龙）合作推出的联名款 G7 Pro 手柄现已在国行渠道上市， 标价为 549 元 。 这款 XBOX 授权控制器主体采用经典银红配色，装饰以“堂岛之龙”图案，ABXY 字符刻印也与游戏日本黑道主题相契合；充电底座则反以红色为主并配有银色的东城会徽记。",
+              "source": "IT之家",
+              "group": "IT之家",
+              "link": "https://www.ithome.com/1/047/301.htm",
+              "category": "tech",
+              "categoryLabel": "科技"
+            },
+            {
+              "title": "早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨",
+              "lead": "OpenAI 披露 AI「结婚」细节：用中文求婚、办婚礼，还养了个「女儿」 曝京东方获批量产 iPad Air OLED 高盛：明年消费电子还要涨价 曝 SpaceX 计划在 2027 年采购约 2500 亿美元英伟达芯片 荷兰法院裁定 Meta 立即停售 Ray-Ban 与 Oakley 智能眼镜 Euro NCAP 2026 新规下，多款中国车型获五星安全评级 追觅确认参加 CES 2027",
+              "source": "愛范兒",
+              "group": "愛范兒",
+              "link": "https://www.ifanr.com/1704501?utm_source=rss&utm_medium=rss&utm_campaign",
+              "category": "tech",
+              "categoryLabel": "科技"
+            }
+          ]
+        },
+        {
+          "key": "world",
+          "label": "国际",
+          "articles": [
+            {
+              "title": "俄乌节日停火首日互指违规 监督机制与停火安排仍存分歧",
+              "lead": "当地时间12月24日，俄乌进入新一轮短期节日停火。乌方称前线多数方向局势平静，但仍有炮击、无人机袭击等违规事件；俄国防部则通报记录到数百起乌方违反停火的行为。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754514.shtml",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "佳节当前 美国太空总署分享「圣诞树」星团影像",
+              "lead": "这些恒星犹如色彩缤纷、闪闪发光的装饰品，钱德拉天文台观测到它们透过气体和尘埃云发出光芒。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/c62ee7ppk04ko/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8da9/live/e0bcb2c0-ff9c-11f1-ac92-95e673322aa2.jpg"
+            },
+            {
+              "title": "原神风特攻队队员去世，曾出版回忆录称“被诱骗去自杀”",
+              "lead": "大馆和夫曾执行七次神风特攻队自杀任务均幸存生还，他在回忆录中写道，自己“从未真正怀揣过为日本捐躯之类的崇高念头”，他和战友们“没有一个人会自己决定去死”。 Noriko Hayashi for The New York Times 青少年时期身着制服的海军飞行员大馆和夫。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/obits/20261224/kazuo-odachi-dead/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "美国企业担心中国会再次切断稀土供应",
+              "lead": "美国国会通过收紧芯片出口的法案，让美中之间脆弱的贸易休战面临考验。北京威胁若该法案正式成为法律将“予以反制”，一些美国企业担忧中国可能会再次切断稀土供应。 Maxim Shemetov/Reuters 中国国家博物馆展出的稀土材料。美国制造商正在落实替代来源，以应对中国可能切断稀土和磁体出口的情况。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/business/20261224/us-manufacturers-rare-earths-china/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "炸鸡、草莓蛋糕和约会：日本人怎么过圣诞节？",
+              "lead": "日本虽仅约1%人口为基督徒，却以炸鸡、草莓蛋糕与圣诞灯光打造节日仪式感：从家庭聚餐到情侣约会，甚至单身者的「一人圣诞」都是日式圣诞节的风景。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cmd66vjy7jz7o/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/aa94/live/b1960f40-faa7-11f1-85a8-35c443523bff.jpg"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "文化",
+          "articles": [
+            {
+              "title": "展望2027地缘政治大事：两岸热战？伊朗重新升温？",
+              "lead": "2026年的一大主轴，正在于强人们引发一连串风暴，但结果经常「回到原点」：美国至今依然深陷伊朗泥淖，无法逼迫伊朗政权倒台或妥协，陷入许多分析家所谓「没有战争但也没有和平」的困局──但与此同时，原油价格倒也未走向灾难性高价，反而在年末陆续回稳，甚至让许多投资分析家预测能在明年重回战前低价水准。同时，俄罗斯在乌克兰战线也迟迟并无进展，占领土地面积和2025年几乎完全相同，只差了千分之二。",
+              "source": "端傳媒",
+              "group": "端傳媒",
+              "link": "https://theinitium.com/20261225-international-geopolitical-prospect-of-2027/",
+              "category": "culture",
+              "categoryLabel": "文化",
+              "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/GettyImages-2296923378-copy-2.jpg"
+            },
+            {
+              "title": "人文故事叙温情 徐悲鸿纪念馆推出“意纸喵趣——大师与猫”展览",
+              "lead": "中新网北京12月24日电 (记者 徐婧)徐悲鸿纪念馆“意纸喵趣——大师与猫”展览将于25日开展。展览聚焦近现代文艺巨匠与猫咪的不解情缘，系统梳理徐悲鸿、老舍、郭沫若等名家的写猫、画猫、咏猫作品与人文故事，让经典艺术贴近大众、温暖生活。",
+              "source": "中新網文化",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cul/2026/12-24/10754374.shtml",
+              "category": "culture",
+              "categoryLabel": "文化"
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "体育",
+          "articles": [
+            {
+              "title": "2026年霞台“乡BA”邀请赛在福建霞浦开赛",
+              "lead": "中新网宁德12月24日电 (吴允杰)24日晚，“篮情霞浦 梦系两岸”2026年霞台“乡BA”邀请赛在福建省宁德市霞浦县开赛，来自宁德、台湾的8支队伍以赛会友，通过青年体育互动，搭建两岸交流平台。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-24/10754435.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            },
+            {
+              "title": "吉林推出十项便利措施保障大冬会出入境",
+              "lead": "中新网长春12月24日电 (记者 张瑶)吉林省公安厅出入境管理总队24日介绍，正式推出贯穿落地、停留、离境全链条的十项便利化措施，为长春2027第33届世界大学生冬季运动会(下称“大冬会”)提供出入境服务保障。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-24/10754336.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            }
+          ]
+        },
+        {
+          "key": "society",
+          "label": "民生",
+          "articles": [
+            {
+              "title": "AI跑得快，就业影响评估不能慢",
+              "lead": "中央经济工作会议明确提出，要加强对人工智能就业影响的监测评估和有效应对。这一看似具体的工作安排，实则触及技术进步与就业民生的深层次关系——技术越先进、跑得越快，越需要有一套看得见、算得清、跟得上的综合评估机制，用于判断它究竟是在减少岗位还是在创造岗位，是在抬高还是降低就业门槛。",
+              "source": "中新網社會",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/sh/2026/12-25/10754502.shtml",
+              "category": "society",
+              "categoryLabel": "民生"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "黎智英住院消息传出后 英美台重提要求北京放人",
+          "lead": "黎智英的家人曾多次警告，他在狱中服刑期间健康状况不断恶化。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/cmrll8166ez2o/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "连续14周高于7%，美国30年期房贷利率回升至7.21%，高利率或延续至明年9月",
+          "lead": "美国30年期固定利率按揭贷款平均利率连续第14周维持在7%以上，购房可负担性压力持续加剧。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3788869"
+        },
+        {
+          "title": "有色ETF鹏华(159880)、工业有色ETF鹏华(159162)标的指数均涨近1%，相关部门进一步规范稀土领域政策",
+          "lead": "稀土永磁板块开盘拉升，消息面上，为贯彻落实《国务院办公厅关于进一步规范行政裁量权基准制定和管理工作的意见》",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15487669.html"
+        },
+        {
+          "title": "图片中的2026年",
+          "lead": "在世界各地记录战争、抗议活动和自然灾害的摄影记者令我们得以窥见震撼世界的动荡与暴力，也带我们经历狂欢时刻和令人心生敬畏的瞬间。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/world/20261223/year-in-pictures/?utm_source=RSS"
+        },
+        {
+          "title": "比特币逼近5万美元 市场对量子计算威胁的担忧缓解",
+          "lead": "随着油价回落和科技股反弹提振风险偏好，比特币两周来首次逼近5万美元，延续了温和复苏的势头。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "cnBeta",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1592518.htm"
+        },
+        {
+          "title": "总市值 8 个月上涨 33%！AI 药物研发带火超百家生命科技企业",
+          "lead": "IT之家 12 月 25 日消息，AI 药物研发热潮正在为生命科学设备行业带来新的增长预期。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "IT之家",
+          "link": "https://www.ithome.com/1/047/289.htm"
+        },
+        {
+          "title": "数百篇论文包含随机生成的数据",
+          "lead": "冯·诺依曼（John von Neumann）曾写过，凡是试图用算术方法生成随机数的人，都是有罪的。原因是计算机生成的随机数并非真随机数。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "Solidot",
+          "link": "https://www.solidot.org/story?sid=86247"
+        },
+        {
+          "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
+          "lead": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等 查看全文",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "少數派",
+          "link": "https://sspai.com/post/121513"
+        },
+        {
+          "title": "AI武器化风险升温！知名科技投资人：网络安全是2027年头号投资主题",
+          "lead": "一位以早期投资Airbnb（ 爱彼迎 ）和Shopify而闻名的科技投资人， 将 网络安全 列为其2027年的头号投资主题 。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "https://finance.eastmoney.com/news/1344,202612253963963673.html"
+        },
+        {
+          "title": "南韩大学生为何串连示威？大法院长弹劾案引爆青年反弹共同民主党｜Whatsnew",
+          "lead": "两年前的冬夜，南韩国会前聚集大批年轻民众，抗议时任保守派总统尹锡悦宣布紧急戒严。两年后，年轻人再度走上街头，高喊守护民主的口号，但这一次",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261224-whatsnew-korea-student-protest-chieh-justice-impeachment/"
+        },
+        {
+          "title": "2027 款极氪 001 预售开启！外观六年没变，它还能靠什么赢",
+          "lead": "在国内新能源市场，一款主力车型能把同一套外观用上三年，已经不算常见。极氪 001 却把这个时间拉长到了六年。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "愛范兒",
+          "link": "https://www.ifanr.com/1704472?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "title": "历史事实与政治想象——韩国电影《暗杀者们》的史实考证 (评论: 暗杀者们)",
+          "lead": "琛 评论: 暗杀者们 评价: 很差",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17970894/"
+        },
+        {
+          "title": "中国「想你」路牌遭官媒批评 网红打卡能否真正带动旅游？",
+          "lead": "有旅游学者及业界人士向BBC中文分析，这类文宣虽然受到质疑，但因容易吸引游客打卡、制作成本低，仍有一定吸引力。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/cm5yy5p1ry5eo/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "无视芯片股承压，美股指两连阳，Anthropic一度涨近6%，中概股走强，稀土股由跌转涨",
+          "lead": "尽管芯片出口管制再度引发市场担忧，但投资者仍在假期前买入此前遭到抛售的科技股，市场风险偏好有所修复。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3788839"
+        },
+        {
+          "title": "国家药监局批准2款中药创新药上市",
+          "lead": "",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15487651.html"
+        },
+        {
+          "title": "时报旅行版编辑部精选：2026年最爱旅游目的地",
+          "lead": "一趟精彩的横跨美国之旅、一个在北欧度过的凉爽夏天、一次在韩国济州岛的难忘徒步……时报旅行版的记者和编辑回顾了2026年最令他们难忘的平凡和非",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/travel/20261224/best-places-trips-vacations-2026/?utm_source=RSS"
+        }
+      ],
+      "supplement": {
+        "title": "「请问总编」：直面人生黑暗面",
+        "lead": "如果能向总编辑提一个问题，你会问什么？端传媒推出会员限定活动 「请问总编」 线上记者会，邀请你来提问。无论是希望我们持续追踪的议题、值得关注的新闻切角，或是对编辑工作的好奇，都欢迎告诉我们。 请问总编，会直面人生黑暗面的人是温柔的。何谓能够直面人生黑暗面？是能接受失败吗？还是接受各种不同样貌的人，即便不符合预期？ 嗨，读者好。 你说的应该是我在写驻场计划第二期三位评论人时，对 袁长庚的介绍 。",
+        "body": [
+          "如果能向总编辑提一个问题，你会问什么？端传媒推出会员限定活动 「请问总编」 线上记者会，邀请你来提问。无论是希望我们持续追踪的议题、值得关注的新闻切角，或是对编辑工作的好奇，都欢迎告诉我们。请问总编，会直面人生黑暗面的人是温柔的。何谓能够直面人生黑暗面？是能接受失败吗？还是接受各种不同样貌的人，即便不符合预期？",
+          "嗨，读者好。你说的应该是我在写驻场计划第二期三位评论人时，对 袁长庚的介绍 。我写东西的时候字会哗啦哗啦一直自己蹦出来，所以我还真的不一定能立刻答出来是甚么意思。所以你问得真好。小时候我看过一个新闻，印象很深。一个人跳楼，死了，也压死了另一位中年阿姨。那位阿姨命很苦，贫穷﹑失婚，一个人打几份工带大了女儿，几年前患癌，好不容易捡回来一条命，女儿又快大学毕业，一切眼看著要变好，然后一个无聊的下午，在香港一条公共屋邨的楼下，别人的失意在数秒间压死了她。",
+          "那时候我觉得好震惊。人生岂能如此荒谬，不符逻辑？我一直是聪明的孩子，但孩子的脑袋就是有一种强烈要世界make sense的欲望。她那么努力，为何世界如此回报她？长大后，我读了一些政治学﹑社会学，仍念念不忘小时候在报上占了小小版位的那则社会新闻。我坚信一切肯定有理性﹑系统的解释。例如，贫贱夫妻难免离异，需要打几份工才能过日子是因为工作零散化和缺乏社会支援，工作劳累当然容易患病，公共屋邨社会问题特别多。至于为甚么是她，因为前一秒后一秒压死另一个人，或许故事都大同小异。"
+        ],
+        "source": "端傳媒",
+        "group": "端傳媒",
+        "link": "https://theinitium.com/20261225-notes-from-eic-gazing-into-the-abyss/",
+        "category": "culture",
+        "categoryLabel": "文化",
+        "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/AP26334692830754.jpg"
+      },
+      "stats": {
+        "visible": 39,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 16,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "紐約時報×4",
+          "BBC×4",
+          "華爾街見聞×3",
+          "端傳媒×3",
+          "cnBeta×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 2,
+        "groupCap": 8
+      }
+    },
+    "en": {
+      "lang": "en",
+      "headline": {
+        "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+        "lead": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he",
+        "body": [
+          "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI chips and chipmaking equipment.",
+          "The new US restrictions had been unanimously approved by Congress and prompted ⁠by the scandal involving Jensen Huang, AI chip leader Nvidia’s CEO.",
+          "Continue reading..."
+        ],
+        "source": "Guardian World",
+        "group": "Guardian",
+        "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+        "category": "tech",
+        "categoryLabel": "Technology",
+        "image": "https://i.guim.co.uk/img/media/d3a7866cee00d701a5d12b00ded213298af4ce35/1492_1554_4937_3950/master/4937.jpg?width=140&quality=85&auto=format&fit=max&s=d7c2747d00c45c31ded8bbf476b5eb53",
+        "consensus": 5
+      },
+      "secondary": {
+        "title": "Trump set to impose export controls on AI chips to China",
+        "lead": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce",
+        "source": "Financial Times",
+        "group": "FT",
+        "link": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+        "category": "tech",
+        "categoryLabel": "Technology",
+        "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ff1f9421e-bb80-415c-9b2e-6fd68841335b.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+        "consensus": 5
+      },
+      "sections": [
+        {
+          "key": "world",
+          "label": "World",
+          "articles": [
+            {
+              "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
+              "lead": "Tens of thousands of flights delayed amid heavy rain in north-east and blizzard-like conditions in midwest Holiday travelers in the central and eastern US saw their plans snarled by a stormy Christmas Eve that delayed",
+              "source": "Guardian World",
+              "group": "Guardian",
+              "link": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://i.guim.co.uk/img/media/6764b66f71ac1c270628e35077c376bbb072319c/388_0_3878_3103/master/3878.jpg?width=140&quality=85&auto=format&fit=max&s=59b04497af7f08d6d87af4c3b08eb5ae",
+              "consensus": 5
+            },
+            {
+              "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
+              "lead": "Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.",
+              "source": "NYT World",
+              "group": "紐約時報",
+              "link": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://static01.nyt.com/images/2026/12/14/multimedia/00int-deportations-01-pvtj/00int-deportations-01-pvtj-mediumSquareAt3X.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "LeBron James divests in youth league to preserve relationship with Nike",
+              "lead": "Nike said on Thursday James had already divested his interest in the league and would remain a lifetime endorser.",
+              "source": "Japan Times",
+              "group": "Japan Times",
+              "link": "https://www.japantimes.co.jp/sports/2026/12/25/basketball/nba/lebron-james-nike-deal/",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/581059.JPG",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "Business",
+          "articles": [
+            {
+              "title": "Democrats say they will oppose any US military action in Cuba",
+              "lead": "Donald Trump has escalated the rhetoric against the communist island and weighed launching strikes",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F3040c423-ebe5-43b5-a4d2-9c0ccd71c7b9.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+              "consensus": 5
+            },
+            {
+              "title": "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy",
+              "lead": "Treasury yields are little changed on Thursday as investors weigh the level of inflation and the state of the economy. Trading ends early for Christmas Eve.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
+              "category": "business",
+              "categoryLabel": "Business",
+              "consensus": 5
+            },
+            {
+              "title": "Chris Mason: How a chart about disposable income helps explain politics now",
+              "lead": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
+              "source": "BBC Business",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3227/live/56e8a890-fee5-11f1-857b-116d6e26972c.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "Technology",
+          "articles": [
+            {
+              "title": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation",
+              "lead": "The development raises the prospect of renewed trade tensions between the world's two biggest economies.",
+              "source": "Japan Times",
+              "group": "Japan Times",
+              "link": "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/581050.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+              "lead": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
+              "source": "TechCrunch",
+              "group": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            },
+            {
+              "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+              "lead": "With a Disney Plus gift card, your giftee can stream the new season of Star Wars: Ahsoka when it premieres on January 20th. | Image: Lucasfilm The window for getting gifts delivered in time for Christmas is rapidly",
+              "source": "The Verge",
+              "group": "The Verge",
+              "link": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "articles": [
+            {
+              "title": "Liverpool coach Andoni Iraola searching for more consistency in first season",
+              "lead": "The Merseysiders are fourth in the Premier League standings, just two points adrift of second-place Manchester City.",
+              "source": "Japan Times",
+              "group": "Japan Times",
+              "link": "https://www.japantimes.co.jp/sports/2026/12/25/soccer/liverpool-adoni-iraola-consistency/",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/581072.JPG",
+              "consensus": 5
+            },
+            {
+              "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
+              "lead": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e52b/live/35ee9f40-fc75-11f1-83aa-1be806eb3ef7.png",
+              "consensus": 2
+            },
+            {
+              "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
+              "lead": "BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a63/live/d7dc3750-fd5f-11f1-b462-6bbda1ac84cb.png"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "Culture",
+          "articles": [
+            {
+              "title": "Peacock’s ‘The Traitors’ Season Premiere and Ariana Grande Concert Film to Get Special Airings on NBC",
+              "lead": "Santa Peacock is leaving an Ariana Grande and “Traitors” surprise in the NBC stockings. NBC was set to announce on Christmas Eve that Ariana Grande’s “The Eternal Sunshine Tour,” currently streaming on Peacock",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/tv/news/ariana-grande-concert-film-traitors-premiere-peacock-nbc-1236984135/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/Traitors-Ariana-Grande.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "‘Werwulf’ Director Robert Eggers on the Movie’s Disturbing Transformation Scene and Why It’s a Great Christmas Film",
+              "lead": "Writer-director Robert Eggers has returned for the holidays with the feel-bad movie of the year. Two years after the Christmas Day release of the blood-drenched romance “Nosferatu",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/film/features/werwulf-robert-eggers-transformation-christmas-release-date-1236976810/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/MCDWERW_UC025.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "science",
+          "label": "Science",
+          "articles": [
+            {
+              "title": "Scientists discover a surprisingly human trait in baboons",
+              "lead": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+              "lead": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+              "lead": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
+              "category": "science",
+              "categoryLabel": "Science"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+          "lead": "Alongside travel disruption, flood warnings were in place for coastal",
+          "category": "society",
+          "categoryLabel": "Society",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+          "lead": "Altman says US would benefit from ‘clear direction from the federal",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Guardian World",
+          "link": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai"
+        },
+        {
+          "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
+          "lead": "The first of three brief holiday cease-fires brokered by President",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "NYT World",
+          "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html"
+        },
+        {
+          "title": "Trump family crypto ventures hard hit in digital assets slump",
+          "lead": "Roughly $8.5bn has been wiped off the value of projects in which the",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1"
+        },
+        {
+          "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+          "lead": "The divestment comes as Democrats prepare to investigate the UAE’s",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
+        },
+        {
+          "title": "In call with Macron, Iranian president rejects cyberattack accusations",
+          "lead": "French president urges Tehran to stop 'hostile actions' as Paris",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss"
+        },
+        {
+          "title": "France's presidential election: Shorter campaigns \"favour better-known candidates\"",
+          "lead": "France’s government decided on Wednesday to bring forward next year’s",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "France24",
+          "link": "https://www.france24.com/en/video/20261224-france-s-presidential-election-shorter-campaigns-favour-better-known-candidates"
+        },
+        {
+          "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+          "lead": "Ukraine and Russia began the first of three holiday ceasefires with",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "SCMP",
+          "link": "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins"
+        },
+        {
+          "title": "Au Revoir, ‘Emily in Paris’: Why Netflix’s Unrepentant Ode to Capitalism Was, Unfortunately, the Show of Our Time",
+          "lead": "SPOILER ALERT: This article contains light spoilers for the final",
+          "category": "culture",
+          "categoryLabel": "Culture",
+          "source": "Variety",
+          "link": "https://variety.com/2026/tv/columns/emily-in-paris-series-finale-review-netflix-1236983207/"
+        },
+        {
+          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+          "lead": "\"Models are now smarter than people in some important ways",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+        },
+        {
+          "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+          "lead": "After the US passed sweeping export controls to crack down on Chinese",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/"
+        },
+        {
+          "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+          "lead": "Without providing answers about whether it was Elon Musk",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"
+        },
+        {
+          "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+          "lead": "A five-minute conversation with an AI chatbot convinced nearly one in",
+          "category": "science",
+          "categoryLabel": "Science",
+          "source": "ScienceDaily",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
+        },
+        {
+          "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+          "lead": "The stars, resembling coloured, twinkling ornaments",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "KPMG global bosses approve bailout of scandal-hit Australia business",
+          "lead": "Funding is designed to stem a partner exodus after revelations about",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end",
+          "lead": "U.S. equities closed higher on Thursday as investors bet a year-end",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+        }
+      ],
+      "supplement": {
+        "title": "‘Frieren’ Star Ichinose Kana to Lead Viz Media Anime of Julietta Suzuki’s ‘Otaku Vampire’s Love Bite’ (EXCLUSIVE)",
+        "lead": "Ichinose Kana, the voice actor known for “Frieren: Beyond Journey’s End,” “Mobile Suit Gundam: The Witch from Mercury” and “Medalist,” has been cast as the lead of “Otaku Vampire’s Love Bite",
+        "body": [
+          "Ichinose Kana, the voice actor known for “Frieren: Beyond Journey’s End,” “Mobile Suit Gundam: The Witch from Mercury” and “Medalist,” has been cast as the lead of “Otaku Vampire’s Love Bite,” the TV anime based on Julietta Suzuki’s supernatural romantic comedy manga.",
+          "Viz Media revealed the casting on Dec.",
+          "24. Ichinose plays Hina Alucard, a […]"
+        ],
+        "source": "Variety",
+        "group": "Variety",
+        "link": "https://variety.com/2026/tv/news/frieren-star-ichinose-kana-otaku-vampires-love-bite-anime-1236981188/",
+        "category": "culture",
+        "categoryLabel": "Culture",
+        "image": "https://variety.com/wp-content/uploads/2026/12/Ichinose-Kana-Otaku-Vampires-Love-Bite.jpg",
+        "consensus": 5
+      },
+      "stats": {
+        "visible": 36,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 19,
+        "maxGroupShare": 11,
+        "categories": 8,
+        "topGroups": [
+          "Variety×4",
+          "ScienceDaily×4",
+          "Japan Times×3",
+          "BBC×3",
+          "Guardian×2",
+          "FT×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  },
+  "meta": {
+    "generatedAt": "2026-12-25T02:14:39.862Z",
+    "sources": {
+      "configured": 36,
+      "ok": 36,
+      "zhSources": 20,
+      "enSources": 16,
+      "failed": []
+    },
+    "funnels": {
+      "zh": {
+        "fetched": 796,
+        "lang": 455,
+        "fresh": 367,
+        "denoised": 364,
+        "deduped": 347
+      },
+      "en": {
+        "fetched": 796,
+        "lang": 341,
+        "fresh": 293,
+        "denoised": 292,
+        "deduped": 285
+      }
+    },
+    "layout": {
+      "zh": {
+        "visible": 39,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 16,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "紐約時報×4",
+          "BBC×4",
+          "華爾街見聞×3",
+          "端傳媒×3",
+          "cnBeta×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 2,
+        "groupCap": 8
+      },
+      "en": {
+        "visible": 36,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 19,
+        "maxGroupShare": 11,
+        "categories": 8,
+        "topGroups": [
+          "Variety×4",
+          "ScienceDaily×4",
+          "Japan Times×3",
+          "BBC×3",
+          "Guardian×2",
+          "FT×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  }
+}

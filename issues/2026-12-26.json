@@ -1,0 +1,942 @@
+{
+  "issue": 102,
+  "date": "2026-12-26",
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "lunar": {
+    "zh": "农历冬月十八 · 冬至",
+    "en": "18th day of the 11th lunar month · Winter Solstice"
+  },
+  "editions": {
+    "zh": {
+      "lang": "zh",
+      "headline": {
+        "title": "中国证监会与央行等将谋划出台更多增量政策",
+        "lead": "中新社北京12月25日电 (记者 陈康亮)据中国证监会25日消息，中国证监会主席吴清近日带队分别赴中国人民银行、国务院国资委、国家金融监管总局，与其主要负责人，就进一步完善资本市场稳市机制、持续深化资本市场投融资综合改革等进行了深入交流。下一步，各方将谋划出台更多增量政策。",
+        "body": [
+          "中新社北京12月25日电 (记者 陈康亮)据中国证监会25日消息，中国证监会主席吴清近日带队分别赴中国人民银行、国务院国资委、国家金融监管总局，与其主要负责人，就进一步完善资本市场稳市机制、持续深化资本市场投融资综合改革等进行了深入交流。",
+          "下一步，各方将谋划出台更多增量政策。"
+        ],
+        "source": "中新網財經",
+        "group": "中新社",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-25/10755027.shtml",
+        "category": "business",
+        "categoryLabel": "财经",
+        "consensus": 2
+      },
+      "secondary": {
+        "title": "荷兰法院宣布禁售Meta智慧眼镜",
+        "lead": "Meta公司表示将提起上诉，称该决定是基于对其产品和隐私保护措施的「错误评估」。",
+        "source": "BBC中文",
+        "group": "BBC",
+        "link": "https://www.bbc.com/zhongwen/articles/c64ggpg427nro/trad?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "categoryLabel": "国际",
+        "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
+        "consensus": 3
+      },
+      "sections": [
+        {
+          "key": "top",
+          "label": "要闻",
+          "articles": [
+            {
+              "title": "中国人民银行：推动货币政策操作框架改革完善",
+              "lead": "中国人民银行12月25日发布消息称，要继续实施适度宽松的货币政策，加强宏观政策统筹协调，提高政策效能。推动货币政策操作框架改革完善。",
+              "source": "中國新聞網",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755116.shtml",
+              "category": "top",
+              "categoryLabel": "要闻"
+            },
+            {
+              "title": "「我们时刻保持战斗警戒」：停火协议下 乌克兰前线的不安圣诞",
+              "lead": "乌克兰苏梅附近的部队人员向BBC表示，若俄军显露出准备发动攻击的迹象，他们将毫不犹豫地采取行动。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cw1mml1m0yedo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg"
+            },
+            {
+              "title": "韩国最高法院院长遭弹劾掀学运 五千名学生游行至国会",
+              "lead": "约五千名韩国大学生周三（23日）走上首尔街头，抗议国会弹劾最高法院院长曹喜大。执政的共同民主党指曹喜大在前总统尹锡悦戒严案中，未能维护司法权威为由提出弹劾。学生们批评弹劾威胁民主与法治。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cqn4424dzp1po/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7f63/live/578624f0-0041-11f2-83aa-1be806eb3ef7.jpg"
+            },
+            {
+              "title": "上海取缔无牌网约车：整治行动下谁得益？谁承担变革成本？",
+              "lead": "中国上海公布新修订的出租车规定，重点清退无证网约车，惩治平台违规派单等行为，触发社会两极意见，当中有人关注被清退的网约车司机生计。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/c623385myrrxo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0e23/live/a956afd0-ffff-11f1-9dd3-d17218dbfb3b.jpg"
+            },
+            {
+              "title": "中国游客微信谈「海参崴是中国领土」遭俄罗斯罚款：一座城市的历史与现实",
+              "lead": "中国游客因在微信谈论海参崴历史领土归属，遭俄罗斯法院以「煽动仇恨」为由罚款，引发对中俄历史争议的关注。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cqkggrg4z4mzo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg"
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "财经",
+          "articles": [
+            {
+              "title": "美拟签署《2026年出口管制现代化法案》 中方将坚决反制",
+              "lead": "中新社北京12月25日电 就美拟签署《2026年出口管制现代化法案》，中国商务部新闻发言人25日答记者问时表示，中方必将坚决反制，坚定维护国家主权、安全、发展利益。",
+              "source": "中新網財經",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cj/2026/12-25/10755009.shtml",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 2
+            },
+            {
+              "title": "Meta新闻授权合同曝光，仅一家媒体的年费就超1亿人民币",
+              "lead": "最新曝光的法庭文件罕见揭示了科技巨头为AI模型获取新闻内容的真实定价，Meta每年的新闻授权支出已超过1亿美元。 12月23日，《Entrepreneur》杂志出版商Entrepreneur Media向美国加州北区联邦地区法院提交的诉讼文件显示，Meta于2024年10月与一家未具名新闻机构签署授权协议，年费总额高达1559万美元（约合人民币1.04亿元）。",
+              "source": "華爾街見聞",
+              "group": "華爾街見聞",
+              "link": "https://wallstreetcn.com/articles/3788953",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 2
+            },
+            {
+              "title": "证监会与央行、国资委等交流：加力发挥“国家队”稳市作用 谋划出台更多增量政策",
+              "lead": "证监会12月25日消息，近日，中国证监会主席吴清带队分别赴中国人民 银行 、国务院国资委、金融监管总局，与潘功胜行长、程福波主任、丁向群局长，就深入贯彻落实中央经济工作会议精神和国务院常务会议部署要求，进一步完善资本市场稳市机制，持续深化资本市场投融资 综合 改革等进行了深入交流。 会谈中各方一致表示，资本市场事关经济发展大局。新“国九条”发布实施以来，资本市场防风险、强监管、促高质量发展工作取得一系列积极成效。",
+              "source": "東方財富",
+              "group": "東方財富",
+              "link": "https://stock.eastmoney.com/news/11215,202612263964720115.html",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 2
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "科技",
+          "articles": [
+            {
+              "title": "SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成",
+              "lead": "SpaceX的大模型训练正在按下快进键。马斯克称，训练一个3.6万亿参数的模型，用旧软件要6个多月，如今依托自研软件，仅需约20天。当地时间12月25日，SpaceX首席执行官马斯克在社交平台X上表示，公司现在用22万块英伟达AI芯片GB300，约20天就能训练一个3.6万亿参数的模型，训练过程中共处理约130万亿token。 阅读全文",
+              "source": "cnBeta",
+              "group": "cnBeta",
+              "link": "https://www.cnbeta.com.tw/articles/tech/1592660.htm",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 2
+            },
+            {
+              "title": "被指偷删科学数据！研究员怒斥 Claude AI：拒绝干活可以，暗改数据不行",
+              "lead": "IT之家 12 月 26 日消息，斯坦福大学研究员 @WUFang40615703 昨日（12 月 25 日）在 X 平台发布推文， 提醒用户在科研领域谨慎使用 Claude Opus 模型。 IT之家发稿前，该推文浏览量达到 311.8 万次，有 1151 条评论，其中不少评论也反馈“深受其害”，指出 Claude Opus 模型存在不当行为。",
+              "source": "IT之家",
+              "group": "IT之家",
+              "link": "https://www.ithome.com/1/047/794.htm",
+              "category": "tech",
+              "categoryLabel": "科技"
+            },
+            {
+              "title": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+              "lead": "京东公布 2026 年年终奖计划，采销全年平均 26 薪 OpenAI 招聘「AI 转型学院」负责人，年薪最高 40.5 万美元 马斯克：2027 年 AI 将「在几乎所有方面超越人类」 苹果专利探索用电致变色材料实现手机可变光圈 Plaud 回应中国区业务调整：官方店铺仍正常运营 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统 SNK 计划复活《合金弹头》等休眠 IP",
+              "source": "愛范兒",
+              "group": "愛范兒",
+              "link": "https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign",
+              "category": "tech",
+              "categoryLabel": "科技"
+            }
+          ]
+        },
+        {
+          "key": "world",
+          "label": "国际",
+          "articles": [
+            {
+              "title": "荷兰法院叫停Meta智能眼镜销售：担忧隐蔽拍摄侵犯隐私",
+              "lead": "中新网北京12月25日电 阿姆斯特丹消息：荷兰一家法院24日裁定，美国元宇宙平台公司(Meta)必须立即停止在荷兰销售智能眼镜。法院认定，这类设备能够进行大范围的隐蔽拍摄，对个人隐私构成不可接受的威胁。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754949.shtml",
+              "category": "world",
+              "categoryLabel": "国际",
+              "consensus": 3
+            },
+            {
+              "title": "英王圣诞文告谈 AI：科技绝不能掩盖人性光辉",
+              "lead": "今年的传统圣诞文告在英王私宅录制，更添个人色彩。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/c5vgg77rj4lxo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3f79/live/46f7a550-0082-11f2-83aa-1be806eb3ef7.jpg"
+            },
+            {
+              "title": "梁杰财之死令我最难以释怀的一点",
+              "lead": "语言隔阂塑造着我们看待彼此的方式。用第二语言英语生活的梁杰财在生命的最后时刻是否曾说过什么？他的话又是否会有人愿意倾听？ Charly Triballeau/Agence France-Presse &mdash; Getty Images",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/opinion/20261224/liang-jiecai-jacky-language/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "平安夜变长津湖胜利日？中国加码收紧圣诞节庆活动",
+              "lead": "学者对BBC中文表示，在中美竞争加剧下，地方官员为了「避免出事」，可能进一步加码了限制措施。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/crx224dz7lx6o/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg"
+            },
+            {
+              "title": "佳节当前 美国太空总署分享「圣诞树」星团影像",
+              "lead": "这些恒星犹如色彩缤纷、闪闪发光的装饰品，钱德拉天文台观测到它们透过气体和尘埃云发出光芒。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/c62ee7ppk04ko/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8da9/live/e0bcb2c0-ff9c-11f1-ac92-95e673322aa2.jpg"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "文化",
+          "articles": [
+            {
+              "title": "伊藤润二真人化注定平庸？受困二次元的恐怖世界",
+              "lead": "伊藤润二是深刻影响过我审美的恐怖漫画大师。整个青春期，我对「美女」的定义来源就是富江或者《漩涡》黑谷蓟那种漂亮工整的少女，有幽深五官、厚实齐浏海，笑容不多，面孔绝美。 1987年诞生的富江去年和中国某品牌推出全新联名彩妆，「恐怖美少女」的次文化价值穿越了从昭和到令和的经济周期。伊藤润二IP影响力经久不衰的更直观展现则是改编层出不穷。2026年，日本台湾同时推出了真人影集：《怪奇-伊藤润二令人彻夜难眠的奇异故事-》和《聪明镇》。",
+              "source": "端傳媒",
+              "group": "端傳媒",
+              "link": "https://theinitium.com/20261226-opinion-junji-ito-live-action-series/",
+              "category": "culture",
+              "categoryLabel": "文化",
+              "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/2-5.jpg"
+            },
+            {
+              "title": "258件/套元代文物亮相北京 讲述“马可·波罗眼中的元大都”",
+              "lead": "中新社北京12月25日电 (记者 陈杭 徐婧)“马可·波罗眼中的元大都——纪念元大都建城750周年特展”将于26日在首都博物馆开展。展览展出258件/套元代文物，为观众还原马可·波罗眼中的元大都风采。",
+              "source": "中新網文化",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cul/2026/12-25/10755028.shtml",
+              "category": "culture",
+              "categoryLabel": "文化"
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "体育",
+          "articles": [
+            {
+              "title": "“奥运冠军之城”七台河以冠军IP和多元业态点燃冬日冰雪经济",
+              "lead": "中新网七台河12月25日电(记者 赵宇航)25日，“冠军之城·燃动冰雪”七台河市冬季冰雪文旅全场景推介会举行。推介会串联冰面狂欢、灯影夜游、田园冬捕、AIGC漫剧《冰道》等场景，呈现可游、可玩、可带走的冬季文旅体验。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-25/10754871.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            },
+            {
+              "title": "带队冲击世界杯失败的加图索 率拉齐奥捧起意大利超级杯",
+              "lead": "走出人生低谷，八个月够不够？",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-25/10754722.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            }
+          ]
+        },
+        {
+          "key": "society",
+          "label": "民生",
+          "articles": [
+            {
+              "title": "黑龙江发布新一轮妇女儿童发展规划 多项指标设置优于国家纲要目标",
+              "lead": "中新网哈尔滨12月25日电 (韩雪)25日，黑龙江省召开新闻发布会，介绍2026—2030年新一轮妇女、儿童发展规划相关情况。规划对接国家妇女儿童发展纲要，立足省情增设本土指标，聚焦托育、教育公平、女性权益、基层参与等民生重点。",
+              "source": "中新網社會",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/sh/2026/12-25/10754992.shtml",
+              "category": "society",
+              "categoryLabel": "民生"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "号称对标GPT-Ada水平，英伟达开源AI摄制组，但40秒短片就花费至少4519美元",
+          "lead": "英伟达新加坡团队宣称利用公开模型即可对标OpenAI未发布的GPT-Ada演示效果，但随附的实测文档显示",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3788957"
+        },
+        {
+          "title": "研究发现患者一反驳 AI聊天机器人就放弃原本趋向安全的医疗建议",
+          "lead": "医生们对AI聊天机器人的一种倾向发出警告：当患者对回答提出异议时，聊天机器人会放弃原本安全的医疗建议，即便情况关乎生命安全。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "cnBeta",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1592652.htm"
+        },
+        {
+          "title": "京冀首条跨省域地铁北京地铁 22 号线正式通车，串联北京、河北燕郊",
+          "lead": "IT之家 12 月 26 日消息，据新华社报道，12 月 26 日首班车起，京冀首条跨省域地铁 —— 北京地铁 22 号线（红庙",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "IT之家",
+          "link": "https://www.ithome.com/1/047/792.htm"
+        },
+        {
+          "title": "2026年度图片回顾：波折反复、潮流涌动",
+          "lead": "在香港，火灾的灰烬无法被抹去。当社会缓步回归日常，对真相与公理的探问并未止步；只是书店的灯暗了，街头的六四悼念，有些字写下又被擦去",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261226-photo-of-the-year-2026/"
+        },
+        {
+          "title": "好奇号漫游车创造火星表面运行时长记录",
+          "lead": "本周三，NASA 好奇号火星漫游车创造了火星表面运行时长的新记录：好奇号在火星上运行了 5112 个火星日，比机遇号漫游车多了一天。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "Solidot",
+          "link": "https://www.solidot.org/story?sid=86259"
+        },
+        {
+          "title": "并购、硬科技、AI、人才迁徙 十大关键词回望2026证券业",
+          "lead": "对中国证券业而言，2026年是冷暖分化十分明显的一年。 分化体现在时间维度上。上半年A股交投活跃，两融规模持续攀升",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "https://stock.eastmoney.com/news/11134,202612263964900024.html"
+        },
+        {
+          "title": "什么样的辅助驾驶，才值得付费？",
+          "lead": "辅助驾驶又上热搜了，这次和你的钱包有关。过去，车企之间比的是谁先让辅助驾驶上车，现在的问题变成了：如何让用户愿意为它付钱。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "愛范兒",
+          "link": "https://www.ifanr.com/1704616?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "title": "[分享创造] 分享 AirPane：类似于 Airdrop, 浏览器版 P2P 文件/文件夹传输 & 手机连电脑工具（免装 App、免登录）",
+          "lead": "不装 App、不登录、文件不经过服务器。 • 同 Wi-Fi 自动发现，拖到头像即传；",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "V2EX",
+          "link": "https://www.v2ex.com/t/1267739#reply0"
+        },
+        {
+          "title": "四星半 (评论: 伊万的童年)",
+          "lead": "青翠碧绿 评论: 伊万的童年 评价: 力荐",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17972272/"
+        },
+        {
+          "title": "中星微技术科创板IPO获受理，拟募资38.5亿元投向分布式AI、XPU芯片架构等",
+          "lead": "中星微技术股份有限公司（以下简称“中星微”）科创板IPO首发申请正式获得上交所受理，标志着这家源自“星光中国芯工程”的感知AI企业迈出登陆A",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3788951"
+        },
+        {
+          "title": "这一周，不漏读： 南韩学生再上街头",
+          "lead": "这一周，南韩大学生再度走上街头，两年前他们抗议保守派总统尹锡悦宣布戒严，如今抗议以民主化运动起家的共同民主党侵害司法独立。",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261225-weekly/"
+        },
+        {
+          "title": "北京印发“十五五”金融业发展规划 部署8方面30项任务",
+          "lead": "记者近日从北京市委金融办获悉，为进一步加强国家金融管理中心功能服务保障，推动金融更好服务首都经济社会发展",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "https://finance.eastmoney.com/news/1350,202612263964896295.html"
+        },
+        {
+          "title": "《英雄》，作为知识分子的回溯性自传 (评论: 英雄)",
+          "lead": "知识知识知 评论: 英雄 评价:",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17972211/"
+        },
+        {
+          "title": "外资净买入日股创13年新高，机构：AI交易降温后，看好日本自身增长逻辑",
+          "lead": "全球AI交易动能减弱之际，日本股市的结构性吸引力正重回投资者视野。外资今年对日股的买入规模有望创下2013年以来新高",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3788961"
+        },
+        {
+          "title": "【不端著 Podcast EP07】AI 时代，如何打猎式生存？如何去爱？｜2026 年终对谈：吴晓乐 x 李大猫 x 袁长庚",
+          "lead": "2026 年即将画下句点。过去一年，AI 持续改变我们所处的世界，职场与经济环境变得越来越不确定，连亲密关系也似乎变得难以理解。",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261225-initium-audio-2026-year-end-talk/"
+        }
+      ],
+      "supplement": {
+        "title": "2026年度图片回顾：波折反复、潮流涌动",
+        "lead": "在香港，火灾的灰烬无法被抹去。当社会缓步回归日常，对真相与公理的探问并未止步；只是书店的灯暗了，街头的六四悼念，有些字写下又被擦去，仍有人记得它的笔画。 在台湾，世界的目光随晶片与AI涌来，簇拥着科技巨头的起落。而在洋流席卷又汹涌退潮后，岛屿也在掂量自身位置：被看见之后，要往哪里去？ 在中国大陆，“习惯了”成了年度敏感词。矿难与洪水的悲伤被调低音量，但AI热潮盖不住讨薪的人声——如外卖员高喊：“我们不要做奴隶，我们要做人。",
+        "body": [
+          "在香港，火灾的灰烬无法被抹去。当社会缓步回归日常，对真相与公理的探问并未止步；只是书店的灯暗了，街头的六四悼念，有些字写下又被擦去，仍有人记得它的笔画。在台湾，世界的目光随晶片与AI涌来，簇拥着科技巨头的起落。而在洋流席卷又汹涌退潮后，岛屿也在掂量自身位置：被看见之后，要往哪里去？在中国大陆，“习惯了”成了年度敏感词。矿难与洪水的悲伤被调低音量，但AI热潮盖不住讨薪的人声——如外卖员高喊：“我们不要做奴隶，我们要做人。” 放眼世界，强权的手伸得更长，也更不加掩饰。",
+          "年初，一国总统被押上他国法庭；美国与以色列对伊朗开战至今；加沙有了停火协议，轰炸却没有停；乌克兰、苏丹与黎巴嫩，仍有人在废墟和帐篷里度日。而在美国国内，移民执法的枪声响起，亚裔社群则直面歧视与冲突。街头也不沉默。从法国、德国、马德里到韩国，人们走上街头，追问不休，塞尔维亚的学生更一路走到胜选之夜。大地更不平静。委内瑞拉与日本强震，尼泊尔洪水滔滔，欧洲的山火烧过夏天，破纪录暖冬则被视为极端气候的最新絮语。",
+          "科技继续狂奔，也开始被要求付出代价：晶片出口的限制成为焦点，社群平台则须为成瘾性负责。但无论如何波折反复，人们仍在潮水里伸手，抓住彼此。端传媒为大家精选年度图片，记录2026年你我一再被打断、又重新接续的瞬间。影像替我们留住来不及细看的时刻，记住这一年的失去与坚守。2026年1月3日，委内瑞拉首都卡拉卡斯，美国总统特朗普宣布委内瑞拉总统马杜罗被带离国家后，亲政府的武装平民在街头巡逻。摄：Matias Delacroix/AP/达志影像 2026年1月5日，美国纽约曼哈顿下城直升机场，遭逮捕的委内瑞拉总统马杜罗（Nicolas Maduro）。他将被押送到法院，首次出庭面对包括毒品恐怖主义、共谋、贩毒、洗钱等多项美国联邦指控。摄：Adam Gray/Reuters/达志影像 2026年1月10日，宏福苑居民叶家一行十几人登船，往塔门水域出发撒骨灰。叶家妈妈白瑞莲于大火中因拍门救人、延迟逃命而丧生。"
+        ],
+        "source": "端傳媒",
+        "group": "端傳媒",
+        "link": "https://theinitium.com/20261226-photo-of-the-year-2026-zh-hans/",
+        "category": "culture",
+        "categoryLabel": "文化",
+        "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/AP26014731009695-2.jpg"
+      },
+      "stats": {
+        "visible": 39,
+        "sections": 7,
+        "briefs": 15,
+        "groups": 12,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "BBC×8",
+          "端傳媒×5",
+          "華爾街見聞×4",
+          "東方財富×3",
+          "cnBeta×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 2,
+        "groupCap": 8
+      }
+    },
+    "en": {
+      "lang": "en",
+      "headline": {
+        "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+        "lead": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+        "body": [
+          "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter."
+        ],
+        "source": "BBC News",
+        "group": "BBC",
+        "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "categoryLabel": "Top News",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
+        "consensus": 5
+      },
+      "secondary": {
+        "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+        "lead": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to ​strengthen",
+        "source": "Guardian World",
+        "group": "Guardian",
+        "link": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+        "category": "world",
+        "categoryLabel": "World",
+        "image": "https://i.guim.co.uk/img/media/26eda609d8ab78542c224729eec2679aac512315/110_0_1000_800/master/1000.jpg?width=140&quality=85&auto=format&fit=max&s=0330622dcee848ace042035bd27aa029",
+        "consensus": 5
+      },
+      "sections": [
+        {
+          "key": "world",
+          "label": "World",
+          "articles": [
+            {
+              "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+              "lead": "First of three truces over holiday period largely holds but Moscow rejects calls for extension A truce between Russia and Ukraine ended on Friday evening without reports of major strikes",
+              "source": "Guardian World",
+              "group": "Guardian",
+              "link": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://i.guim.co.uk/img/media/85c261800d41cbc392c2a449ba348b02f0f92672/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=a88420fa7ebf86e66964e4354dc03739",
+              "consensus": 5
+            },
+            {
+              "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+              "lead": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and Christmas Day packages.",
+              "source": "NYT World",
+              "group": "紐約時報",
+              "link": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-nigeria-1-pvfk/25int-nigeria-1-pvfk-mediumSquareAt3X.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Ukraine’s Kyiv hit by missiles after Christmas ceasefire ends, mayor says",
+              "lead": "Ukraine’s capital, Kyiv, was ⁠attacked by missiles after a 48-hour Christmas ceasefire ended, Mayor Vitali Klitschko said on Saturday, urging residents to stay in shelters.",
+              "source": "SCMP",
+              "group": "SCMP",
+              "link": "https://www.scmp.com/news/world/russia-central-asia/article/3379375/ukraines-kyiv-hit-missiles-after-christmas-ceasefire-ends-mayor-says",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/33beb5bc-c098-409e-b4ea-91a6373af427_6c371ff7.jpg?itok=vgck38T6&v=1798250426",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "Business",
+          "articles": [
+            {
+              "title": "Finland says downed object was probably a Russian cruise missile",
+              "lead": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ffa93b913-b5db-46a6-bd31-58477dfa63bc.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+              "consensus": 5
+            },
+            {
+              "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+              "lead": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
+              "source": "BBC Business",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2189/live/3ba4a3d0-feb4-11f1-9254-ef00a0bb8b1e.png",
+              "consensus": 5
+            },
+            {
+              "title": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment",
+              "lead": "Chinese blue chips fell on Friday, poised to lose 2% for the week, as the prospect of tighter U.S. chip curbs dampened risk appetite.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html",
+              "category": "business",
+              "categoryLabel": "Business",
+              "consensus": 5
+            },
+            {
+              "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
+              "lead": "Easing US monetary policy along with continued demand from central banks and ETFs are likely to drive prices higher",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F2e18c058-e857-4ffc-a6ec-980e966fff70.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "Technology",
+          "articles": [
+            {
+              "title": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation",
+              "lead": "The development raises the prospect of renewed trade tensions between the world's two biggest economies.",
+              "source": "Japan Times",
+              "group": "Japan Times",
+              "link": "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/25/581050.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "2026 was the year AI pace-quitting became a thing",
+              "lead": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+              "source": "TechCrunch",
+              "group": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+              "category": "tech",
+              "categoryLabel": "Technology"
+            },
+            {
+              "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+              "lead": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort.",
+              "source": "The Verge",
+              "group": "The Verge",
+              "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "articles": [
+            {
+              "title": "Tribe out of tour after Christmas Eve eye surgery",
+              "lead": "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41a1/live/331dc880-0045-11f2-9009-1d72067ed471.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "When England's players held a Christmas panto",
+              "lead": "How Elton John, Geoffrey Boycott dressed as a baby and Mike Gatting's alarm clock were all part of an England tour at Christmas.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb3b/live/b31c53b0-fe21-11f1-8a12-ff4890b186c7.jpg"
+            },
+            {
+              "title": "Briton Cameron outpoints Mayer in enthralling title rematch",
+              "lead": "Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second time in an enthralling contest in Dubai to retain her unified light-middleweight world titles.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c4a/live/bc297d80-ffe7-11f1-bbfa-9bd082d2a0da.jpg"
+            },
+            {
+              "title": "Draper will not make injury comeback in Australia",
+              "lead": "Jack Draper decides against making a January comeback from injury at Australian Open.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f74f/live/a26500f0-ffc3-11f1-9f13-292da05c728c.jpg"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "Culture",
+          "articles": [
+            {
+              "title": "Savannah Guthrie Remembers Her Mother in Christmas Eve Message: ‘A Hole in Our Hearts That Will Never Be Filled’",
+              "lead": "Savannah Guthrie sent a Christmas Eve wish in memory of her mom Nancy. “A hole in our hearts that will never be filled — this day and every day. Bring her home,” she wrote Dec. 24 on Instagram.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/tv/news/savannah-guthrie-nancy-christmas-eve-message-hole-hearts-1236984473/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/02/MixCollage-07-Feb-2026-04-59-PM-7118.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "‘Bridgerton’ Season 5 First Look: Francesca and Michaela’s Love Story Gets May Release Date, All Episodes Dropping at Once",
+              "lead": "“Bridgerton” Season 5 is set to premiere May 13, 2027. And as a special treat for the ton that has been awaiting the return of Shonda Rhimes’ Netflix romance, the streamer will be dropping all eight episodes at once.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/tv/news/bridgerton-season-5-first-look-photos-may-release-date-francesca-1236982876/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/Bridgerton-Season-5.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "science",
+          "label": "Science",
+          "articles": [
+            {
+              "title": "Scientists find a surprisingly effective way to reduce irregular heartbeats",
+              "lead": "Regular, structured exercise could dramatically reduce the burden of atrial fibrillation, according to a new clinical trial published in The BMJ.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
+              "lead": "Rising ocean temperatures and disappearing sea ice have turned East Greenland into an unexpected feeding paradise for thousands of baleen whales.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+              "category": "science",
+              "categoryLabel": "Science"
+            },
+            {
+              "title": "A common dietary fat may be fueling chronic itching",
+              "lead": "A breakdown product of a common dietary fat may be a hidden trigger behind chronic itching in psoriasis and eczema. Scientists discovered that the molecule activates a receptor on sensory nerves",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261214215235.htm",
+              "category": "science",
+              "categoryLabel": "Science"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+          "lead": "Charles says AI has potential for ‘tremendous good and also great",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Guardian World",
+          "link": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
+        },
+        {
+          "title": "King Charles Warns of A.I. Dangers in Christmas Address",
+          "lead": "The British monarch, in an eight-minute speech",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "NYT World",
+          "link": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html"
+        },
+        {
+          "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
+          "lead": "The ecommerce giant is partnering with AI agent Instinct to recommend",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+          "lead": "The pontiff spoke of the darkness of ongoing conflicts",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Iranians mark Christmas amid war and economic hardship",
+          "lead": "Iranians mark the Christmas season in Tehran",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss"
+        },
+        {
+          "title": "The quest to achieve affordability in an age of shocks is a treacherous one",
+          "lead": "An important lesson from this era of shocks is that while central",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/commentary/2026/12/26/world/affordability-age-shocks/"
+        },
+        {
+          "title": "King Charles warns AI must not eclipse humanity in Christmas message",
+          "lead": "Britain’s King Charles used his annual Christmas message on Friday to",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "SCMP",
+          "link": "https://www.scmp.com/news/world/europe/article/3379370/king-charles-warns-ai-must-not-eclipse-humanity-christmas-message"
+        },
+        {
+          "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
+          "lead": "Finland said Friday an object it shot down in its airspace two days",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html"
+        },
+        {
+          "title": "A look back at the European unicorns of 2026",
+          "lead": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"
+        },
+        {
+          "title": "J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’",
+          "lead": "“Harry Potter” creator J.K. Rowling appeared to shade the beloved",
+          "category": "culture",
+          "categoryLabel": "Culture",
+          "source": "Variety",
+          "link": "https://variety.com/2026/tv/news/j-k-rowling-harry-potter-series-this-time-we-did-it-right-1236984474/"
+        },
+        {
+          "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+          "lead": "A different kind of Negroni. I was tapping idly through Instagram",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni"
+        },
+        {
+          "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+          "lead": "This holiday season, many of us will buy electronics for the people",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/"
+        },
+        {
+          "title": "Ozempic may become less effective every time you stop and restart it",
+          "lead": "A new study in mice suggests that repeatedly stopping and restarting",
+          "category": "science",
+          "categoryLabel": "Science",
+          "source": "ScienceDaily",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm"
+        },
+        {
+          "title": "Wine investors toast gains after three years in the red",
+          "lead": "Michael Burry’s endorsement helps restore confidence in market for",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy",
+          "lead": "Treasury yields are little changed on Thursday as investors weigh the",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html"
+        },
+        {
+          "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+          "lead": "These AI agents strayed so far off task that they ended up with a",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+        }
+      ],
+      "supplement": {
+        "title": "Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews",
+        "lead": "“Avengers: Doomsday” dominated at the box office on Christmas Eve, with Disney’s Marvel sequel unwrapping $24.2 million on Thursday from 4,020 North American theaters.",
+        "body": [
+          "“Avengers: Doomsday” dominated at the box office on Christmas Eve, with Disney’s Marvel sequel unwrapping $24.2 million on Thursday from 4,020 North American theaters.",
+          "It’s the second-biggest Christmas Eve haul after 2015’s “Star Wars: The Force Awakens” with $27.4 million.",
+          "“Doomsday” will easily tower over the competition on weekend charts with projections of $120 million […]"
+        ],
+        "source": "Variety",
+        "group": "Variety",
+        "link": "https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/",
+        "category": "culture",
+        "categoryLabel": "Culture",
+        "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD020_308844-e1797975136834.jpg",
+        "consensus": 5
+      },
+      "stats": {
+        "visible": 38,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 18,
+        "maxGroupShare": 16,
+        "categories": 7,
+        "topGroups": [
+          "BBC×6",
+          "Variety×4",
+          "ScienceDaily×4",
+          "TechCrunch×3",
+          "Guardian×2",
+          "SCMP×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  },
+  "meta": {
+    "generatedAt": "2026-12-26T02:05:15.196Z",
+    "sources": {
+      "configured": 36,
+      "ok": 35,
+      "zhSources": 20,
+      "enSources": 16,
+      "failed": [
+        {
+          "name": "界面新聞",
+          "reason": "fetch failed"
+        }
+      ]
+    },
+    "funnels": {
+      "zh": {
+        "fetched": 770,
+        "lang": 430,
+        "fresh": 328,
+        "denoised": 327,
+        "deduped": 306
+      },
+      "en": {
+        "fetched": 770,
+        "lang": 340,
+        "fresh": 242,
+        "denoised": 241,
+        "deduped": 236
+      }
+    },
+    "layout": {
+      "zh": {
+        "visible": 39,
+        "sections": 7,
+        "briefs": 15,
+        "groups": 12,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "BBC×8",
+          "端傳媒×5",
+          "華爾街見聞×4",
+          "東方財富×3",
+          "cnBeta×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 2,
+        "groupCap": 8
+      },
+      "en": {
+        "visible": 38,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 18,
+        "maxGroupShare": 16,
+        "categories": 7,
+        "topGroups": [
+          "BBC×6",
+          "Variety×4",
+          "ScienceDaily×4",
+          "TechCrunch×3",
+          "Guardian×2",
+          "SCMP×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  }
+}

@@ -1,0 +1,881 @@
+{
+  "issue": 103,
+  "date": "2026-12-27",
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "lunar": {
+    "zh": "农历冬月十九 · 冬至",
+    "en": "19th day of the 11th lunar month · Winter Solstice"
+  },
+  "editions": {
+    "zh": {
+      "lang": "zh",
+      "headline": {
+        "title": "博主万字帖文造谣上市公司 “AI生成”能否成免责理由",
+        "lead": "随着人工智能生成技术飞速发展，越来越多人采用AI工具来辅助内容创作。如果用户在传播AI生成内容过程中构成侵权，能否以“AI生成”主张免责？生成式AI使用者负有怎样的注意义务？来看广州互联网法院近期发布的一起涉AI生成内容的网络侵权责任纠纷案。",
+        "body": [
+          "随着人工智能生成技术飞速发展，越来越多人采用AI工具来辅助内容创作。",
+          "如果用户在传播AI生成内容过程中构成侵权，能否以“AI生成”主张免责？",
+          "生成式AI使用者负有怎样的注意义务？来看广州互联网法院近期发布的一起涉AI生成内容的网络侵权责任纠纷案。"
+        ],
+        "source": "中國新聞網",
+        "group": "中新社",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-27/10755445.shtml",
+        "category": "top",
+        "categoryLabel": "要闻"
+      },
+      "secondary": {
+        "title": "SK海力士完成“HBM4E”开发并启动量产",
+        "lead": "12月27日，SK海力士宣布，已完成面向AI的下一代超高性能DRAM产品“HBM4E”的开发，并已启动量产。SK海力士AI基础设施负责人兼首席营销官Justin Kim表示：“通过提前启动量产，我们能够向多家全球客户供应达到量产标准的产品用于认证，并加快针对客户需求的系统级优化。",
+        "source": "界面新聞",
+        "group": "界面",
+        "link": "https://www.jiemian.com/article/15492037.html",
+        "category": "business",
+        "categoryLabel": "财经",
+        "consensus": 3
+      },
+      "sections": [
+        {
+          "key": "top",
+          "label": "要闻",
+          "articles": [
+            {
+              "title": "以军称打死黎真主党武装总参谋长",
+              "lead": "以色列国防军26日晚间发表声明称，以军在对黎巴嫩代希耶地区发动的袭击中，打死了黎巴嫩真主党武装总参谋长比拉尔·阿布·伊萨。",
+              "source": "中國新聞網",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-27/10755434.shtml",
+              "category": "top",
+              "categoryLabel": "要闻",
+              "consensus": 2
+            },
+            {
+              "title": "《哈利波特》电视剧首播：比电影更忠于原著，却少了魔力？",
+              "lead": "距离首部《哈利波特》小说出版近30年，HBO新版电视剧正式登场。有粉丝盛赞新剧更忠于原著，人物刻画也更细腻，但有剧评人认为它失去了电影版的魔力，甚至批评它不过是为了「圈钱」。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cmq55l04xzzxo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e978/live/150ff190-0065-11f2-b462-6bbda1ac84cb.jpg"
+            },
+            {
+              "title": "从叫声独特的企鹅，到「像泰勒丝」的昆虫：认识2026年前不为人知的物种",
+              "lead": "每年，全球各地的科学家都会发现新的物种。这些动物都是新演化出来的生命形式吗？科学家又是透过什么程序，来确认这些动物界新成员的身分呢？",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/c6x22nzpljyno/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/079d/live/afeaca20-fee2-11f1-83aa-1be806eb3ef7.jpg"
+            },
+            {
+              "title": "英王圣诞文告谈 AI：科技绝不能掩盖人性光辉",
+              "lead": "今年的传统圣诞文告在英王私宅录制，更添个人色彩。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/c5vgg77rj4lxo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3f79/live/46f7a550-0082-11f2-83aa-1be806eb3ef7.jpg"
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "财经",
+          "articles": [
+            {
+              "title": "驶向新蓝海：自驾游如何从“出行方式”长成“产业生态”",
+              "lead": "距离2027年春节还有1个多月，四川成都的陈涵已经开始为一家四口的新年自驾游做攻略。他打算避开热门景区，从成都出发走滇西一线，租一辆带外放电功能的混动SUV，提前订好沿途营地，把充电站和维修点逐一标进路书。",
+              "source": "中新網財經",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755431.shtml",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "仓颉输入法发明人朱邦复离世，享年89岁",
+              "lead": "",
+              "source": "界面新聞",
+              "group": "界面",
+              "link": "https://www.jiemian.com/article/15492061.html",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 3
+            },
+            {
+              "title": "首个中国金融系统案例！50多家第三方支付遭黑客AI入侵，高盛此前警告“AI网安税”",
+              "lead": "随着AI辅助网络攻击增多，金融机构面临的网络安全风险正在上升。除了资金被盗划的直接损失，银行业还可能因加密系统和网络防御升级而承担高昂成本，企业IT预算及AI投资回报也将受到影响。 12月26日，据财新报道，50多家第三方支付机构的银企直连业务端口结算账户遭黑客借助AI工具入侵，个别企业被盗划资金达数百万元。 最近一波攻击发生在12月24日夜间。这是自2026年9月末全球金融系统遭遇AI辅助攻击潮以来，中国大陆首个相关案例。",
+              "source": "華爾街見聞",
+              "group": "華爾街見聞",
+              "link": "https://wallstreetcn.com/articles/3788979",
+              "category": "business",
+              "categoryLabel": "财经"
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "科技",
+          "articles": [
+            {
+              "title": "SK 海力士宣布完成 HBM4E 研发，正式进入量产",
+              "lead": "IT之家 12 月 27 日消息，SK 海力士今日宣布，其新一代超高性能 DRAM 产品 HBM4E 的研发工作已完成， 正式进入量产阶段 。 IT之家了解到，SK 海力士此次率先量产的是 8 层堆叠 HBM4E。 该产品由 8 颗容量为 32Gb 的 DRAM 裸片垂直堆叠而成 ，顺应客户需求。 与上一代 HBM4 相比，HBM4E 的性能和能效大幅提升。",
+              "source": "IT之家",
+              "group": "IT之家",
+              "link": "https://www.ithome.com/1/048/009.htm",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 3
+            },
+            {
+              "title": "科学家发现幽门螺杆菌天然抗体",
+              "lead": "胃癌每年新发病例约 100 万例，且确诊时往往已处于晚期。大多数胃癌与幽门螺杆菌感染有关，其导致的慢性感染可能演变为十二指肠溃疡和癌症。虽然幽门螺杆菌可以用抗生素治疗，但没有严重症状的携带者常常不会采取行动，频繁使用抗生素也会导致耐药性问题。寻找不依赖抗生素的新预防策略，一直是胃肠病学和肿瘤研究的重要方向。",
+              "source": "Solidot",
+              "group": "Solidot",
+              "link": "https://www.solidot.org/story?sid=86263",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 2
+            },
+            {
+              "title": "朝鲜黑客加密盗窃被曝借力人工智能与社交工程",
+              "lead": "据《华尔街日报》最新报道，早在今年秋季一起63亿美元的黑客攻击事件迫使币安暂停提款数日之前，朝鲜黑客就已入侵这家加密货币交易所至少五名员工的电脑。 阅读全文",
+              "source": "cnBeta",
+              "group": "cnBeta",
+              "link": "https://www.cnbeta.com.tw/articles/tech/1592742.htm",
+              "category": "tech",
+              "categoryLabel": "科技"
+            }
+          ]
+        },
+        {
+          "key": "world",
+          "label": "国际",
+          "articles": [
+            {
+              "title": "巴西南部一养老院火灾致14人死亡",
+              "lead": "中新社圣保罗12月26日电 巴西圣卡塔琳娜州消防部门26日通报，该州贝卢港市一家养老院发生的火灾已造成14人死亡，另有7人被送医救治。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-27/10755429.shtml",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "特朗普拟签署晶片出口管制法案，中国警告将引发全球经济混乱",
+              "lead": "特朗普承认，有关法案「很可能引发大规模贸易战，甚至带来更严重的后果」。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cmdxxzr6z56yo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg"
+            },
+            {
+              "title": "哈萨克斯坦推进高等教育国际化 中国留学生占比持续上升",
+              "lead": "中新社阿斯塔纳12月26日电 (记者 单璐)哈萨克斯坦阿斯塔纳电视台26日援引哈国家统计局数据称，2026—2027学年，哈萨克斯坦高校新招收中国本科留学生1447人，同比增长约33%。在本学年新招收的本科留学生中，中国留学生人数位居第二，仅次于土库曼斯坦留学生人数。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-27/10755428.shtml",
+              "category": "world",
+              "categoryLabel": "国际"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "文化",
+          "articles": [
+            {
+              "title": "Pokémon GO与他们的十年：黄色的电气鼠，永远都只叫做比卡超",
+              "lead": "巴士上层车厢内，有人闭目养神、有人追看社交平台热话，各自享受上班前属于自己的片刻。Celester习惯坐在左边靠窗位置，避开太阳直射，手机萤幕才不会反光。 她点开精灵球图示，拇指纯熟地「转」过补给站，野生精灵出现，她又用食指划出一道弧线，将精灵收服。这位《Pokémon GO》玩家，游戏甫上架便「入坑」，从此深陷其中。若计算出席率，三千六百多天里，她只有十多天「缺勤」。",
+              "source": "端傳媒",
+              "group": "端傳媒",
+              "link": "https://theinitium.com/20261227-hongkong-gameon-pokemon-go-10th-anniversary/",
+              "category": "culture",
+              "categoryLabel": "文化",
+              "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/L1004874.jpg"
+            },
+            {
+              "title": "辛生书屋的故事让北京读者与海岛“寻光相遇”",
+              "lead": "中新网北京12月26日电 (记者 应妮)海口渔村的风，吹进了北京的书店。《寻光而至——辛生书屋的故事》北京读者见面会日前在京举行，随之而来的除了一本新书，还有海岛落日、书屋日常，以及那些被善意接住的人生片段。",
+              "source": "中新網文化",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cul/2026/12-26/10755379.shtml",
+              "category": "culture",
+              "categoryLabel": "文化"
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "体育",
+          "articles": [
+            {
+              "title": "CBA常规赛：山西队终结青岛队四连胜",
+              "lead": "中新社太原12月26日电 (记者 胡健)12月26日晚，在山西太原进行的2026-2027赛季中国男子篮球职业联赛(CBA)常规赛第18轮比赛中，山西汾酒队在主场以105比95战胜青岛崂山啤酒队，收获两连胜的同时终结对手四连胜。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-26/10755424.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            },
+            {
+              "title": "2026年中国无人机竞速联赛成都站开赛 300余名飞手同台竞速",
+              "lead": "中新网成都12月26日电(记者 何浠)2026年中国无人机竞速联赛(简称DRA)成都站26日在成都市温江区三足乌无人机实训基地开赛。来自全国74支俱乐部的300余名运动员齐聚成都，展开为期4天的多轴无人机竞速较量。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-26/10755229.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "基于开源鸿蒙的智能硬件正式突破 13.5 亿台，星闪芯片累计出货超 3.8 亿颗",
+          "lead": "IT之家 12 月 27 日消息，12 月 26 日，上海海思举办了首届开发者大会。据海思技术有限公司公众号昨日分享，目前",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "IT之家",
+          "link": "https://www.ithome.com/1/048/007.htm"
+        },
+        {
+          "title": "以军就打击黎真主党武装参谋长修改声明，未言明其生死",
+          "lead": "以色列国防军12月26日晚修改其稍早前声明称，以军当天打击黎巴嫩的黎巴嫩山省一处地点，目标是黎真主党武装参谋长比拉尔·阿布·伊萨。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15492039.html"
+        },
+        {
+          "title": "AI一旦“熄火”美国经济会怎样？德银推演：GDP骤降，美联储或被迫降息100-150基点！",
+          "lead": "AI投资热潮是美国经济韧性的关键支柱，也正成为最突出的下行风险。德意志银行认为，一旦AI资本开支显著降温，美国经济增速将逼近失速",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3788972"
+        },
+        {
+          "title": "美军大批空中加油机调往佛罗里达",
+          "lead": "自昨晚以来，已有超过二十多架飞机飞往佛罗里达州，其中许多可在航班追踪网站上看到，主要集中在四类调动中。 阅读全文",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "cnBeta",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1592744.htm"
+        },
+        {
+          "title": "SK海力士宣布完成HBM4E的研发并启动量产",
+          "lead": "SK海力士 12月27日宣布，公司已完成面向AI的下一代超高性能DRAM新产品HBM4E的开发，并提前开始量产。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "https://finance.eastmoney.com/news/1345,202612273965154597.html"
+        },
+        {
+          "title": "孟加拉国麻疹疫情致 1468 人死亡",
+          "lead": "麻疹在全球卷土重来，其中孟加拉国的疫情最为严重。根据 WHO 的数据，孟加拉国今年报告了 313,148 例病例，其中 1468 例死亡病例；",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "Solidot",
+          "link": "https://www.solidot.org/story?sid=86261"
+        },
+        {
+          "title": "[推广] 这个 Muse 免费 TG 机器人可以领 120 亿 token……",
+          "lead": "1.点击链接 https://t.me/XiaoFeng_shopBot?start=ref_567985306 加 TG 机器人 +30",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "V2EX",
+          "link": "https://www.v2ex.com/t/1267893#reply0"
+        },
+        {
+          "title": "伊藤润二真人化注定平庸？受困二次元的恐怖世界",
+          "lead": "伊藤润二是深刻影响过我审美的恐怖漫画大师。整个青春期，我对「美女」的定义来源就是富江或者《漩涡》黑谷蓟那种漂亮工整的少女，有幽深五官",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261226-opinion-junji-ito-live-action-series/"
+        },
+        {
+          "title": "这套挂在墙上的音响，装下了半个世纪的听歌史",
+          "lead": "谁能想到，有朝一日，黑胶唱片、磁带、CD 和 iPhone 还能以这样的方式同框。 图｜trettitre 这是音响品牌",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "愛范兒",
+          "link": "https://www.ifanr.com/1702585?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "title": "性 (评论: 性梦爱三部曲：性)",
+          "lead": "wildflower 评论: 性梦爱三部曲：性 评价: 推荐",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17973682/"
+        },
+        {
+          "title": "中央气象台继续发布大风蓝色预警",
+          "lead": "",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15492056.html"
+        },
+        {
+          "title": "全球流动性酝酿拐点、盈利增速下台阶、AI从硬件走向应用……十大券商一文展望2027年A股",
+          "lead": "如果明年科技和资源板块的利润增长慢下来，A股靠什么接上？这是十大券商2027年策略报告共同回答的问题，也是2026年留给市场的一道题。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3788913"
+        },
+        {
+          "title": "2026年度图片回顾：波折反复、潮流涌动",
+          "lead": "在香港，火灾的灰烬无法被抹去。当社会缓步回归日常，对真相与公理的探问并未止步；只是书店的灯暗了，街头的六四悼念，有些字写下又被擦去",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261226-photo-of-the-year-2026/"
+        },
+        {
+          "title": "消融冰墙的事件与冰墙的马戏团式重筑、罗曼蒂克的压轴表演 (评论: 冰之城墙 第2季)",
+          "lead": "Freudlaire 评论: 冰之城墙 第2季 评价: 还行",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17973622/"
+        },
+        {
+          "title": "问了业内人士，凡人看似是拉了，其实已经死了 (评论: 凡人修仙传 年番4)",
+          "lead": "toki-Li 评论: 凡人修仙传 年番4 评价: 很差",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17973376/"
+        }
+      ],
+      "supplement": {
+        "title": "科学家发现幽门螺杆菌天然抗体，在小鼠实验中成功预防胃癌",
+        "lead": "IT之家 12 月 26 日消息，科学家发现人体免疫系统能够天然产生阻断幽门螺杆菌的抗体，并以此为基础开发出一种实验性疫苗，在小鼠实验中成功预防了胃癌。 这两项研究由瑞典于默奥大学、哥德堡大学、卡罗琳斯卡医学院等机构的研究人员参与完成，研究团队来自 15 个国家，共有 70 多名论文合著者。 研究揭示了人体免疫系统抵御幽门螺杆菌的一种天然机制，并探索了通过疫苗或抗体治疗预防相关胃部疾病的可能性。",
+        "body": [
+          "IT之家 12 月 26 日消息，科学家发现人体免疫系统能够天然产生阻断幽门螺杆菌的抗体，并以此为基础开发出一种实验性疫苗，在小鼠实验中成功预防了胃癌。这两项研究由瑞典于默奥大学、哥德堡大学、卡罗琳斯卡医学院等机构的研究人员参与完成，研究团队来自 15 个国家，共有 70 多名论文合著者。研究揭示了人体免疫系统抵御幽门螺杆菌的一种天然机制，并探索了通过疫苗或抗体治疗预防相关胃部疾病的可能性。相关研究于当地时间 12 月 23 日发表于《Science Translational Medicine》。▲ 普通抗体无法治愈幽门螺杆菌感染。相反，这种细菌会利用这些抗体（红色）来伪装自己。",
+          "幸运的是，阻断性抗体（黄色）能够通过破坏细菌的黏附蛋白（绿色爪子）来减少细菌的附着，从而发挥作用。幽门螺杆菌是一种能够在胃部长期存活的细菌，其引发的慢性感染可能导致胃炎、十二指肠溃疡和胃癌。胃癌每年新发病例约 100 万例，确诊时往往已处于晚期。大多数胃癌与幽门螺杆菌感染有关，慢性感染可能演变为十二指肠溃疡和癌症。抗生素虽可治疗幽门螺杆菌，但无症状携带者常不采取行动，而且频繁使用抗生素也会带来耐药性问题。研究发现，幽门螺杆菌表面有一种名为 BabA 的黏附蛋白，能够识别并结合胃黏膜上的特定糖链，帮助细菌附着在胃壁上。",
+          "感染者的血液中会自然产生一类免疫球蛋白 G（IgG）抗体，这些抗体能够模拟胃黏膜上的糖链与 BabA 结合，从而阻止细菌附。同时，这一过程还能够阻断幽门螺杆菌的 Cag 型 IV 型分泌系统，防止细菌将与胃癌发生有关的 CagA 蛋白转运至胃上皮细胞，从而减少细菌对胃部组织造成的损伤。在动物实验中，研究人员给长期感染幽门螺杆菌的小鼠静脉注射了这类抗体，成功使其慢性胃炎消退。不过，研究人员发现不同个体间这类阻断抗体的水平最多可相差 100 倍。对不同地区人群的研究显示，BabA 阻断抗体水平较低的人群，患十二指肠溃疡和胃癌的风险更高。在确认这一天然免疫机制后，研究人员进一步开发了一种以幽门螺杆菌 BabA 黏附蛋白为基础的实验性疫苗。"
+        ],
+        "source": "IT之家",
+        "group": "IT之家",
+        "link": "https://www.ithome.com/1/047/991.htm",
+        "category": "science",
+        "categoryLabel": "科学",
+        "consensus": 2
+      },
+      "stats": {
+        "visible": 35,
+        "sections": 6,
+        "briefs": 15,
+        "groups": 13,
+        "maxGroupShare": 23,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "BBC×4",
+          "華爾街見聞×3",
+          "IT之家×3",
+          "端傳媒×3",
+          "豆瓣×3"
+        ],
+        "headlineTier": "lead",
+        "headlineConsensus": 1,
+        "groupCap": 8
+      }
+    },
+    "en": {
+      "lang": "en",
+      "headline": {
+        "title": "Flood warnings announced after one of UK’s warmest Christmas Days on record",
+        "lead": "Met Office says cold front will ‘sweep south-eastwards’ on Boxing Day bringing heavy rain and blustery conditions Several flood warnings are in place after one",
+        "body": [
+          "Met Office says cold front will ‘sweep south-eastwards’ on Boxing Day bringing heavy rain and blustery conditions Several flood warnings are in place after one of the mildest Christmases on record gave way to heavy rain and blustery conditions on Boxing Day.",
+          "Four flood warnings were in place on Saturday in areas including New Brighton in Merseyside, the Mersey Estuary in Warrington and South Hayling and South Eastoke seafront in Hampshire, according to the Environment Agency.",
+          "Continue reading..."
+        ],
+        "source": "Guardian World",
+        "group": "Guardian",
+        "link": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
+        "category": "top",
+        "categoryLabel": "Top News",
+        "image": "https://i.guim.co.uk/img/media/7ce0ad1f7c1b420d52934b222d270114b2c0bc5c/260_0_2595_2076/master/2595.jpg?width=140&quality=85&auto=format&fit=max&s=01d3ea1eae47df0f8621c3788569bbef",
+        "consensus": 5
+      },
+      "secondary": {
+        "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+        "lead": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans.",
+        "source": "NYT World",
+        "group": "紐約時報",
+        "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+        "category": "world",
+        "categoryLabel": "World",
+        "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-new-top-bqgc/26int-israel-protests-new-top-bqgc-mediumSquareAt3X.jpg",
+        "consensus": 5
+      },
+      "sections": [
+        {
+          "key": "world",
+          "label": "World",
+          "articles": [
+            {
+              "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+              "lead": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning",
+              "source": "Guardian World",
+              "group": "Guardian",
+              "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=52e4c83fd22e4c4d2f7c216a7e1c1855",
+              "consensus": 5
+            },
+            {
+              "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+              "lead": "Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan.",
+              "source": "NYT World",
+              "group": "紐約時報",
+              "link": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-pakistan-al-jazeera-gvhl/26int-pakistan-al-jazeera-gvhl-mediumSquareAt3X.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Serbia to hold presidential election",
+              "lead": "More than six million Serbians are expected to head to the polls this Sunday for a presidential election overshadowed by a deadly explosion at an arms factory just weeks ago, which killed at least 20 people.",
+              "source": "France24",
+              "group": "France24",
+              "link": "https://www.france24.com/en/serbia-to-hold-presidential-election",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://s.france24.com/media/display/62f94342-014c-11f2-95c6-c96e65c7c051/w:1024/p:16x9/EN-20261226-170338-170527-CS.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "Business",
+          "articles": [
+            {
+              "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
+              "lead": "At least one person killed and 13 injured as parts of Kyiv were left without power and water",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fe379c5cb-5491-4005-8411-9b714c8b4bc7.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+              "consensus": 5
+            },
+            {
+              "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+              "lead": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+              "source": "BBC Business",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2eab/live/c470a780-fd34-11f1-83aa-1be806eb3ef7.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+              "lead": "The first of three planned pauses in fighting for the holidays ended at 2101 GMT on Friday, just over an hour before the attack was reported.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+              "category": "business",
+              "categoryLabel": "Business",
+              "consensus": 5
+            },
+            {
+              "title": "Stop checking your phone and embrace Twixtmas",
+              "lead": "We must protect these soft-bellied days as the last refuge of the value of doing as little as possible",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/fb024cb9-e264-4503-aa32-9ee89e0f63e3",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F205d3f69-4ced-48b2-9b14-9b8276ab9d14.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "Technology",
+          "articles": [
+            {
+              "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+              "lead": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+              "source": "TechCrunch",
+              "group": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            },
+            {
+              "title": "Can the US block China’s access to AI chips?",
+              "lead": "Trump says he will sign a bill tightening export controls.",
+              "source": "Al Jazeera",
+              "group": "Al Jazeera",
+              "link": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+              "category": "tech",
+              "categoryLabel": "Technology"
+            },
+            {
+              "title": "One company says Congress just gave it a green light for deep-sea mining",
+              "lead": "President Donald Trump holds a gold replica of a deep-sea nodule during an American mining industry roundtable at the State Department on August 7th, 2026.",
+              "source": "The Verge",
+              "group": "The Verge",
+              "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+              "category": "tech",
+              "categoryLabel": "Technology"
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "articles": [
+            {
+              "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
+              "lead": "How Newcastle and Man City players rated following their Premier League match.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/20c2/live/b04ad9c0-017a-11f2-83aa-1be806eb3ef7.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Donnarumma needs to be taken out of Man City team - Rooney",
+              "lead": "Match of the Day pundits Wayne Rooney and Glenn Murray believe Gianluigi Donnarumma should be dropped after another \"terrible\" mistake cost Manchester City a goal in their 2-1 win over Newcastle United in the Premier",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e535/live/1e04b5d0-0185-11f2-b462-6bbda1ac84cb.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "'You have to think to change something' - Maresca on Donnarumma error",
+              "lead": "Enzo Maresca admits he is considering Gianluigi Donnarumma's future as Manchester City's starting goalkeeper, after the Italian made another mistake which led to a goal during his side's 2-1 win over Newcastle United in",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e10/live/64a95500-017f-11f2-83aa-1be806eb3ef7.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "Culture",
+          "articles": [
+            {
+              "title": "‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never Once Justifies Its Existence’",
+              "lead": "Christmas Day brought the unveiling of the first two episodes of HBO’s highly anticipated “Harry Potter” series, which, as one might expect, has also drawn a mixed bag of opinions, analysis and praise from TV critics.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/tv/news/harry-potter-divides-critics-hbo-series-reviews-1236984662/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/arabella-stanton-dominic-mclaughlin-alastair-stout_21fdb8.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Jamie Dornan Had Dinner With Robert Pattinson Before ‘Fifty Shades of Grey’ Was Released and Asked Him: ‘Why Didn’t You Just Do It?’",
+              "lead": "A certain generation of fans might best know Jamie Dornan for his role as Christian Grey in the “50 Shades” trilogy, but the actor is opening up about feeling “bamboozled” by the role",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/film/news/jamie-dornan-robert-pattinson-fifty-shades-of-grey-1236984634/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/The-Fashion-Awards-2024-Presented-by-Pandora-Arrivals-Primetime-Screening-The-70th-BFI-London-Film-Festival-Primetime-Photocall-The-83rd-Venice-International-Film-Festival-1000.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "science",
+          "label": "Science",
+          "articles": [
+            {
+              "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+              "lead": "After more than 165 years, one of mathematics’ most famous unsolved problems may finally have met its match. Mathematician Levent Alpöge has used AI to produce a claimed proof of the generalized Riemann hypothesis",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+              "category": "science",
+              "categoryLabel": "Science"
+            },
+            {
+              "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+              "lead": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+              "category": "science",
+              "categoryLabel": "Science"
+            },
+            {
+              "title": "Arctic sea ice is hiding far more life than scientists expected",
+              "lead": "The seemingly lifeless Arctic sea ice conceals a bustling ecosystem of tiny marine animals that survive months of darkness and near-starvation.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
+              "category": "science",
+              "categoryLabel": "Science"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+          "lead": "The official claims Turkey told Khalil al-Hayya they had tracked",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Campaigners urge government to fulfil manifesto promise to ban trail hunting in UK",
+          "lead": "Call comes as more than 100 hunts took place across UK on Boxing Day",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Guardian World",
+          "link": "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting"
+        },
+        {
+          "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
+          "lead": "The Israeli military said it had carried out a strike against Bilal",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "NYT World",
+          "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html"
+        },
+        {
+          "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
+          "lead": "Israel's military claims killing Hezbollah chief of staff as the",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss"
+        },
+        {
+          "title": "Can AI topple live-action? China leads the trend as microdramas captivate global audiences",
+          "lead": "Having spent nearly two decades in the entertainment industry",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "SCMP",
+          "link": "https://www.scmp.com/economy/china-economy/article/3379253/can-ai-topple-live-action-china-leads-trend-microdramas-captivate-global-audiences"
+        },
+        {
+          "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+          "lead": "Russian missile attacks on Kyiv killed one person and wounded 13",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "France24",
+          "link": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends"
+        },
+        {
+          "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+          "lead": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html"
+        },
+        {
+          "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+          "lead": "Every year, TechCrunch’s Startup Battlefield pitch contest draws",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/"
+        },
+        {
+          "title": "Doja Cat Drops Surprise ‘Girljunk Mixtape’ Featuring Leaks and Unreleased Tracks",
+          "lead": "Doja Cat is sliding into the end of the year with the surprise",
+          "category": "culture",
+          "categoryLabel": "Culture",
+          "source": "Variety",
+          "link": "https://variety.com/2026/music/news/doja-cat-surprise-girljunk-mixtape-leaks-unreleased-tracks-1236984596/"
+        },
+        {
+          "title": "Global real house prices suffer longest losing streak since 2008",
+          "lead": "Rises in interest rates and strains on household budgets have put",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+          "lead": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs"
+        },
+        {
+          "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
+          "lead": "A tiny flower that bloomed during the age of the dinosaurs has been",
+          "category": "science",
+          "categoryLabel": "Science",
+          "source": "ScienceDaily",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm"
+        },
+        {
+          "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+          "lead": "Riot police use stun grenades as hundreds of demonstrators break",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Ecuador landslides triggered by heavy rains kill 17",
+          "lead": "Heavy rains triggered deadly landslides in northern Ecuador",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/26/ecuador-landslides-triggered-by-heavy-rains-kill-17.html"
+        },
+        {
+          "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+          "lead": "Every year, TechCrunch’s Startup Battlefield pitch contest draws",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/"
+        },
+        {
+          "title": "J.K. Rowling Praises Paapa Essiedu for ‘Perfectly’ Embodying Severus Snape and Defends His ‘Harry Potter’ Casting: I Only ‘Created the Character… but What Do I Know?’",
+          "lead": "HBO’s new “Harry Potter” series has officially debuted, and J.K.",
+          "category": "culture",
+          "categoryLabel": "Culture",
+          "source": "Variety",
+          "link": "https://variety.com/2026/tv/news/j-k-rowling-praises-pappa-essiedu-snape-harry-potter-1236984567/"
+        }
+      ],
+      "supplement": {
+        "title": "Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher Over ’70s Cinema Heroines",
+        "lead": "Two-thirds of the way through David Fincher’s “The Further Mis-Adventures of Cliff Booth,” Variety makes a cameo. Elizabeth Debicki’s ultrachic movie critic-turned-talent agent Karen Crosby attends a movie premiere at",
+        "body": [
+          "Two-thirds of the way through David Fincher’s “The Further Mis-Adventures of Cliff Booth,” Variety makes a cameo.",
+          "Elizabeth Debicki’s ultrachic movie critic-turned-talent agent Karen Crosby attends a movie premiere at the historic Fox Westwood Village Theatre, and she’s captured in the background of a dozen images snapped for our magazine’s party pages.",
+          "Shutter flash: there’s […]"
+        ],
+        "source": "Variety",
+        "group": "Variety",
+        "link": "https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605/",
+        "category": "culture",
+        "categoryLabel": "Culture",
+        "image": "https://variety.com/wp-content/uploads/2026/12/UFP25_R3_Rec709_2p4gamma_6188x3240_20260826.0274641_R2.jpg",
+        "consensus": 5
+      },
+      "stats": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 17,
+        "maxGroupShare": 14,
+        "categories": 7,
+        "topGroups": [
+          "Variety×5",
+          "BBC×4",
+          "ScienceDaily×4",
+          "TechCrunch×3",
+          "Guardian×2",
+          "紐約時報×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  },
+  "meta": {
+    "generatedAt": "2026-12-27T01:16:38.291Z",
+    "sources": {
+      "configured": 36,
+      "ok": 36,
+      "zhSources": 20,
+      "enSources": 16,
+      "failed": []
+    },
+    "funnels": {
+      "zh": {
+        "fetched": 798,
+        "lang": 455,
+        "fresh": 313,
+        "denoised": 312,
+        "deduped": 291
+      },
+      "en": {
+        "fetched": 798,
+        "lang": 343,
+        "fresh": 242,
+        "denoised": 242,
+        "deduped": 240
+      }
+    },
+    "layout": {
+      "zh": {
+        "visible": 35,
+        "sections": 6,
+        "briefs": 15,
+        "groups": 13,
+        "maxGroupShare": 23,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "BBC×4",
+          "華爾街見聞×3",
+          "IT之家×3",
+          "端傳媒×3",
+          "豆瓣×3"
+        ],
+        "headlineTier": "lead",
+        "headlineConsensus": 1,
+        "groupCap": 8
+      },
+      "en": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 17,
+        "maxGroupShare": 14,
+        "categories": 7,
+        "topGroups": [
+          "Variety×5",
+          "BBC×4",
+          "ScienceDaily×4",
+          "TechCrunch×3",
+          "Guardian×2",
+          "紐約時報×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  }
+}

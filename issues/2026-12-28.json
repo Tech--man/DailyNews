@@ -1,0 +1,906 @@
+{
+  "issue": 104,
+  "date": "2026-12-28",
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "lunar": {
+    "zh": "农历冬月二十 · 冬至",
+    "en": "20th day of the 11th lunar month · Winter Solstice"
+  },
+  "editions": {
+    "zh": {
+      "lang": "zh",
+      "headline": {
+        "title": "古巴国家主席：古巴不寻求战争，也不惧怕战争",
+        "lead": "中新网12月28日电 据土耳其阿纳多卢通讯社报道，当地时间12月27日，古巴国家主席迪亚斯-卡内尔表示，古巴不寻求战争，但也不惧怕战争，将捍卫国家主权和领土完整。他还称，古巴感谢国际社会反对军事威胁的声援。",
+        "body": [
+          "中新网12月28日电 据土耳其阿纳多卢通讯社报道，当地时间12月27日，古巴国家主席迪亚斯-卡内尔表示，古巴不寻求战争，但也不惧怕战争，将捍卫国家主权和领土完整。",
+          "他还称，古巴感谢国际社会反对军事威胁的声援。"
+        ],
+        "source": "中新網國際",
+        "group": "中新社",
+        "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755722.shtml",
+        "category": "world",
+        "categoryLabel": "国际",
+        "consensus": 2
+      },
+      "secondary": {
+        "title": "美国加强芯片管制预计将扩大对华AI领先优势",
+        "lead": "西方评估显示美国公司最先进的模型领先中国约六个月。据前国家安全官员、外部专家以及《纽约时报》的一项分析，强化出口管制预计将使这一优势至少再扩大两个月。 Go Nakamura/Reuters 7月，在上海举行的世界人工智能大会上，人们参观中国人工智能领军企业之一阿里巴巴的展台。",
+        "source": "紐約時報中文",
+        "group": "紐約時報",
+        "link": "https://cn.nytimes.com/usa/20261228/chip-crackdown-congress-china/?utm_source=RSS",
+        "category": "world",
+        "categoryLabel": "国际"
+      },
+      "sections": [
+        {
+          "key": "top",
+          "label": "要闻",
+          "articles": [
+            {
+              "title": "京沪高铁首次开行一站直达列车",
+              "lead": "新华社权威快报 | 京沪高铁首次开行一站直达列车",
+              "source": "中國新聞網",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/sh/2026/12-28/10755757.shtml",
+              "category": "top",
+              "categoryLabel": "要闻",
+              "consensus": 3
+            },
+            {
+              "title": "这是梁杰才故事中让我久久无法释怀的部分",
+              "lead": "语言隔阂塑造着我们看待彼此的方式。用第二语言英语生活的梁杰财在生命的最后时刻是否曾说过什么？他的话又是否会有人愿意倾听？ Charly Triballeau/Agence France-Presse &mdash; Getty Images",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/opinion/20261224/liang-jiecai-jacky-language/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "2026中国年终回顾：高层反腐、习特会晤、经济与就业",
+              "lead": "2026年，中国政坛掀起高层反腐风暴，中美关系在缓和与科技竞争之间拉锯，经济转型面临考验。回顾中国这一年的重大事件，梳理政治、经济与社会的关键变化。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cmlyyv9ekldno/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5e59/live/dbc10ef0-fe99-11f1-a986-a1980be45793.jpg"
+            },
+            {
+              "title": "韩国料理风靡全球，为何本土餐厅却难以为继？",
+              "lead": "韩剧和《黑白大厨》等节目让韩国料理风靡全球，但在本土，因食材成本上涨、员工青黄不接、疫情后外卖文化、预制菜盛行等因素，传统韩式餐厅愈来愈难以生存。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cwj33034r0epo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/376a/live/21750000-f9c7-11f1-857b-116d6e26972c.jpg"
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "财经",
+          "articles": [
+            {
+              "title": "提升民生政策精准性有效性",
+              "lead": "民政部、财政部日前启动向特困人员、孤儿等困难群众发放一次性生活补助。补助所需资金全部由中央和省级财政承担，其中中央财政承担95%。目前，发放工作已有序完成。这一暖心举措，是落实中央经济工作会议部署的民生实事，传递出国家财力更加注重投资于人，着力保障和改善民生的重要信号。",
+              "source": "中新網財經",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cj/2026/12-28/10755766.shtml",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "京沪高铁首次开行一站直达列车，1318公里仅需4小时8分",
+              "lead": "",
+              "source": "界面新聞",
+              "group": "界面",
+              "link": "https://www.jiemian.com/article/15493539.html",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 3
+            },
+            {
+              "title": "川崎重工掌门人给人形机器人热潮降温：工厂量产未必需要“人形”",
+              "lead": "日本工业机器人巨头川崎重工首席执行官 Yasuhiko Hashimoto 警告称， 当前市场对人形机器人颠覆制造业的预期被过度炒作 ，在工厂量产环节盲目追求“人形”缺乏商业逻辑。 据英国《金融时报》12月27日报道，Yasuhiko Hashimoto指出，通用型人形机器人面临沦为“样样稀松”的风险，在实际的大规模生产线上，其表现难以超越专用设备。",
+              "source": "華爾街見聞",
+              "group": "華爾街見聞",
+              "link": "https://wallstreetcn.com/articles/3788999",
+              "category": "business",
+              "categoryLabel": "财经"
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "科技",
+          "articles": [
+            {
+              "title": "科学家开始利用“真空”中的量子涨落 在无需持续供能的情况下调控量子材料",
+              "lead": "哥伦比亚大学最新实验表明，通过定制材料所处的电磁环境，人们有望找到不依赖持续外部能量供给来操控量子态的新途径。即便在完全黑暗的环境中，电磁场也会按照量子力学规律不断涨落。科学家正在学习利用这些涨落来改变量子材料的物理性质，而不必依赖加热、加压或发射激光脉冲等传统手段。 阅读全文",
+              "source": "cnBeta",
+              "group": "cnBeta",
+              "link": "https://www.cnbeta.com.tw/articles/science/1592842.htm",
+              "category": "tech",
+              "categoryLabel": "科技"
+            },
+            {
+              "title": "算力产业链量价齐升，国产芯片与端侧AI景气共振，南方基金旗下相关ETF备受关注",
+              "lead": "上周（截至2026年12月25日）半导体芯片产业链相关指数普遍上涨：科创新材料ETF南方（588160）跟踪的上证科创板新材料指数上涨8.41%。",
+              "source": "界面新聞",
+              "group": "界面",
+              "link": "https://www.jiemian.com/article/15493454.html",
+              "category": "tech",
+              "categoryLabel": "科技"
+            },
+            {
+              "title": "仅需 4 小时 08 分：今起京沪高铁可“一站直达”，1318 公里中途不停",
+              "lead": "IT之家 12 月 28 日消息，今日零时起，全国铁路实行 2027 年一季度列车运行图，同步实施第二批列车车次变更，启用新的动车组列车车次编码体系。 京沪高铁也将首次开行北京南至上海虹桥间一站直达列车 4 列 ，列车运行时间进一步压缩。 G3 次列车车型为复兴号 CR400BF-BS 型智能动车组，采用 17 节长编组设计，总定员 1347 人，最高运行时速 350 公里。",
+              "source": "IT之家",
+              "group": "IT之家",
+              "link": "https://www.ithome.com/1/048/276.htm",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 3
+            }
+          ]
+        },
+        {
+          "key": "world",
+          "label": "国际",
+          "articles": [
+            {
+              "title": "化学教授萨伊契奇宣布赢得塞尔维亚总统选举，武契奇祝贺",
+              "lead": "化学教授萨伊契奇宣布赢得塞尔维亚总统选举，武契奇祝贺｜国际早察",
+              "source": "中國新聞網",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755750.shtml",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "Z世代、AI 与塔罗牌：透过聊天机器人寻求关系连结的年轻人",
+              "lead": "使用人工智能进行塔罗牌占卜，是否已过于偏离这项活动所依循的传统，甚至构成对传统的不敬？",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/c6vgg78mx2j4o/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6974/live/aa0de720-f886-11f1-9640-53a78e398cb4.jpg"
+            },
+            {
+              "title": "特朗普：古巴拥有并正在生产导弹和无人机",
+              "lead": "中新网12月28日电 据美国福克斯新闻网当地时间27日报道，美国总统特朗普表示，古巴拥有并正在生产导弹和无人机。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-28/10755730.shtml",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "日本温泉：走进「地狱」，体验延续数百年的养生传统",
+              "lead": "在日本别府市的铁轮地区，过去的旅客会在当地住上数星期，浸泡温泉，并利用地热蒸气烹煮食物。如今，当地旅馆经营者正尝试调整这项传统，让它融入现代生活。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cv6224y7dg21o/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/697d/live/c69abaf0-008b-11f2-83aa-1be806eb3ef7.jpg"
+            },
+            {
+              "title": "从苏联到中国，为何看似牢不可破的强权可能比想像中脆弱？",
+              "lead": "BBC世界事务编辑约翰·辛普森提出疑问：突如其来的转变，会不会比任何人预想的还要更快到来？",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cj5yygng5021o/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/136c/live/85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "文化",
+          "articles": [
+            {
+              "title": "一个亚裔按摩女工的死亡：「只有在她们死了的时候才能受到关注」",
+              "lead": "今年11月，华人按摩女工黄少灵在美国遇害身亡，身中77处刀伤。一个多月来，她的朋友和草根组织红莺歌，一直在为其家人筹款、处理黄少灵的后事。 红莺歌位于纽约，长期关注移民按摩女工的处境。我们采访了团队成员fran和Lin，从她们的讲述中，可以发现：从宋飏到黄少灵，九年来，来自个人的、国家的暴力，在美国亚裔按摩女工身上反复重演，形成了一种漫长的女性命运循环。 「这些事情可能就这样过去了，她们谁都不会告诉，只有在她们死了的时候才能受到关注。",
+              "source": "端傳媒",
+              "group": "端傳媒",
+              "link": "https://theinitium.com/20261228-international-death-of-an-asian-female-massage-therapist/",
+              "category": "culture",
+              "categoryLabel": "文化",
+              "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/----------------------------------------------------------------W-3.jpg"
+            },
+            {
+              "title": "专家：彩调传承需以人为本 用乡土韵味续新声",
+              "lead": "中新网南宁12月27日电 (俞靖)12月27日，纪念广西戏剧院彩调剧团建团70周年老艺术家座谈会在南宁召开，彩调艺术家和业界人士齐聚一堂，围绕演员塑造、经典复排、剧团建设等议题，为广西彩调剧种传承发展献策。",
+              "source": "中新網文化",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cul/2026/12-27/10755677.shtml",
+              "category": "culture",
+              "categoryLabel": "文化"
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "体育",
+          "articles": [
+            {
+              "title": "CBA一周综述：北京、浙江连胜 上海遇挑战",
+              "lead": "中新社北京12月27日电 (记者 国璇)2026-2027赛季中国男子篮球职业联赛(CBA)本周展开了第16轮至第19轮的较量。北京队继续领跑积分榜，并刷新队史多项纪录；浙江队豪取11连胜，升至积分榜次席；卫冕冠军上海队不敌山东队，遭遇本赛季在主场的首次失利。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-28/10755721.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            },
+            {
+              "title": "逾百名车手广州争夺今年中国山地速降联赛总决赛冠军",
+              "lead": "中新网广州12月27日电 (记者 王坚)2026年中国山地速降联赛总决赛(广州白云)26日在广州白云区太和镇白山村(帽峰山南麓)开幕。帽峰山速降1号线全新赛道在当天官方训练中首次启用，104名持积分晋级的车手分批熟悉赛道、测试车辆设置。27日将举行资格赛和总决赛，角逐年度总冠军。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-27/10755559.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "香港资料外泄事故激增，AI如何改变网络攻击？",
+          "lead": "有专家警告，目前的资料外泄浪潮只属第一波网络攻击，未来或会出现针对金融机构的第二波攻势。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "特朗普警告共和党人：芯片出口管制法案或使对台动武“不可避免”",
+          "lead": "一份以美国总统特朗普名义发出的信息警告国会共和党人，新的芯片出口管制措施“可能最终真的演变成第三次世界大战”。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "cnBeta",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1592848.htm"
+        },
+        {
+          "title": "A股开盘：三大指数集体低开，光刻机、稀土永磁、智能穿戴等概念走弱",
+          "lead": "12月28日早间A股开盘，上证指数跌0.26%，深证成指跌0.46%，创业板指跌0.56%，北证50涨0.03%。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15493562.html"
+        },
+        {
+          "title": "本周重磅日程：美联储纪要、中国PMI、特朗普签署芯片法案的最后期限",
+          "lead": "12月28日 - 01月03日当周重磅财经事件一览，以下均为北京时间： 本周迎来2026年收官时刻，见闻财经日历提醒本周重点关注",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3788982"
+        },
+        {
+          "title": "特朗普：我不会签署《出口管制现代化法案》，因为它严重损害中美关系",
+          "lead": "IT之家 12 月 28 日消息，美国总统唐纳德 · 特朗普今日在 X 平台发文称， 他不会签署《2026 年出口管制现代化法案》",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "IT之家",
+          "link": "https://www.ithome.com/1/048/283.htm"
+        },
+        {
+          "title": "早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密",
+          "lead": "多家中国企业限制 Claude 抓取内容 我国 AI 日均 Token 调用量突破 1200 万亿 Claude 擅自修改科研数据",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "愛范兒",
+          "link": "https://www.ifanr.com/1704750?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "title": "特朗普发文称不会签署芯片管制法案 因为它“没有必要”且会严重损害美中关系",
+          "lead": "美国总统特朗普当地时间27日在社交媒体平台上发文称，自己不会签署《2026年出口管制现代化法案》，理由是“它没有必要，且会严重损害美中关系”。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "https://finance.eastmoney.com/news/1345,202612283965359534.html"
+        },
+        {
+          "title": "EZTV 被入侵，电视节目文件被替换为 Windows 恶意程序",
+          "lead": "流行种子下载站 EZTV 被黑客入侵，基本上所有电视节目文件都被替换为 Windows 恶意程序。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "Solidot",
+          "link": "https://www.solidot.org/story?sid=86266"
+        },
+        {
+          "title": "[分享创造] 开源了一套为 uni-app x 蒸汽模式从零做的五端 UI 组件库 Mugsun UI（151 组件，MIT）",
+          "lead": "最近几个月一直在折腾 uni-app x 的蒸汽模式（Vapor + 标准 TS + 样式隔离 2.0）",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "V2EX",
+          "link": "https://www.v2ex.com/t/1268065#reply0"
+        },
+        {
+          "title": "Pokémon GO与他们的十年：黄色的电气鼠，永远都只叫做比卡超",
+          "lead": "巴士上层车厢内，有人闭目养神、有人追看社交平台热话，各自享受上班前属于自己的片刻。Celester习惯坐在左边靠窗位置，避开太阳直射",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261227-hongkong-gameon-pokemon-go-10th-anniversary/"
+        },
+        {
+          "title": "我的英雄 (评论: 尘落)",
+          "lead": "Liv Z 评论: 尘落 评价: 力荐",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17975177/"
+        },
+        {
+          "title": "芬兰指俄罗斯一周两度侵犯领空，境内击落疑似巡航导弹",
+          "lead": "芬兰国防部长表示，会严肃看待这宗「涉嫌侵犯领土的事件」，并已展开调查。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/cmree7e004lqo/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "谷歌将更新生成式AI禁止使用政策，防范模型被用于破解广泛使用的加密方案",
+          "lead": "谷歌DeepMind当地时间12月27日发布声明称，将更新《生成式AI禁止使用政策》，进一步明确禁止使用其模型削弱广泛使用的加密软件的安全性。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15493520.html"
+        },
+        {
+          "title": "快看漫画押注AI互娱的重模式：用游戏搭台，让AI演戏",
+          "lead": "12月15日，快看漫画旗下AI互动叙事产品Livo结束了第二次内测。 Livo产品负责人汪晔告诉全天候科技，相比第一次测试",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3789011"
+        },
+        {
+          "title": "对观众最起码的尊重都没有？ (评论: 一年一度笑声大会)",
+          "lead": "LeslieFreung 评论: 一年一度笑声大会 评价:",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17974886/"
+        },
+        {
+          "title": "“我们以前见过 在94年夏天” (评论: 爱在午夜降临前)",
+          "lead": "大雪将至 评论: 爱在午夜降临前 评价: 力荐",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17974491/"
+        }
+      ],
+      "supplement": {
+        "title": "世间已无Clint Eastwood",
+        "lead": "编按： 2026年12月22日，美国演员、导演Clint Eastwood（影迷暱称「东木」） 在加州家中去世，享年96岁。他在银幕上塑造了孤身执行正义的美国英雄，又在自己执导的电影里反复质疑公权力。本文重看他的作品与争议，追问东木所代表的美国神话如何形成，以及美国宪法开头「我们人民」的「我们」又究竟是谁。 在《老爷车》（Gran Torino，港译《驱．逐》，台译《经典老爷车》，2008）的结尾，东木老爷子舒服地把自己装进了棺材。",
+        "body": [
+          "编按： 2026年12月22日，美国演员、导演Clint Eastwood（影迷暱称「东木」） 在加州家中去世，享年96岁。他在银幕上塑造了孤身执行正义的美国英雄，又在自己执导的电影里反复质疑公权力。本文重看他的作品与争议，追问东木所代表的美国神话如何形成，以及美国宪法开头「我们人民」的「我们」又究竟是谁。在《老爷车》（Gran Torino，港译《驱．逐》，台译《经典老爷车》，2008）的结尾，东木老爷子舒服地把自己装进了棺材。现在，他真的走了。在他的灵魂飘向天国的这一路，《老爷车》还会奏响吗？某种美国 东木故事的开头可以是洛杉矶平民家庭的男孩没上大学转而参军，可以是青年辗转于木材厂、钢铁厂、造纸厂的社会大学——像众多励志故事那样。",
+          "但我想下面这个开头更富意味深长： 1960年代初沙治奥·里昂尼（Sergio Leone，台译：塞吉欧·李昂尼）筹备《荒野大镖客》（A Fistful of Dollars，港译《独行侠连环夺命枪》，1964）时，尽管班底很意大利，却决心找一位美国主演来提高影片在英语国家的影响力。当时已在电视圈展露头角但还在电影圈跑龙套的东木因愿接受较低片酬脱颖而出。《荒野大镖客》因和黑泽明《用心棒》（Yojimbo，台译《大镖客》，1961）的雷同陷入争议而推迟在美国上映，影片却在欧洲大获成功。东木受益于某种美国性在欧洲一战成名，又借由在欧洲的成功反哺本土。这个「外乡人」的剧本分明是西部片的开始：外乡人骑马走进沙漠中的聚落，人们警惕地观观察打量这个陌客。陌客带来暴力、争斗、死亡和新的秩序。他将在混乱的枪声大作后保持站立。",
+          "后者证明他就是美国。美国是上帝的选民。独立战争的胜利即是最初的体现。美国在新大陆的扩张是历史的进步也是神意旨的体现。这就是美国的昭昭天命（Manifest Destiny）。作为一种类型，西部片反复陈述着这个关于美国的神话。东木是这个神话的经典形象之一。"
+        ],
+        "source": "端傳媒",
+        "group": "端傳媒",
+        "link": "https://theinitium.com/20261228-opinion-the-death-of-clint-eastwood/",
+        "category": "culture",
+        "categoryLabel": "文化",
+        "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/GettyImages-607434546-copy.jpg"
+      },
+      "stats": {
+        "visible": 38,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 15,
+        "maxGroupShare": 21,
+        "categories": 6,
+        "topGroups": [
+          "中新社×8",
+          "BBC×5",
+          "華爾街見聞×3",
+          "端傳媒×3",
+          "豆瓣×3",
+          "紐約時報×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 2,
+        "groupCap": 8
+      }
+    },
+    "en": {
+      "lang": "en",
+      "headline": {
+        "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+        "lead": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+        "body": [
+          "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature."
+        ],
+        "source": "BBC Business",
+        "group": "BBC",
+        "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+        "category": "tech",
+        "categoryLabel": "Technology",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+        "consensus": 5
+      },
+      "secondary": {
+        "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+        "lead": "Early results give student-backed chemistry professor almost 83% of vote in race boycotted by main ⁠opposition Radomir Saičić",
+        "source": "Guardian World",
+        "group": "Guardian",
+        "link": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+        "category": "world",
+        "categoryLabel": "World",
+        "image": "https://i.guim.co.uk/img/media/3c986e7bb658b2e8d6f5b6b4f9c5904a39d4f6f3/1000_34_5737_4589/master/5737.jpg?width=140&quality=85&auto=format&fit=max&s=5056366a9a2b73cb916accda1da99ab3",
+        "consensus": 5
+      },
+      "sections": [
+        {
+          "key": "world",
+          "label": "World",
+          "articles": [
+            {
+              "title": "Serbia's student-led movement declares victory in presidential election",
+              "lead": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+              "source": "BBC News",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+              "lead": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning",
+              "source": "Guardian World",
+              "group": "Guardian",
+              "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=52e4c83fd22e4c4d2f7c216a7e1c1855",
+              "consensus": 5
+            },
+            {
+              "title": "Will Serbia’s New Government Take On Russia?",
+              "lead": "A Sunday election completed a tumultuous political transition, ushering in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
+              "source": "NYT World",
+              "group": "紐約時報",
+              "link": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-serbia-blast-1-fjhc/27int-serbia-blast-1-fjhc-mediumSquareAt3X.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "Business",
+          "articles": [
+            {
+              "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+              "lead": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+              "source": "BBC Business",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Trump says China export controls bill will become law without his signature",
+              "lead": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F0d41a4b1-8022-4d8d-9a24-16c241e54679.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+              "consensus": 5
+            },
+            {
+              "title": "Trump says he will let export-control bill become law without his signature",
+              "lead": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+              "category": "business",
+              "categoryLabel": "Business",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "Technology",
+          "articles": [
+            {
+              "title": "Trump says he will not sign bill tightening AI chip export restrictions",
+              "lead": "US President Donald Trump said on Sunday he would allow legislation tightening chip export controls to become law without his signature, citing national security concerns and risks to relations with China.",
+              "source": "France24",
+              "group": "France24",
+              "link": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "image": "https://s.france24.com/media/display/c8015418-0242-11f2-9a79-93f4f5b28d02/w:1024/p:16x9/2c04728c5e92c19d9c46e118f0e7c4ff60d0c0cc.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+              "lead": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+              "source": "TechCrunch",
+              "group": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            },
+            {
+              "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+              "lead": "The Yoto Mini comes with us everywhere, whether our son is coloring, bathing, or having his diaper changed. | Photo: Cameron Faulkner / The Verge The Yoto Mini is one of those devices I wanted to have an excuse to try",
+              "source": "The Verge",
+              "group": "The Verge",
+              "link": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+              "category": "tech",
+              "categoryLabel": "Technology"
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "articles": [
+            {
+              "title": "How Rashford gave Man Utd something different in number nine role",
+              "lead": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d679/live/e7d0e850-024a-11f2-b462-6bbda1ac84cb.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Tiger Woods makes shaky return for Jupiter Links Golf Club in TGL season opener",
+              "lead": "Woods, who co-founded the league with Northern Irishman McIlroy, has now made competitive appearances in all three of the league's seasons.",
+              "source": "Japan Times",
+              "group": "Japan Times",
+              "link": "https://www.japantimes.co.jp/sports/2026/12/28/more-sports/tiger-woods-tgl-return/",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/28/581383.JPG"
+            },
+            {
+              "title": "Inter weigh up Donnarumma move - Monday's gossip",
+              "lead": "Manchester City goalkeeper Gianluigi Donnarumma a target for Inter Milan, Arsenal revive interest in Juventus winger Kenan Yildiz, Liverpool cool enthusiasm for Milan centre-back Koni de Winter, plus more.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7020/live/3c32e4f0-0234-11f2-ba97-611a076c63cf.png"
+            },
+            {
+              "title": "Exeter seal dramatic win over Saracens in Prem",
+              "lead": "Exeter score a late penalty to hold on as they beat Saracens 20-19 in a dramatic Prem encounter.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ckedq3q01gq9o?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2ab/live/9fbc7c60-0217-11f2-bd56-651598cca0c5.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "Culture",
+          "articles": [
+            {
+              "title": "Jack Black Says Inde Navarrette Should Win the Best Actress Oscar for Her ‘Terrifying’ ‘Obsession’ Performance: ‘She Is the Engine of That Movie’",
+              "lead": "Oscar nominations might not be announced for another month, but Jack Black is making his choice for best actress crystal clear. While guesting on Dana Carvey and David Spade’s “Fly on the Wall” podcast",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/film/news/jack-black-inde-navarrates-obsession-best-actress-oscar-1236984803/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/US-ENTERTAINMENT-FILM-PREMIERE-2026-Gotham-Film-Awards-Arrivals-1000.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Uncle Nearest Criminal Charges Shock Entertainment Industry Investors and Associates of Couple at Center of Whiskey Brand Scandal",
+              "lead": "The shock was profound on Dec. 7 as news of the federal indictment and arrests spread through Hollywood and private investment circles on both coasts.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/biz/news/uncle-nearest-fawn-keith-weaver-charges-fraud-shock-1236984661/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2308731212.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "science",
+          "label": "Science",
+          "articles": [
+            {
+              "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
+              "lead": "Inspired by human skin, researchers have engineered a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+              "lead": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+              "category": "science",
+              "categoryLabel": "Science"
+            },
+            {
+              "title": "The mummy’s curse may be real, but it’s not supernatural",
+              "lead": "The mummy’s curse may be more than an ancient legend, as scientists warn that mummified remains sold online could harbor dangerous fungal spores and toxic embalming chemicals.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261215075915.htm",
+              "category": "science",
+              "categoryLabel": "Science"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
+          "lead": "Gadi Eisenkot became Israel’s new leader two weeks ago",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "NYT World",
+          "link": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html"
+        },
+        {
+          "title": "US family killed in crash while driving wrongfully accused son home from jail",
+          "lead": "Two parents and two brothers in Lopez family died in New York on",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Guardian World",
+          "link": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail"
+        },
+        {
+          "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+          "lead": "People started pushing at the entrance of the venue",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+          "lead": "",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "France24",
+          "link": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite"
+        },
+        {
+          "title": "Japan’s education minister quits in second cabinet exit under Takaichi",
+          "lead": "⁠Japan’s education ⁠minister, Yoshihiro Seki",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "SCMP",
+          "link": "https://www.scmp.com/news/asia/east-asia/article/3379476/japans-education-minister-quits-second-cabinet-exit-under-takaichi"
+        },
+        {
+          "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
+          "lead": "The king has ordered ministers from the Barisan Nasional coalition to",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss"
+        },
+        {
+          "title": "AI debt insurance cost surges to record level",
+          "lead": "The cost of credit default swaps has risen throughout the year",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+          "lead": "Democrats, who will assume power in the House and Senate next week",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html"
+        },
+        {
+          "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+          "lead": "Every year, TechCrunch’s Startup Battlefield pitch contest draws",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/"
+        },
+        {
+          "title": "David Krumholtz Says He Didn’t Plan to ‘Just Run Away’ and ‘Stop Acting’ After Announcing He’d Put His Career on Hold: ‘I Want Something New For My Life’",
+          "lead": "Months after “Supergirl” and “10 Things I Hate About You” star David",
+          "category": "culture",
+          "categoryLabel": "Culture",
+          "source": "Variety",
+          "link": "https://variety.com/2026/film/news/david-krumholtz-stop-acting-clarifiy-career-on-hold-1236984831/"
+        },
+        {
+          "title": "How China’s EVs became an existential threat to the US",
+          "lead": "A BYD cargo ship loads vehicles destined for overseas markets at",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit"
+        },
+        {
+          "title": "Blocking just one protein supercharges the immune system against cancer",
+          "lead": "Scientists have found that blocking a single protein can reprogram",
+          "category": "science",
+          "categoryLabel": "Science",
+          "source": "ScienceDaily",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm"
+        },
+        {
+          "title": "HSBC cracks down on property loans in Hong Kong",
+          "lead": "Bank pursues winding-up petitions against Chinese developers and a",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/4cc65452-7b63-4437-a2aa-cdaa52fc8145?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+          "lead": "Hezbollah said its military commander Abu Issa",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html"
+        },
+        {
+          "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+          "lead": "Mobile carrier Vodafone announced that a cyberattack on December 22",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/"
+        },
+        {
+          "title": "Denosh Bennett, ‘Making the Band’ Contestant and Backup Dancer, Dies at 50",
+          "lead": "Denosh Bennett, a singer and dancer who competed on “Making the Band",
+          "category": "culture",
+          "categoryLabel": "Culture",
+          "source": "Variety",
+          "link": "https://variety.com/2026/music/people-news/denosh-bennett-dead-making-the-band-contestant-1236984787/"
+        }
+      ],
+      "supplement": {
+        "title": "Kit Harington Says Controversy Around J.K. Rowling and ‘Harry Potter’ Is ‘Not Something I Really Want to Get Into’: ‘People Have Very Strong Feelings… I Have My Own’",
+        "lead": "Kit Harington, who will appear in Season 2 of HBO’s “Harry Potter” TV series as Gilderoy Lockhart, has issued a statement on author J.K.",
+        "body": [
+          "Kit Harington, who will appear in Season 2 of HBO’s “Harry Potter” TV series as Gilderoy Lockhart, has issued a statement on author J.K.",
+          "Rowling’s controversial beliefs regarding the transgender community, which is that he actually won’t be discussing the matter at all, or at least not in time-constrained interviews.",
+          "Speaking with The Independent, the […]"
+        ],
+        "source": "Variety",
+        "group": "Variety",
+        "link": "https://variety.com/2026/tv/news/harry-potter-kit-harington-j-k-rowling-controversy-1236984835/",
+        "category": "culture",
+        "categoryLabel": "Culture",
+        "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2272789827.jpg",
+        "consensus": 5
+      },
+      "stats": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 18,
+        "maxGroupShare": 16,
+        "categories": 7,
+        "topGroups": [
+          "BBC×6",
+          "Variety×5",
+          "ScienceDaily×4",
+          "TechCrunch×3",
+          "Guardian×2",
+          "France24×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  },
+  "meta": {
+    "generatedAt": "2026-12-28T01:58:20.218Z",
+    "sources": {
+      "configured": 36,
+      "ok": 36,
+      "zhSources": 20,
+      "enSources": 16,
+      "failed": []
+    },
+    "funnels": {
+      "zh": {
+        "fetched": 794,
+        "lang": 452,
+        "fresh": 303,
+        "denoised": 303,
+        "deduped": 288
+      },
+      "en": {
+        "fetched": 794,
+        "lang": 342,
+        "fresh": 257,
+        "denoised": 256,
+        "deduped": 250
+      }
+    },
+    "layout": {
+      "zh": {
+        "visible": 38,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 15,
+        "maxGroupShare": 21,
+        "categories": 6,
+        "topGroups": [
+          "中新社×8",
+          "BBC×5",
+          "華爾街見聞×3",
+          "端傳媒×3",
+          "豆瓣×3",
+          "紐約時報×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 2,
+        "groupCap": 8
+      },
+      "en": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 18,
+        "maxGroupShare": 16,
+        "categories": 7,
+        "topGroups": [
+          "BBC×6",
+          "Variety×5",
+          "ScienceDaily×4",
+          "TechCrunch×3",
+          "Guardian×2",
+          "France24×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  }
+}

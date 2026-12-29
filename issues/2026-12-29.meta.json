@@ -1,0 +1,71 @@
+{
+  "generatedAt": "2026-12-29T04:09:10.730Z",
+  "sources": {
+    "configured": 36,
+    "ok": 35,
+    "zhSources": 20,
+    "enSources": 16,
+    "failed": [
+      {
+        "name": "界面新聞",
+        "reason": "fetch failed"
+      }
+    ]
+  },
+  "funnels": {
+    "zh": {
+      "fetched": 770,
+      "lang": 428,
+      "fresh": 342,
+      "denoised": 342,
+      "deduped": 327
+    },
+    "en": {
+      "fetched": 770,
+      "lang": 342,
+      "fresh": 270,
+      "denoised": 268,
+      "deduped": 259
+    }
+  },
+  "layout": {
+    "zh": {
+      "visible": 38,
+      "sections": 7,
+      "briefs": 16,
+      "groups": 14,
+      "maxGroupShare": 21,
+      "categories": 7,
+      "topGroups": [
+        "中新社×8",
+        "紐約時報×6",
+        "端傳媒×4",
+        "華爾街見聞×3",
+        "東方財富×3",
+        "BBC×2"
+      ],
+      "headlineTier": "consensus+lead",
+      "headlineConsensus": 2,
+      "groupCap": 8
+    },
+    "en": {
+      "visible": 38,
+      "sections": 6,
+      "briefs": 16,
+      "groups": 19,
+      "maxGroupShare": 16,
+      "categories": 7,
+      "topGroups": [
+        "BBC×6",
+        "Variety×4",
+        "ScienceDaily×4",
+        "TechCrunch×3",
+        "紐約時報×2",
+        "Guardian×2"
+      ],
+      "headlineTier": "consensus+lead",
+      "headlineConsensus": 5,
+      "groupCap": 7
+    }
+  }
+}

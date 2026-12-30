@@ -1,0 +1,926 @@
+{
+  "issue": 106,
+  "date": "2026-12-30",
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "lunar": {
+    "zh": "农历冬月廿二 · 冬至",
+    "en": "22nd day of the 11th lunar month · Winter Solstice"
+  },
+  "editions": {
+    "zh": {
+      "lang": "zh",
+      "headline": {
+        "title": "美团：2027年为骑手提供更多社保补贴，减轻骑手参保负担",
+        "lead": "12月29日，美团公布2026年骑手保障工作进展及2027年保障计划。美团表示，2027年将进一步升级骑手养老保险缴费服务机制，扩大补贴覆盖范围，向更多骑手提供更高比例的社保补贴，减轻骑手个人缴费负担。",
+        "body": [
+          "12月29日，美团公布2026年骑手保障工作进展及2027年保障计划。",
+          "美团表示，2027年将进一步升级骑手养老保险缴费服务机制，扩大补贴覆盖范围，向更多骑手提供更高比例的社保补贴，减轻骑手个人缴费负担。"
+        ],
+        "source": "中國新聞網",
+        "group": "中新社",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757031.shtml",
+        "category": "top",
+        "categoryLabel": "要闻"
+      },
+      "secondary": {
+        "title": "特朗普打击古巴或助推北京对台湾武力威慑",
+        "lead": "特朗普的做法巩固了中国的理念：大国可以将自身意志强加于邻国。分析认为，超级大国应将世界划分为各自控制区域的想法或为北京加大对台施压提供更多空间。 The New York Times 周一，哈瓦那一处古巴海军基地遭到美国打击后冒起滚滚浓烟。",
+        "source": "紐約時報中文",
+        "group": "紐約時報",
+        "link": "https://cn.nytimes.com/world/20261230/trump-cuba-taiwan-china/?utm_source=RSS",
+        "category": "world",
+        "categoryLabel": "国际"
+      },
+      "sections": [
+        {
+          "key": "top",
+          "label": "要闻",
+          "articles": [
+            {
+              "title": "特朗普称鲁比奥正与古巴代表谈判 进展“非常顺利”",
+              "lead": "中新网12月30日电 综合报道，美国总统特朗普当地时间29日称，国务卿鲁比奥正与古巴代表谈判，双方“每小时都在沟通”，并称谈判进展“非常顺利”。",
+              "source": "中國新聞網",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757023.shtml",
+              "category": "top",
+              "categoryLabel": "要闻",
+              "consensus": 2
+            },
+            {
+              "title": "美国轰炸古巴如何影响中国在拉美战略部署？",
+              "lead": "BBC中文访问研究中美关系及拉丁美洲事务专家，梳理中古两国关系连结，分析美国军事行动背后的战略考量及其潜在影响。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cv622x0y9g75o/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/97ac/live/81488290-0395-11f2-961e-b970dd85c568.jpg"
+            },
+            {
+              "title": "特朗普将台湾表述为中国一部分，台湾称其言论“错误”",
+              "lead": "特朗普在谈及芯片法案时将台湾表述为中国的一部分，台湾外交部予以驳斥，称台湾和北京“互不隶属”，并表示特朗普的言论无助于台北与华盛顿之间的合作。 Kenny Holston/The New York Times 本月早些时候，中国领导人习近平与特朗普总统举行会晤。分析人士指出，尽管中美两国在争夺技术霸权，但双方仍试图避免爆发全面经济战。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/world/20261229/taiwan-trump-china-chips/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "美国是如何试图推翻古巴政府的",
+              "lead": "美军周一对哈瓦那发动军事打击，标志着特朗普政府推翻古巴政府的企图大幅升级。美国自今年1月以来一直对古巴实施燃料封锁，加剧了该国的人道主义危机。 Yamil Lage/Agence France-Presse — Getty Images 上个月在哈瓦那。美国对古巴的封锁导致了停电和食品短缺。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/world/20261229/us-cuba-blockade/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "财经",
+          "articles": [
+            {
+              "title": "A股开盘：超3600只个股飘绿，三大指数集体低开",
+              "lead": "A股开盘：超3600只个股飘绿，三大指数集体低开；通信设备、半导体、贵金属下跌；汽车、海运飘红",
+              "source": "中新網財經",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757018.shtml",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "不到4个月再获数亿元融资，清华系千诀科技加码机器人大脑生意",
+              "lead": "华尔街见闻 ·全天候科技独家获悉，具身智能企业千诀科技近日完成数亿元 B1 轮融资，本轮融资由宁创投、钟山科创基金联合投资，老股东英诺基金继续追加投资。 本轮融资将主要用于预测式世界模型及具身智能核心技术研发、产品迭代、人才引进与产业化布局。 这距离千诀科技上一次官宣融资仅过去不到 4 个月。 今年 9 月，千诀科技宣布完成数亿元 A+ 轮融资，投资方包括元禾厚望、筱光资本、芯能创投、英诺天使基金、京铭资本、未来边际创投等。",
+              "source": "華爾街見聞",
+              "group": "華爾街見聞",
+              "link": "https://wallstreetcn.com/articles/3789179",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "市场提前为美联储连续加息做准备？美债抛盘悄然“苏醒”！",
+              "lead": "由于投资者愈发担忧唐纳德·特朗普总统对古巴发动的袭击可能演变为一场旷日持久的冲突，进而推 高通 胀并增加政府支出，美国国债及其他主要债券市场年底前再度普遍下跌，投资者似乎也正在为美联储明年一季度的连续加息提前做起准备。 行情数据显示，此番跌势推动美国10年期国债收益率周二在清淡市况中一度大幅走高8个基点，至5.10%，尾盘涨幅才收窄至约4.26个基点，报5.066%。",
+              "source": "東方財富",
+              "group": "東方財富",
+              "link": "https://futures.eastmoney.com/news/11233,202612303967537365.html",
+              "category": "business",
+              "categoryLabel": "财经"
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "科技",
+          "articles": [
+            {
+              "title": "Claude桌面端被曝暗藏Umber Finch加密模块 执行153次系统查询",
+              "lead": "在华盛顿天天讲AI安全、讲伦理底线、甚至给大模型研究“权利”和“良知”的Anthropic，在2026年最后一周被自己的用户按上了“间谍软件”的帽子。圣诞节前后，开源项目LiteLoaderCC拆解Claude桌面端安装包时，揪出一个叫Umber Finch的加密模块。 阅读全文",
+              "source": "cnBeta",
+              "group": "cnBeta",
+              "link": "https://www.cnbeta.com.tw/articles/tech/1593176.htm",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 3
+            },
+            {
+              "title": "微软新研究让 AI 学会自己“招兵买马”，147 个智能体狂肝 3 小时写赢世界冠军方案",
+              "lead": "IT之家 12 月 30 日消息，微软亚洲研究院携手华中科技大学、复旦大学的研究人员，于 12 月 21 日在 arXiv 发布论文， 提出一种名为 SMAT（自管理智能体团队）的多智能体协作框架。 IT之家注：该框架聚焦智能体编排，不再由人类设计者或中央“指挥官”预先安排，改为干活的智能体自己决定如何组织。",
+              "source": "IT之家",
+              "group": "IT之家",
+              "link": "https://www.ithome.com/1/049/480.htm",
+              "category": "tech",
+              "categoryLabel": "科技"
+            },
+            {
+              "title": "早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体",
+              "lead": "2027 年国补名单公布，手机、平板退出，买扫地机器人也能领补贴 深圳明年起补贴手机等电子产品，售价超过 6000 元每件补 500 元 Anthropic 回应 Claude 内置设备检测，确认手机端也曾开展类似测试 摩尔线程发布旗舰 GPU MTT S6000 和 96GB 显存的 S180 显卡 DeepSeek 半天内三次出现服务异常，晚间已恢复 追觅苏州扫地机器人产线复工，642 个商标质押给京东 曝英伟达 RTX 6090",
+              "source": "愛范兒",
+              "group": "愛范兒",
+              "link": "https://www.ifanr.com/1705285?utm_source=rss&utm_medium=rss&utm_campaign",
+              "category": "tech",
+              "categoryLabel": "科技"
+            }
+          ]
+        },
+        {
+          "key": "world",
+          "label": "国际",
+          "articles": [
+            {
+              "title": "特朗普称鲁比奥正与古巴代表谈判",
+              "lead": "新华社华盛顿12月29日电#8195;美国总统特朗普29日称，国务卿鲁比奥正与古巴代表谈判，进展非常顺利。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-30/10756990.shtml",
+              "category": "world",
+              "categoryLabel": "国际",
+              "consensus": 2
+            },
+            {
+              "title": "你没有想太多：与「有毒」家人相处真的会令人老得更快",
+              "lead": "你生命中每多一个「有毒」的人，生理年龄可能就会增加5.7个月。这是保护自己的方法。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cq999npg0558o/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/36b9/live/57f95f40-0359-11f2-b101-2b2b0c7800fe.png"
+            },
+            {
+              "title": "特朗普涉台言论暗示重大政策转变？",
+              "lead": "特朗普最近几周内两次表示台湾是中国的一部分，这似乎释放出信号，表明他至少正在考虑推翻美国数十年来的对台与对华政策。特朗普的言论也与习近平推动的议程一致。 Ann Wang/Reuters 台北的天际线。特朗普关于台湾的言论及其今年的举动与中国专制领导人习近平所推动的议程一致。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/usa/20261229/trump-taiwan-china/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "关于美国对古巴的军事打击，你需要了解些什么",
+              "lead": "特朗普称打击旨在消除古巴“进攻性无人机和导弹项目”，但没有公开证据证明古巴打算利用遇袭的军事设施攻击美国。民主党人强烈反对袭击，大多数世界领导人也表示不赞同。 Adalberto Roque/Agence France-Presse — Getty Images 周一，哈瓦那的一处军事设施遭美国攻击后冒出滚滚浓烟。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/world/20261229/cuba-us-attack-strikes/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "2026台湾回顾：安全压力持续、AI带动经济、九合一选举",
+              "lead": "这一年，中国未公布举行大型围台军演，但持续透过灰色地带行动对台施压。台湾则持续强化防卫准备，并首次实施行动网路降速演练。BBC中文回顾2026年台湾的重要事件与发展。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cr15534dyvejo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3f5f/live/1e4b9a50-ff4a-11f1-8040-bf175cbc456c.jpg"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "文化",
+          "articles": [
+            {
+              "title": "这些年度文化类热词，你了解多少？",
+              "lead": "这些年度文化类热词你了解多少",
+              "source": "中新網文化",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cul/2026/12-30/10757007.shtml",
+              "category": "culture",
+              "categoryLabel": "文化"
+            },
+            {
+              "title": "去刚果抢矿，电车狂潮和中美矿战背后的隐秘危险——辐射和铀",
+              "lead": "本报道由端传媒与非盈利调查机构 Lighthouse Reports、法国《世界报》（Le Monde）、法国国际广播电台（RFI）和美国独立媒体Semafor合作完成。报道所依据的数据由位于刚果的环境影响研究咨询公司KMP测得。 「年薪三十万，去刚果抢矿。」「八百精兵横扫非洲。」 2026 年 10 月底，中国许多社交媒体平台突然流传起这样的内容。高薪、退伍军人、海外安保，几个关键词的组合一时引发诸多议论遐想。",
+              "source": "端傳媒",
+              "group": "端傳媒",
+              "link": "https://theinitium.com/20261230-international-the-uranium-problem-behind-china-ev-boom-zh/",
+              "category": "culture",
+              "categoryLabel": "文化",
+              "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/GettyImages-2218625084.jpeg"
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "体育",
+          "articles": [
+            {
+              "title": "2026赛季中国足球女子职业联赛颁奖典礼在沈阳举行",
+              "lead": "中新网沈阳12月29日电 (记者 于海洋)2026赛季中国足球女子职业联赛颁奖典礼28日晚在沈阳举行。现场颁发女超、女甲两级联赛年度个人与集体奖项。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-29/10756449.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            },
+            {
+              "title": "全国全民健身大赛职工匹克球赛总决赛广州举行",
+              "lead": "中新网广州12月29日电 (记者 张璐)记者29日从赛事组委会获悉，近日，历经全国15个分站赛层层选拔，第二届全国全民健身大赛职工匹克球赛总决赛暨2026年中国职工匹克球系列赛“五彩嘉年华”总决赛(简称“赛事”)在广州铁路职业技术学院体育馆举行，吸引了来自全国各地机关、企事业单位职工的28支队伍和341名选手参加。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-29/10756556.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            }
+          ]
+        },
+        {
+          "key": "society",
+          "label": "民生",
+          "articles": [
+            {
+              "title": "2026年度字词 为何指向“人工智能”？",
+              "lead": "新闻1＋1丨2026年度字词 为何指向“人工智能”？",
+              "source": "中新網社會",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/sh/2026/12-30/10756962.shtml",
+              "category": "society",
+              "categoryLabel": "民生"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "国安案件判决、宏福苑追责、五年规划——2026港澳年终回顾",
+          "lead": "2026年，「国家安全」仍是香港及澳门的主轴；宏福苑大火的影响亦贯穿全年。与此同时，香港逐步趋向融入中国策略。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/ck200jzy0wgno/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "美股年末还有钱进场吗？高盛：养老金买盘缩水八成，CTA量化资金或接棒",
+          "lead": "原本被寄予厚望的养老金年末买盘，只剩下不到两成。高盛最新估算，美国养老金在12月31日前需买入120亿美元美股",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3789177"
+        },
+        {
+          "title": "曝SpaceX拟部署605颗卫星建“月链” 将星链互联网延伸至月球",
+          "lead": "12月29日，社交平台X上流传的一份疑似SpaceX申请文件显示，马斯克旗下太空探索技术公司SpaceX拟推出名为“Lunarlink”（月",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "cnBeta",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1593174.htm"
+        },
+        {
+          "title": "新加坡检方对Megaspeed提起刑事诉讼",
+          "lead": "检方指控Megaspeed与另一家公司合谋“非法转移”装有英伟达芯片的服务器，涉案金额超1.6亿美元。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/business/20261229/singapore-megaspeed-charges/?utm_source=RSS"
+        },
+        {
+          "title": "“开源 Windows”ReactOS 迎重大更新：现代硬件启动进展显著、修复多项驱动问题",
+          "lead": "IT之家 12 月 30 日消息，据科技媒体 Phoronix 昨天报道，致力于打造“Windows 开源替代品”的 ReactOS",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "IT之家",
+          "link": "https://www.ithome.com/1/049/474.htm"
+        },
+        {
+          "title": "世界最大光学望远镜完成首次圆顶半圈转动",
+          "lead": "欧洲南方天文台正在智利阿塔卡马沙漠建造世界最大的光学望远镜极大望远镜。虽然望远镜要到 2029 年才投入运行，但最近它实现了一个重要里程碑",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "Solidot",
+          "link": "https://www.solidot.org/story?sid=86292"
+        },
+        {
+          "title": "数说科技：2026年，那些被淘汰的 AI 产品",
+          "lead": "编按：「 数说科技 」是端传媒的注册免费栏目，每周三更新。从一个数字出发，用1500字解析科技话题，追踪值得关注的 AI 趋势。",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261230-tech-in-numbers-ai-products-shutdown-2026/"
+        },
+        {
+          "title": "「没 2.0T 和三电机就是伪旗舰」！阿维塔 T09 开启盲订，要把天花板顶回 50 万级",
+          "lead": "过去几年，阿维塔的车型一直只用数字命名，从 11、12 到 06、07L，靠的是一眼能认出的个性设计。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "愛范兒",
+          "link": "https://www.ifanr.com/1705357?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "title": "A股热点前瞻丨2027年“两新”政策发布；“人造太阳”核心测试装置取得新突破",
+          "lead": "①2027年“两新”政策发布，新购 新能源 、清洁 机器人 首入补贴； ②磷化铟衬底半月涨超五成，光模块需求+反制预期放大稀缺定价；",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "https://finance.eastmoney.com/news/11822,202612303967535872.html"
+        },
+        {
+          "title": "[Claude] Claude 客户端有 Umber Finch 监测模块，居然在这里没有帖子？",
+          "lead": "Anthropic 工程师 Addy Osmani 已经承认存在，并说发布的 Windows 与 macOS 桌面端已推出",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "V2EX",
+          "link": "https://www.v2ex.com/t/1268680#reply6"
+        },
+        {
+          "title": "大胆的嘲讽，扑街的佳作 (评论: 挖掘者)",
+          "lead": "不懂翁 评论: 挖掘者 评价: 力荐",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17977636/"
+        },
+        {
+          "title": "上海取缔无牌网约车：整治行动下谁得益？谁承担变革成本？",
+          "lead": "中国上海公布新修订的出租车规定，重点清退无证网约车，惩治平台违规派单等行为，触发社会两极意见，当中有人关注被清退的网约车司机生计。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/c623385myrrxo/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "美元、美债收益率和美股难以持续同涨，BTIG更担心美股掉队",
+          "lead": "随着2026年接近尾声，美元、美债收益率、美股以及优质因子正同步走高，但BTIG认为，这种罕见的协同上涨格局已难以维持太久",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3789173"
+        },
+        {
+          "title": "在深圳华强北，一个中国梦和一个美国难题",
+          "lead": "华强北被公认为全球最大的电子市场，见证了许多中国劳动者的抱负与坚韧，他们白手起家创造财富。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/china/20261229/china-russia-shenzhen-chips/?utm_source=RSS"
+        },
+        {
+          "title": "特朗普的一中政策：不满晶片法案，为何扯到台湾「就是中国」？｜Whatsnew",
+          "lead": "美国总统特朗普（川普）12月27日在自家社群平台 Truth Social 发文 ，宣布不签署管制先进 AI",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261229-whatsnew-us-trump-taiwan-chips-one-china-policy/"
+        },
+        {
+          "title": "特朗普称美古正在谈判 进展“非常顺利”",
+          "lead": "美国总统特朗普29日称，美国国务卿鲁比奥正与古巴代表谈判，进展“非常顺利”。 特朗普称，鲁比奥向古巴方面提出了美方条件，“他一直在与他们沟通",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "https://finance.eastmoney.com/news/1345,202612303967540351.html"
+        }
+      ],
+      "supplement": {
+        "title": "从反戒严到反弹劾：南韩学生如何在「支持极右翼」的指控下，寻找属于新一代青年的政治语言？",
+        "lead": "2026 年 12 月 3 日，南韩迎来首届「国民主权日」。李在明总统出席于国会举行的纪念仪式，向两年前走上街头、阻止紧急戒严的市民致敬，并承诺彻底追究内乱参与者的责任，透过修宪与相关制度改革，防止类似事件再度发生。 从 2024 年 12 月 3 日尹锡悦宣布紧急戒严，到 2025 年 4 月 4 日宪法裁判所裁决罢免总统，长达 123 天的政治抗争，如今已被正式纳入南韩国家的纪念叙事，并以「光之革命」（빛의 혁명）之名加以传承。",
+        "body": [
+          "2026 年 12 月 3 日，南韩迎来首届「国民主权日」。李在明总统出席于国会举行的纪念仪式，向两年前走上街头、阻止紧急戒严的市民致敬，并承诺彻底追究内乱参与者的责任，透过修宪与相关制度改革，防止类似事件再度发生。从 2024 年 12 月 3 日尹锡悦宣布紧急戒严，到 2025 年 4 月 4 日宪法裁判所裁决罢免总统，长达 123 天的政治抗争，如今已被正式纳入南韩国家的纪念叙事，并以「光之革命」（빛의 혁명）之名加以传承。",
+          "然而，就在纪念仪式结束后不到三周，数千名大学生再次走上街头，谴责的却是李在明政府所属的执政阵营。12 月 23 日，全国各大学总学生会共同发起集会，吸引了约 8500 名学生及市民参与。他们反对国会对大法院院长曹喜大（조희대）提出的弹劾诉追，并要求执政党停止对司法权力施加政治压力。",
+          "两年前因为反对戒严而形成的政治与社会连带，为何在李在明政府上台一年半后出现如此明显的裂痕？又为何一场原先意在彻底清算戒严责任、推动司法改革的弹劾案，反而引发新一轮以守护民主为名的抗争？'"
+        ],
+        "source": "端傳媒",
+        "group": "端傳媒",
+        "link": "https://theinitium.com/20261230-international-south-korean-students-remobilizing-over-chief-justices-impeachment/",
+        "category": "culture",
+        "categoryLabel": "文化",
+        "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/AP26357489760564.jpg"
+      },
+      "stats": {
+        "visible": 39,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 14,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "紐約時報×5",
+          "端傳媒×4",
+          "BBC×3",
+          "華爾街見聞×3",
+          "東方財富×3"
+        ],
+        "headlineTier": "lead",
+        "headlineConsensus": 1,
+        "groupCap": 8
+      }
+    },
+    "en": {
+      "lang": "en",
+      "headline": {
+        "title": "FBI investigates theft of Google’s state of the art AI model",
+        "lead": "A hacker stole code from the Gemini 4 Carbon model, with advanced capabilities in cyber security, coding and scientific reasoning",
+        "body": [
+          "A hacker stole code from the Gemini 4 Carbon model, with advanced capabilities in cyber security, coding and scientific reasoning"
+        ],
+        "source": "Financial Times",
+        "group": "FT",
+        "link": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1",
+        "category": "tech",
+        "categoryLabel": "Technology",
+        "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F0bca6b22-6b55-49b8-845f-84caece9698e.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+        "consensus": 5
+      },
+      "secondary": {
+        "title": "Google says cutting-edge AI code stolen in Christmas hack",
+        "lead": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+        "source": "BBC News",
+        "group": "BBC",
+        "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+        "category": "top",
+        "categoryLabel": "Top News",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+        "consensus": 5
+      },
+      "sections": [
+        {
+          "key": "world",
+          "label": "World",
+          "articles": [
+            {
+              "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
+              "lead": "President rebuked over service giving firms access to market-moving information sooner than general public Donald Trump is likely violating the constitution by letting Wall Street firms pay $100",
+              "source": "Guardian World",
+              "group": "Guardian",
+              "link": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://i.guim.co.uk/img/media/ed8a0d9daef6517e50fe6da388de7a74c021f57e/578_0_3993_3194/master/3993.jpg?width=140&quality=85&auto=format&fit=max&s=f537411eec50c166b794e423a1e60329",
+              "consensus": 5
+            },
+            {
+              "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
+              "lead": "For months before Monday’s military strike, Cubans endured blackouts, food lines and soaring prices. Those hardships also represent a threat to the Cuban government’s survival.",
+              "source": "NYT World",
+              "group": "紐約時報",
+              "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-crisis-bqft/29int-cuba-crisis-bqft-mediumSquareAt3X.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Even as policy challenges mount, the Fed is retreating from transparency",
+              "lead": "New chair Kevin Warsh seems reluctant to provide clear messaging on how the Federal Reserve is assessing the outlook and shaping its policy response.",
+              "source": "Japan Times",
+              "group": "Japan Times",
+              "link": "https://www.japantimes.co.jp/commentary/2026/12/30/world/fed-transparency-retreat/",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/17/578476.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "Business",
+          "articles": [
+            {
+              "title": "Trump says US in ‘extremely good talks’ with Cuba",
+              "lead": "US leader gathered allies in Latin America in a show of defiance against global criticism of the air strikes",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/028b0142-28f4-4926-862e-090b3958622e?syn-25a6b1a6=1",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F35ff1c98-a389-4e50-925c-81aefd36467b.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+              "consensus": 5
+            },
+            {
+              "title": "Discount retailer Poundstretcher on brink of administration",
+              "lead": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+              "source": "BBC Business",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc69/live/c4e5d310-02bc-11f2-8f7a-674c63c71558.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+              "lead": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+              "category": "business",
+              "categoryLabel": "Business",
+              "consensus": 5
+            },
+            {
+              "title": "US attack prompts Cuban clampdown on dissidents",
+              "lead": "Prominent human rights defender detained and police patrols deployed as communist regime seeks show of strength",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/29bbd3e7-ae1a-48aa-b99d-6c1759280246?syn-25a6b1a6=1",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fbbac80dd-01af-4e99-be36-2781f65f3ac6.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "Technology",
+          "articles": [
+            {
+              "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+              "lead": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+              "source": "TechCrunch",
+              "group": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            },
+            {
+              "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+              "lead": "Storage tanks stand in the evening sun at the Golden Pass LNG Terminal in Sabine Pass, TX, on Thursday, April 14, 2022. | Photo: Getty Images The Trump administration's attacks on Cuban military facilities this week",
+              "source": "The Verge",
+              "group": "The Verge",
+              "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            },
+            {
+              "title": "Politics overrules personal experience: partisanship and antidepressants",
+              "lead": "Over the decades, the US has seen a lot of basic scientific information become polarized. Evolution, climate change, and (more recently) vaccine safety have all seen differences grow in the views of partisans",
+              "source": "Ars Technica",
+              "group": "Ars Technica",
+              "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2301676134-1024x648.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "articles": [
+            {
+              "title": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
+              "lead": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1555/live/6d9d6430-03d7-11f2-987f-918cf10ebde9.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "‘Emily in Paris’ Ratings: Final Season Dominates Netflix Top 10 in Christmas Week Debut",
+              "lead": "The sixth and final season of “Emily in Paris” made a strong debut in the Netflix Top 10. Season 6 of the popular show scored the number one position in the English language TV chart for the week of Dec. 21 with 12.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/tv/news/emily-in-paris-ratings-final-season-netflix-top-10-1236985597/",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://variety.com/wp-content/uploads/2026/12/EIP_Unit_02171RC.jpg",
+              "consensus": 2
+            },
+            {
+              "title": "Everton left to rue missed chances in goalless draw against Man City",
+              "lead": "Geronimo Rulli enjoys a clean sheet on his Premier League debut, as the Manchester City goalkeeper frustrates Everton at the Hill Dickinson Stadium, as the Premier League match between the two sides finishes goalless.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dd0/live/87e7dca0-03da-11f2-b462-6bbda1ac84cb.jpg",
+              "consensus": 2
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "Culture",
+          "articles": [
+            {
+              "title": "Francesca Eastwood Shares a Final Photo She Took of Dad Clint Eastwood Before His Death: ‘We Never Said Goodbye, Just See You Later’",
+              "lead": "Francesca Eastwood, the daughter of Clint Eastwood and Frances Fischer, took to Instagram in the aftermath of her father’s death to share one of the final photos she took of the Hollywood icon.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/film/news/clint-eastwood-final-photo-daughter-francesca-death-1236985546/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/clint.png",
+              "consensus": 5
+            },
+            {
+              "title": "Original Doctor Doom Actor Who Appears in ‘Avengers: Doomsday’ Urges Fans to Sign Petition Calling for the Release of 1994’s Shelved ‘Fantastic Four’ Movie",
+              "lead": "Before there was Robert Downey Jr., there was Joseph Culp — the original Victor Von Doom. Only his portrayal of the supervillain never officially made it to the big screen, since “The Fantastic Four",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/film/news/doctor-doom-avengers-doomsday-release-fantastic-four-movie-1236985846/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO-WD043-1000.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "science",
+          "label": "Science",
+          "articles": [
+            {
+              "title": "Popular sugar substitute linked to brain cell damage and increased stroke risk",
+              "lead": "New laboratory research suggests that erythritol, a widely used sugar substitute, may increase stroke risk by disrupting blood vessel function and weakening the body’s natural ability to break down blood clots.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261220230338.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+              "lead": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 2
+            },
+            {
+              "title": "Even a broken link can trigger a dangerous AI “meltdown”",
+              "lead": "Cornell Tech researchers discovered that ordinary technical glitches can trigger AI “meltdowns,” causing agents to seek sensitive information, bypass restrictions and contact people without permission.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261229020623.htm",
+              "category": "science",
+              "categoryLabel": "Science"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "He Was Injured in the Cuba Strike. He’s Feeling Better Now",
+          "lead": "The man, Armando Iznaga Pérez, is a security guard at the naval",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "NYT World",
+          "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html"
+        },
+        {
+          "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
+          "lead": "PM stops short of condemning US attack, a move one former ambassador",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Guardian World",
+          "link": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband"
+        },
+        {
+          "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+          "lead": "UN Secretary General António Guterres accused the US of breaching",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Selling fast access to Trump’s Truth Social posts probably unconstitutional, judge says",
+          "lead": "Court says letting Wall Street firms pay $100",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/6b075cd8-0712-4931-a827-9a994b77deb9?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Hong Kong youth turn technology into climate solutions for the communities that need them most",
+          "lead": "[The content of this article has been produced by our advertising",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "SCMP",
+          "link": "https://www.scmp.com/presented/news/hong-kong/topics/future-ecopreneur-programme/article/3379564/hong-kong-youth-turn-technology-climate-solutions-communities-need-them-most"
+        },
+        {
+          "title": "Poland warns of Russian attempts to divide NATO over airspace incursions",
+          "lead": "Russia expressed regret toward Finland over an airspace violation but",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/poland-russia-nato-airspace/"
+        },
+        {
+          "title": "Wednesday's big stock stories: What’s likely to move the market in the next trading session",
+          "lead": "The major averages fell for a second consecutive session on Tuesday",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/29/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html"
+        },
+        {
+          "title": "Argentina raises price of ‘golden passport’ offering investors citizenship",
+          "lead": "Programme increases price from $350,000 to $500",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss"
+        },
+        {
+          "title": "Chevy Chase Drops Out of National Lampoon Live Event Due to Health Issues",
+          "lead": "Chevy Chase will no longer appear at an upcoming National Lampoon",
+          "category": "culture",
+          "categoryLabel": "Culture",
+          "source": "Variety",
+          "link": "https://variety.com/2026/film/news/chevy-chase-drops-out-national-lampoon-event-health-1236985828/"
+        },
+        {
+          "title": "Why nuclear startups are supersizing their small modular reactors",
+          "lead": "Nuclear startups are hoping that small modular reactors will bring",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/"
+        },
+        {
+          "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+          "lead": "Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+        },
+        {
+          "title": "Strange distortions in cosmic light could unmask dark matter",
+          "lead": "Astrophysicists have developed groundbreaking simulations showing how",
+          "category": "science",
+          "categoryLabel": "Science",
+          "source": "ScienceDaily",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm"
+        },
+        {
+          "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+          "lead": "It's been a tumultuous year for health in the US",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/"
+        },
+        {
+          "title": "The end of the world? Why some experts are worried - and others aren't",
+          "lead": "2026 saw apocalyptic predictions about the end of the world.",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Canadian miner with Trump-linked investor seeks to restart operations in Cuba",
+          "lead": "Sherritt International’s interim chief executive says group is eyeing",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/c4c3cae5-9b4b-4a4f-88e0-4d55421353e8?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Markets shrug off U.S. strike on Cuba",
+          "lead": "The U.S. strike on Cuba has led to a muted market reaction",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/29/cuba-strike-markets-muted-trump.html"
+        }
+      ],
+      "supplement": {
+        "title": "Meta Chief AI Officer Apologizes For Using Slur During Private Retreat: ‘It Was Totally Dumb and Wrong’",
+        "lead": "Alexandr Wang, chief AI officer at Meta, issued an apology on X after the New York Times published a report that stated Wang called humans “retards” while speaking to startup founders at a private retreat.",
+        "body": [
+          "Alexandr Wang, chief AI officer at Meta, issued an apology on X after the New York Times published a report that stated Wang called humans “retards” while speaking to startup founders at a private retreat.",
+          "“Hey everyone, I apologize for language I used at a private event last summer,” Wang wrote.",
+          "“It was totally dumb […]"
+        ],
+        "source": "Variety",
+        "group": "Variety",
+        "link": "https://variety.com/2026/biz/news/meta-chief-ai-officer-alexander-wang-apology-slur-1236985838/",
+        "category": "culture",
+        "categoryLabel": "Culture",
+        "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2261860190.jpg",
+        "consensus": 5
+      },
+      "stats": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 18,
+        "maxGroupShare": 14,
+        "categories": 7,
+        "topGroups": [
+          "Variety×5",
+          "BBC×4",
+          "ScienceDaily×4",
+          "FT×3",
+          "Japan Times×2",
+          "TechCrunch×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  },
+  "meta": {
+    "generatedAt": "2026-12-30T02:30:56.748Z",
+    "sources": {
+      "configured": 36,
+      "ok": 35,
+      "zhSources": 20,
+      "enSources": 16,
+      "failed": [
+        {
+          "name": "界面新聞",
+          "reason": "fetch failed"
+        }
+      ]
+    },
+    "funnels": {
+      "zh": {
+        "fetched": 776,
+        "lang": 430,
+        "fresh": 333,
+        "denoised": 331,
+        "deduped": 317
+      },
+      "en": {
+        "fetched": 776,
+        "lang": 346,
+        "fresh": 291,
+        "denoised": 287,
+        "deduped": 283
+      }
+    },
+    "layout": {
+      "zh": {
+        "visible": 39,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 14,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "紐約時報×5",
+          "端傳媒×4",
+          "BBC×3",
+          "華爾街見聞×3",
+          "東方財富×3"
+        ],
+        "headlineTier": "lead",
+        "headlineConsensus": 1,
+        "groupCap": 8
+      },
+      "en": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 18,
+        "maxGroupShare": 14,
+        "categories": 7,
+        "topGroups": [
+          "Variety×5",
+          "BBC×4",
+          "ScienceDaily×4",
+          "FT×3",
+          "Japan Times×2",
+          "TechCrunch×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  }
+}

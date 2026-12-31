@@ -1,0 +1,917 @@
+{
+  "issue": 107,
+  "date": "2026-12-31",
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "lunar": {
+    "zh": "农历冬月廿三 · 冬至",
+    "en": "23rd day of the 11th lunar month · Winter Solstice"
+  },
+  "editions": {
+    "zh": {
+      "lang": "zh",
+      "headline": {
+        "title": "美联储会议纪要：几乎所有官员预计未来将继续加息",
+        "lead": "中新社华盛顿12月30日电 (记者 沙晗汀)美国联邦储备委员会12月30日公布的2026年12月货币政策会议纪要显示，几乎所有与会官员均认为，进一步提高联邦基金利率目标区间可能是“合适的”。",
+        "body": [
+          "中新社华盛顿12月30日电 (记者 沙晗汀)美国联邦储备委员会12月30日公布的2026年12月货币政策会议纪要显示，几乎所有与会官员均认为，进一步提高联邦基金利率目标区间可能是“合适的”。"
+        ],
+        "source": "中新網國際",
+        "group": "中新社",
+        "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757626.shtml",
+        "category": "business",
+        "categoryLabel": "财经",
+        "consensus": 2
+      },
+      "secondary": {
+        "title": "一段婚外情的开始：黄仁勋、黄乐与中国获取芯片的渠道",
+        "lead": "内部文件显示，Megaspeed高管黄乐在黄仁勋及其他人的协助下，将这家此前不为人熟知的新加坡公司变成了美国人工智能芯片输往中国的一个渠道。 Matt Rota",
+        "source": "紐約時報中文",
+        "group": "紐約時報",
+        "link": "https://cn.nytimes.com/business/20261231/nvidia-jensen-huang-megaspeed-china-ai-chips/?utm_source=RSS",
+        "category": "world",
+        "categoryLabel": "国际"
+      },
+      "sections": [
+        {
+          "key": "top",
+          "label": "要闻",
+          "articles": [
+            {
+              "title": "铁路元旦假期运输今日启动，预计发送旅客7800万人次",
+              "lead": "中新网北京12月31日电(记者 李京统)记者从中国国家铁路集团有限公司(以下简称“国铁集团”)获悉，铁路元旦假期运输2026年12月31日启动，至2027年1月4日结束，为期5天，国家铁路预计发送旅客7800万人次，日均发送1560万人次，其中1月1日为客流最高峰，预计发送旅客1850万人次。",
+              "source": "中國新聞網",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gn/2026/12-31/10757724.shtml",
+              "category": "top",
+              "categoryLabel": "要闻",
+              "consensus": 2
+            },
+            {
+              "title": "跨年烟火为何如此缤纷？揭开绚丽色彩背后的化学原理",
+              "lead": "烟火透过精确控制时间的化学反应，产生缤纷色彩、图案与声响。但尽管人们对烟火怀有深厚情感，未来它们或许不会永远在夜空中绽放。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cwdddyl5nmzeo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/769f/live/8aa705d0-feba-11f1-b629-6b90790b66f4.jpg"
+            },
+            {
+              "title": "打击古巴为抗衡俄中影响力？特朗普外交政策混乱矛盾",
+              "lead": "特朗普指古巴已经成为美国“对手或潜在对手的登陆基地”，但他本人对美国最大的两个对手中俄的态度明显不具有对抗性。这种反差给本已混乱的美国外交政策带来了新风险。 Doug Mills/The New York Times 上月，特朗普总统与俄罗斯总统弗拉基米尔·V·普京、中国国家主席习近平在中国深圳。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/usa/20261230/cuba-russia-china-trump/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "教宗良十四世迎来华北松狮犬进驻梵蒂冈",
+              "lead": "这头六个月大的幼犬获赠予教宗良十四世后，被人目睹随教宗出行。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/c9p88v0k23neo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/68b7/live/46137be0-036c-11f2-b462-6bbda1ac84cb.jpg"
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "财经",
+          "articles": [
+            {
+              "title": "清洁机器人首进补贴清单 2027年“两新”政策上新",
+              "lead": "2027年大规模设备更新和消费品以旧换新政策正式上新，国家发展改革委最新消息显示，第一批约490亿元超长期特别国债资金支持设备更新，400亿元支持消费品以旧换新，合计约890亿元的专项资金已经赶在元旦、春节前下达。延续三年的“两新”政策今年有不少新设备、新消费品进入补贴清单。那么，到底有哪些设备上榜？为什么是这些设备优先上榜？老百姓家里过日子的物件，哪些换新可以享受到政策红利？我们一起来盘点一下。",
+              "source": "中新網財經",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757680.shtml",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "3次加息依旧控不住！通胀考验韩国央行",
+              "lead": "韩国12月通胀加速幅度超出市场预期，凸显出在今年三次加息后物价压力依然顽固，令进一步收紧货币政策的前景保持悬念。 韩国数据与统计部周四公布的数据显示， 12月消费者价格指数（CPI）同比上涨2.9%，高于11月2.8%的涨幅，也超出据彭博调查的经济学家中值预期2.7%。 剔除波动较大的食品和能源价格后的核心通胀率从11月的2.9%升至3%。",
+              "source": "華爾街見聞",
+              "group": "華爾街見聞",
+              "link": "https://wallstreetcn.com/articles/3789274",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "12月制造业PMI升至49.5%，生产指数创3个月来新高",
+              "lead": "12月，制造业生产指数为51.2%，比上月上升0.7个百分点，为3个月来最高水平。",
+              "source": "界面新聞",
+              "group": "界面",
+              "link": "https://www.jiemian.com/article/15508561.html",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 2
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "科技",
+          "articles": [
+            {
+              "title": "美国NSA点名广泛使用的P-256加密算法“太脆弱”，敦促公司尽快转向“后量子”加密",
+              "lead": "美国国家安全局（NSA）公开点名一批易受新型人工智能辅助破译攻击的加密算法，其中包括在互联网上广泛使用的P-256算法，并敦促各组织迅速弃用这些算法，转向更新、更强大的“后量子”加密标准。 据路透周三报道，NSA在公告中特别指出了基于P-256的算法——这是一种特定的椭圆曲线及其相关参数集，除其他用途外，还用于加密互联网用户与他们访问的许多网站之间的流量。",
+              "source": "華爾街見聞",
+              "group": "華爾街見聞",
+              "link": "https://wallstreetcn.com/articles/3789273",
+              "category": "tech",
+              "categoryLabel": "科技"
+            },
+            {
+              "title": "OpenAI 硬件副总裁：模型正推动算力基础设施进化，不排除自建晶圆厂可能",
+              "lead": "IT之家 12 月 31 日消息，据外媒 Semafor 当地时间昨日报道，OpenAI 硬件副总裁 Richard Ho 在近日接受其采访时表示， 人工智能模型正推动该企业的算力物理基础设施的进化 。 这位副总裁表示， AI 优化芯片设计的时代刚刚开始 ： OpenAI 模型已在自有 ASIC 和 AMD 处理器的改进上展现实力 。Richard Ho 称该企业不排除与英伟达、谷歌达成类似合作。",
+              "source": "IT之家",
+              "group": "IT之家",
+              "link": "https://www.ithome.com/1/050/101.htm",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 2
+            },
+            {
+              "title": "漫威影业总裁费奇称AI进入电影制作不可避免 漫威尚未使用",
+              "lead": "漫威影业总裁凯文·费奇认为，AI迟早会成为电影制作流程的一部分。不过他强调，漫威至今还没有在制作电影和其他作品时使用AI。 阅读全文",
+              "source": "cnBeta",
+              "group": "cnBeta",
+              "link": "https://www.cnbeta.com.tw/articles/movie/1593416.htm",
+              "category": "tech",
+              "categoryLabel": "科技"
+            }
+          ]
+        },
+        {
+          "key": "world",
+          "label": "国际",
+          "articles": [
+            {
+              "title": "俄国防部：新年期间特别军事行动全线临时停火",
+              "lead": "中新网12月31日电 据塔斯社报道，当地时间12月31日，俄罗斯国防部通报说，自当天零时1分至2027年1月2日零时1分，俄军在特别军事行动的整条交火线上实施临时停火。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757654.shtml",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "从壮观日食到倒下的机械人运动员：2026年15张最震撼的影像",
+              "lead": "艺术史学家带你欣赏今年最引人注目的摄影作品，探索它们如何与昔日经典杰作遥相呼应。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cjr44279vkgzo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/523b/live/4b5df480-fef4-11f1-b2da-2b3f653cd9b4.jpg"
+            },
+            {
+              "title": "习近平党内清洗给中国带来日益严重的风险",
+              "lead": "清洗行动扼杀了基层官员的独立思考和主动性。习近平所灌输的恐惧文化也使潜在的继任者难以建立在他卸任后有效执政所需的地位和人脉。 Maxim Shemetov/Reuters",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/opinion/20261230/china-purges-xi-jinping/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "梁杰财悲剧发生后，被放大的网络对立与重现的社区裂痕",
+              "lead": "梁杰财的遇害在纽约及网络上点燃了围绕种族的充满恶意的讨论，也撕开了美国黑人与亚裔社区之间的裂痕。这两个社区有着悠久的团结历史，但也有着持续数十年的摩擦史。 Ahmed Gaber for The New York Times 中国移民梁杰财遇害引发了大量同情，但也引来恶意评论。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/usa/20261230/subway-killing-response-online-in-person/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "2027年，人类距离世界末日有多远？",
+              "lead": "2026年，有关世界末日的预言此起彼落。究竟哪些威胁是真实存在的？",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/c62330km3j9eo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1ce4/live/97d80ec0-fe1a-11f1-857b-116d6e26972c.jpg"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "文化",
+          "articles": [
+            {
+              "title": "走进中央戏剧学院 2026青葱校园行收官",
+              "lead": "中新网北京12月30日电 (记者 高凯)第11届青葱计划“青葱校园行”活动日前在中央戏剧学院举办，这也是2026年校园行活动的最后一站。",
+              "source": "中新網文化",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cul/2026/12-30/10757476.shtml",
+              "category": "culture",
+              "categoryLabel": "文化"
+            },
+            {
+              "title": "五问美国空袭古巴：能复制委内瑞拉模式，还是陷入伊朗式泥沼？",
+              "lead": "2026 年 12 月 28 日，在对古巴实施了近一年的严厉燃料封锁后，美国对该国首都哈瓦那的港口发动空袭。这是自 1961 年「猪湾事件」（台译：猪猡湾事件）以来，美国对古巴采取的最直接军事行动。古巴总统迪亚斯卡内尔（Miguel Díaz-Canel；台译：狄亚士卡奈）称，袭击造成一人受伤。美国总统特朗普则称，袭击目标为军事设施和海军造船厂，其中藏有能威胁美国本土的无人机和导弹生产设施。",
+              "source": "端傳媒",
+              "group": "端傳媒",
+              "link": "https://theinitium.com/20261231-international-us-attacking-cuba/",
+              "category": "culture",
+              "categoryLabel": "文化",
+              "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/GettyImages-2311180954.jpg"
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "体育",
+          "articles": [
+            {
+              "title": "2027，这些体育赛事值得期待",
+              "lead": "2027，这些体育赛事值得期待(体育大看台)",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-31/10757628.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            },
+            {
+              "title": "CBA常规赛：迪亚洛绝平三分球助山西加时赢下“卡位战”",
+              "lead": "中新社太原12月31日电 (记者 胡健)12月30日晚，2026-2027赛季中国男子篮球职业联赛(CBA)常规赛第20轮，山西汾酒队凭借外援迪亚洛的绝平三分球将比赛拖入加时，最终以118比107战胜北京控股队，收获4连胜的同时，也赢下本轮的关键“卡位战”。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-31/10757625.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            }
+          ]
+        },
+        {
+          "key": "society",
+          "label": "民生",
+          "articles": [
+            {
+              "title": "北上追雪 南下避寒 全国铁路今日启动元旦假期运输",
+              "lead": "元旦假期临近，全国铁路12月31日起启动元旦假期运输。铁路部门预计，元旦当日将迎来客流高峰，客流以旅游流、探亲流为主。在加大运力投放的同时，铁路升级雪具托运、车票与景区票务联动等特色服务，进一步激活冬日文旅消费市场。",
+              "source": "中新網社會",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757635.shtml",
+              "category": "society",
+              "categoryLabel": "民生",
+              "consensus": 2
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "自研芯片还不够？OpenAI硬件副总裁：不排除自建晶圆厂，实现彻底的垂直整合",
+          "lead": "从开发大模型，到设计自己的AI芯片，再到未来可能亲自下场制造芯片，OpenAI的垂直整合野心正在进一步显现。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3789265"
+        },
+        {
+          "title": "美联储12月会议纪要：几乎所有官员认为仍需进一步加息 通胀风险偏向上行",
+          "lead": "当地时间12月30日，美联储公布的12月会议纪要显示，几乎所有与会者认为，在基准经济预期下， 进一步加息可能是适当的 。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "https://stock.eastmoney.com/news/11722,202612313968648493.html"
+        },
+        {
+          "title": "创业板算力ETF鹏华(158057)标的指数涨超1%，上海力争到2030年全市算力规模突破500 EFlops",
+          "lead": "算力租赁概念震荡拉升，消息面上，上海市经济信息化委印发《上海市新型信息基础设施高质量发展行动方案（2027-2030年）》。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15508413.html"
+        },
+        {
+          "title": "「极度失望」还是「充满期待」：美国民众如何看待轰炸古巴？",
+          "lead": "部分美国民众欢迎这次军事行动，但也有人担心，美国可能因此卷入另一场冲突。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/ck4ggpy2zp71o/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "纬钛机器人发布全球首款视触觉数采手套，指尖传感器平均厚 2.8mm，力分辨率 0.01N",
+          "lead": "IT之家 12 月 31 日消息，纬钛机器人 12 月 30 日发布视触觉数据采集手套 VT-TacGlove",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "IT之家",
+          "link": "https://www.ithome.com/1/050/112.htm"
+        },
+        {
+          "title": "特朗普打击古巴或助推北京对台湾武力威慑",
+          "lead": "特朗普的做法巩固了中国的理念：大国可以将自身意志强加于邻国。分析认为，超级大国应将世界划分为各自控制区域的想法或为北京加大对台施压提供更多空",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/world/20261230/trump-cuba-taiwan-china/?utm_source=RSS"
+        },
+        {
+          "title": "马斯克旗下SpaceX被曝使用Anthropic模型训练Grok 相关人员访问权限被永久切断",
+          "lead": "马斯克旗下 SpaceX 工程师秘密利用 Anthropic 的人工智能模型训练自家 Grok 聊天机器人，被 Anthropic 发现后",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "cnBeta",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1593382.htm"
+        },
+        {
+          "title": "比亚迪给 300 万车主免单，但智驾「按月收费」才是更健康的生意",
+          "lead": "12 月 27 日，比亚迪给 300 多万老车主发了一份很实在的年终礼物。 比亚迪宣布",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "愛范兒",
+          "link": "https://www.ifanr.com/1705551?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "title": "监控视频拍到熊本地震断层破裂瞬间",
+          "lead": "7 月 28 日傍晚，日本南部发生 6.8 级地震。这场熊本地震由日奈久断层滑动引发，该断层横穿九州岛",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "Solidot",
+          "link": "https://www.solidot.org/story?sid=86299"
+        },
+        {
+          "title": "谁是「间谍」？美国眼中的中国威胁｜端闻 Podcast",
+          "lead": "https://open.acast.com/public/streams/66b07190af99592b5329f43a/episode",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261230-initium-audio-chinese-espionage-data-analysis/"
+        },
+        {
+          "title": "[职场话题] 尼玛 地铁上有人看 H 片......",
+          "lead": "就在一个普通下班时间，首发站地铁。 等车的时候我注意到一个男子，40 来岁，身材中等，个子不高，带着一副金属边框的眼镜，面带口罩。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "V2EX",
+          "link": "https://www.v2ex.com/t/1268951#reply12"
+        },
+        {
+          "title": "哪怕最后没有把孩子留在身边，他也终于不再只是那个最后一个离开舞池的人 (评论: 夜店小子)",
+          "lead": "等咚.🌈 评论: 夜店小子 评价: 推荐",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17979576/"
+        },
+        {
+          "title": "美联储纪要再度鹰歌嘹亮：几乎全体认为仍需加息，多数指出通胀回落停滞，两人曾考虑12月加息50基点",
+          "lead": "继10月会议决定按兵不动、随后公布的 会议纪要释放鹰派信号 后，美联储12月的货币政策会议纪要再次传递强烈的鹰派倾向。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3789260"
+        },
+        {
+          "title": "上海方案点名全光算力网！光通信深度回撤 融资客逆势加仓这14股(名单)",
+          "lead": "上海印发新型信息基础设施高质量发展行动方案，全光算力网络、光交换、空芯光纤被逐一点名。在光 通信 深度 回调 之际，政策利好又来了。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "https://finance.eastmoney.com/news/11822,202612313968639438.html"
+        },
+        {
+          "title": "特朗普下令空袭古巴：古巴民众如何看待美国的军事行动？",
+          "lead": "美国周一（28日）对古巴发动空袭，最新卫星影像显示，首都哈瓦那港内的造船厂受损。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/cw077z4n8kgvo/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "美军空袭古巴：特朗普与鲁比奥要的是什么？｜Whatsnew",
+          "lead": "12月28日，在圣诞节过后3天，美国总统特朗普在凌晨下令轰炸古巴哈瓦那的海军造船厂。特朗普称目标是古巴的无人机与飞弹计划，这些对美国本土",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261230-whatsnew-us-cuba-airstrikes-next-step/"
+        }
+      ],
+      "supplement": {
+        "title": "日间锐舞，在白天寻找另一种生活节奏",
+        "lead": "六月底，北京室外气温达到37摄氏度。下午三点，DJ台上的电子音乐已经响起。几米外的泳池里，有人在水中随着节奏摆动身体；围栏外，几个小孩穿着轮滑鞋来回穿梭，叫喊声不时越过围栏，与音乐交叠。有人半躺在懒人沙发上聊天，也有人站在音箱附近，轻轻点头，跟着鼓点晃动。 这里是北京朝阳区一个共享空间，正在举行一场锐舞派对。泳池之外，还有餐饮、运动和公共休闲区域。与通常发生在夜店里的派对不同，这里没有明确划出的舞池，也没有要求每个人都要参与跳舞。",
+        "body": [
+          "六月底，北京室外气温达到37摄氏度。下午三点，DJ台上的电子音乐已经响起。几米外的泳池里，有人在水中随着节奏摆动身体；围栏外，几个小孩穿着轮滑鞋来回穿梭，叫喊声不时越过围栏，与音乐交叠。有人半躺在懒人沙发上聊天，也有人站在音箱附近，轻轻点头，跟着鼓点晃动。这里是北京朝阳区一个共享空间，正在举行一场锐舞派对。",
+          "泳池之外，还有餐饮、运动和公共休闲区域。与通常发生在夜店里的派对不同，这里没有明确划出的舞池，也没有要求每个人都要参与跳舞。音乐没有刻意调动人群的情绪，更像是持续铺陈在空间里的声音背景。这场派对由主打户外白日锐舞的青年文化厂牌「音洋」组织。过去一年多，音洋在北京及中国其他城市举办或参与了数十场活动。34岁的何晓笑是当天最早进入状态的参与者之一。",
+          "她留着一头利落的短发，眼皮上涂着青银色眼影，灯光扫过时，眼影会闪出一层金属光。当其他观众还在陆续进场和找位置，她已经站进音乐里，肩膀随着鼓点剧烈起伏，脚下的步子一直没有停过。她站在最靠近DJ台的位置，不急着寻找熟人，也没有刻意和谁打招呼，像是只要音乐响起，身体就知道该往哪里去。Rave通常译作「锐舞」，是围绕电子舞曲生长起来的派对文化。它划定了声音的大方向，但不绑定任何单一风格。舞池的音乐由DJ选曲，或由派对主题或所在场景来定义，科技舞曲（Techno）、浩室（House）和其他声音交织其中。"
+        ],
+        "source": "端傳媒",
+        "group": "端傳媒",
+        "link": "https://theinitium.com/20261231-mainland-daytime-ravers/",
+        "category": "culture",
+        "categoryLabel": "文化",
+        "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/1-10.jpg"
+      },
+      "stats": {
+        "visible": 39,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 16,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "紐約時報×4",
+          "BBC×4",
+          "華爾街見聞×4",
+          "端傳媒×4",
+          "IT之家×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 2,
+        "groupCap": 8
+      }
+    },
+    "en": {
+      "lang": "en",
+      "headline": {
+        "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+        "lead": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve officials ⁠at",
+        "body": [
+          "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the need for further rate hikes in 2027, with inflation stuck at an elevated level, the economy expected to grow, and monetary policy not yet tight enough to weigh on demand, according to minutes ⁠of the two-day session.",
+          "The Fed unanimously ⁠approved a quarter-point policy rate increase ​to a 4-4.25% range at its last meeting of the year, with new economic projections showing officials split between the likely need for two or three more similar rate increases in coming months.",
+          "Continue reading..."
+        ],
+        "source": "Guardian World",
+        "group": "Guardian",
+        "link": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+        "category": "business",
+        "categoryLabel": "Business",
+        "image": "https://i.guim.co.uk/img/media/c176fd503e10330da191fa35eccb5f10c10a8351/330_0_3298_2639/master/3298.jpg?width=140&quality=85&auto=format&fit=max&s=30ff10adf49a21c8831703fb778c637c",
+        "consensus": 5
+      },
+      "secondary": {
+        "title": "US stocks slip after Fed minutes hint at further rate rises",
+        "lead": "Tech shares come under selling pressure as worries over high borrowing costs prevail in thin year-end trading",
+        "source": "Financial Times",
+        "group": "FT",
+        "link": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
+        "category": "business",
+        "categoryLabel": "Business",
+        "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ffec26b34-f95e-43b0-bc31-8a7da6f9cf36.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+        "consensus": 5
+      },
+      "sections": [
+        {
+          "key": "world",
+          "label": "World",
+          "articles": [
+            {
+              "title": "Rose Parade postponed as potentially ‘life-threatening’ storm to hit southern California",
+              "lead": "Pasadena organizers say they hope famed New Year’s Day parade can go ahead a day later on Saturday California’s annual Rose Parade has been postponed as a potentially “life-threatening” storm is predicted to hit the Los",
+              "source": "Guardian World",
+              "group": "Guardian",
+              "link": "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://i.guim.co.uk/img/media/1bcbdde05d8767d68279d805391b81df4d69ba1c/85_0_2531_2025/master/2531.jpg?width=140&quality=85&auto=format&fit=max&s=4a8d0f64c343424b22cb83c81f0fe9da",
+              "consensus": 5
+            },
+            {
+              "title": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks",
+              "lead": "Officials denied that any data was stolen in a cyberattack that halted Ecuador’s ID and passport services. But amid a surge in A.I.-driven hacks, lawmakers and security firms raised alarms.",
+              "source": "NYT World",
+              "group": "紐約時報",
+              "link": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://static01.nyt.com/images/2026/12/28/world/28int-ecuador-cyberattack/28int-ecuador-cyberattack-mediumSquareAt3X.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Why are South Korean students protesting against another president?",
+              "lead": "Two years ago, Park Seung-min was one of many South Koreans who supported the removal of then president Yoon Suk-yeol over his short-lived martial law declaration.",
+              "source": "SCMP",
+              "group": "SCMP",
+              "link": "https://www.scmp.com/week-asia/people/article/3379858/why-are-south-korean-students-protesting-against-another-president",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/30/20cf88c8-7864-431f-9820-428b49fee6bb_6cbe846f.jpg?itok=E8aV2hV0&v=1798645155",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "Business",
+          "articles": [
+            {
+              "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+              "lead": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+              "source": "BBC Business",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41e2/live/2e0bedd0-fdf3-11f1-83aa-1be806eb3ef7.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Kering CEO apologises after describing top Gucci customers as ‘cows to be milked’",
+              "lead": "Luca de Meo says he is ‘truly sorry’ after calling luxury brand’s clients ‘crazies’ and its staff ‘depressed’",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/8110d108-6e20-4e38-9283-b09c7b2e0463?syn-25a6b1a6=1",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8d679ed1-41b2-4491-9347-600ed5a41b7c.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+              "consensus": 5
+            },
+            {
+              "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+              "lead": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+              "category": "business",
+              "categoryLabel": "Business",
+              "consensus": 5
+            },
+            {
+              "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+              "lead": "2026 was a year in which gambling on prediction markets boomed across the US, even as operators of prediction markets tried and failed to convince judges that they don't offer gambling at all.",
+              "source": "Ars Technica",
+              "group": "Ars Technica",
+              "link": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/kalshi-ad-1152x648-1783536871.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "Technology",
+          "articles": [
+            {
+              "title": "The Trump Administration doesn't have a science policy; it has four",
+              "lead": "For most of my tenure at Ars, one of the easiest parts of my job has been tracking the science policy environment in the US. It's been easy because, for the most part, it hasn't changed much.",
+              "source": "Ars Technica",
+              "group": "Ars Technica",
+              "link": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fourpanel-1152x648.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Trump signs ban on prediction market gambling involving war and death",
+              "lead": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and",
+              "source": "The Verge",
+              "group": "The Verge",
+              "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            },
+            {
+              "title": "The worst hacks, breaches, and cyberattacks of 2026",
+              "lead": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
+              "source": "TechCrunch",
+              "group": "TechCrunch",
+              "link": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "articles": [
+            {
+              "title": "'I was furious' - Jaissle criticises fourth official over throw-in decision",
+              "lead": "Newcastle United head coach Matthias Jaissle believes the fourth official made the \"wrong\" decision not to award his side a throw-in",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/videos/ck244317813zo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/34fa/live/36ef4450-04a2-11f2-83aa-1be806eb3ef7.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Cricket coach honoured after 30 years of service",
+              "lead": "Bharat Patel says he can spend \"hours and hours\" teaching cricket and that it is his \"passion\".",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/cjx2254y40yzo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9dcb/live/5412a4f0-0466-11f2-bf77-69cfcc2b6d8b.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "How Alisson and Nyoni inspired Liverpool's comeback win over Villa",
+              "lead": "Match of the Day pundits Joe Hart and Stephen Warnock praise Alisson's \"never give up\" mentality and Trey Nyoni's ability to \"learn on the job\" as the duo inspire Liverpool to come from two goals down to beat Aston",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3e3/live/ee4ffbb0-04a9-11f2-857b-116d6e26972c.jpg",
+              "consensus": 3
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "Culture",
+          "articles": [
+            {
+              "title": "Magnolia Pictures Acquires U.S. Rights to ‘Patti Smith: Year Of Horses’ Concert Documentary — Film News in Brief",
+              "lead": "Magnolia Pictures has acquired the rights to “Patti Smith: Year Of Horses,” the concert documentary chronicling the live tour and performance of Patti Smith’s seminal 1975 album “Horses.” The film hits theaters Feb. 12.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/film/news/film-news-in-brief-dec-31-2026-1236986329/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/Patti-Smith-Year-of-Horses.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Rose Parade Postponed Due to Severe Incoming Storms",
+              "lead": "There’s always room for an exception in a “rain or shine” policy, and that exception has come up with the annual Rose Parade, which is expected to be postponed to Jan.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/tv/news/rose-parade-postponed-rain-pasadena-1236986155/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2253686330.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "science",
+          "label": "Science",
+          "articles": [
+            {
+              "title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
+              "lead": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "Popular sugar substitute linked to brain cell damage and increased stroke risk",
+              "lead": "New laboratory research suggests that erythritol, a widely used sugar substitute, may increase stroke risk by disrupting blood vessel function and weakening the body’s natural ability to break down blood clots.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261220230338.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "California's Rose Parade postponed for first time ever over relentless storm",
+          "lead": "It marked the first time the popular New Year's Day parade with",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+          "lead": "Russian attacks came as Trump said call with Putin had left him with",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Guardian World",
+          "link": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+        },
+        {
+          "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
+          "lead": "The North Korean leader said the American attack on Cuba provided his",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "NYT World",
+          "link": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html"
+        },
+        {
+          "title": "China advanced options to assault Taiwan, says Pentagon",
+          "lead": "Report warns PLA made strides towards modernising its military and",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/552872be-eb20-4701-b502-966645aa9b8d?syn-25a6b1a6=1"
+        },
+        {
+          "title": "New Year ceasefire between Russia and Ukraine begins after deadly strikes",
+          "lead": "The ceasefire began at 2101 GMT Wednesday and will last until the",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2026/12/31/world/politics/new-year-ceasefire-russia-ukraine/"
+        },
+        {
+          "title": "Global insights shape future-ready construction industry leaders as participating professionals learn how AI can be leveraged for more humane builds",
+          "lead": "[The content of this article has been produced by our advertising",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "SCMP",
+          "link": "https://www.scmp.com/presented/news/hong-kong/topics/fce-2026-graduation-ceremony/article/3378560/global-insights-shape-future-ready-construction-industry-leaders-participating-professionals-learn"
+        },
+        {
+          "title": "Israeli president condemns racism after attacks on Palestinian citizens",
+          "lead": "Herzog tells Palestinian citizens of Israel that there is ‘zero",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss"
+        },
+        {
+          "title": "Prediction market traders are split on rate outlook for 2027",
+          "lead": "Traders see similar odds that the bank raises rates by exactly 25",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html"
+        },
+        {
+          "title": "Law Roach Hasn’t Charged Zendaya in 10 Years, Thinks Studios Should Pay Him Because He Can ‘Convert Red Carpet Dress Into Ticket Sales’",
+          "lead": "Celebrity stylist Law Roach is opening up about his long-running",
+          "category": "culture",
+          "categoryLabel": "Culture",
+          "source": "Variety",
+          "link": "https://variety.com/2026/film/fashion/law-roach-zendaya-studios-should-pay-red-carpet-ticket-sales-1236986559/"
+        },
+        {
+          "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+          "lead": "Snapchat has agreed to implement a 90-minute daily time limit for",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
+        },
+        {
+          "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+          "lead": "Every year, TechCrunch’s Startup Battlefield pitch contest draws",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/"
+        },
+        {
+          "title": "Politics overrules personal experience: partisanship and antidepressants",
+          "lead": "Over the decades, the US has seen a lot of basic scientific",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/"
+        },
+        {
+          "title": "Tiny magnetic whirlwinds reveal hidden flaws in quantum devices",
+          "lead": "Physicists have discovered that tiny magnetic whirlwinds can expose",
+          "category": "science",
+          "categoryLabel": "Science",
+          "source": "ScienceDaily",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm"
+        },
+        {
+          "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+          "lead": "The New Year truce, which is due to remain in place until the evening",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "How Trump is ravaging the Cuban economy",
+          "lead": "Washington pulls Havana more tightly into its own orbit while seeking",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/7b119ea3-322b-4245-82ff-5978c5077f46?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+          "lead": "Four months after Meta's landmark agreement with state attorneys",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
+        }
+      ],
+      "supplement": {
+        "title": "‘Wallace & Gromit’ Creator Nick Park Knighted in U.K.’s New Year Honors List",
+        "lead": "Oscar-winning animator Nick Park — best known as the creator of beloved stop-motion duo Wallace & Gromit — has been knighted in King Charles’ 2027 New Year Honors list.",
+        "body": [
+          "Oscar-winning animator Nick Park — best known as the creator of beloved stop-motion duo Wallace & Gromit — has been knighted in King Charles’ 2027 New Year Honors list.",
+          "Park, who was awarded a CBE in 1997, was one of 1,171 people recognized in the list — and among several from the entertainment industry.",
+          "The filmmaker said the […]"
+        ],
+        "source": "Variety",
+        "group": "Variety",
+        "link": "https://variety.com/2026/film/global/nick-park-knighted-in-uk-new-year-honors-list-1236986581/",
+        "category": "culture",
+        "categoryLabel": "Culture",
+        "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-156420453.jpg",
+        "consensus": 5
+      },
+      "stats": {
+        "visible": 36,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 18,
+        "maxGroupShare": 11,
+        "categories": 7,
+        "topGroups": [
+          "BBC×4",
+          "Variety×4",
+          "Ars Technica×3",
+          "ScienceDaily×3",
+          "Guardian×2",
+          "FT×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  },
+  "meta": {
+    "generatedAt": "2026-12-31T02:18:29.749Z",
+    "sources": {
+      "configured": 36,
+      "ok": 36,
+      "zhSources": 20,
+      "enSources": 16,
+      "failed": []
+    },
+    "funnels": {
+      "zh": {
+        "fetched": 799,
+        "lang": 455,
+        "fresh": 353,
+        "denoised": 352,
+        "deduped": 339
+      },
+      "en": {
+        "fetched": 799,
+        "lang": 344,
+        "fresh": 296,
+        "denoised": 293,
+        "deduped": 286
+      }
+    },
+    "layout": {
+      "zh": {
+        "visible": 39,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 16,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "紐約時報×4",
+          "BBC×4",
+          "華爾街見聞×4",
+          "端傳媒×4",
+          "IT之家×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 2,
+        "groupCap": 8
+      },
+      "en": {
+        "visible": 36,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 18,
+        "maxGroupShare": 11,
+        "categories": 7,
+        "topGroups": [
+          "BBC×4",
+          "Variety×4",
+          "Ars Technica×3",
+          "ScienceDaily×3",
+          "Guardian×2",
+          "FT×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  }
+}

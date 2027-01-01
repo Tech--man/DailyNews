@@ -1,0 +1,924 @@
+{
+  "issue": 108,
+  "date": "2027-01-01",
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "lunar": {
+    "zh": "农历冬月廿四 · 冬至",
+    "en": "24th day of the 11th lunar month · Winter Solstice"
+  },
+  "editions": {
+    "zh": {
+      "lang": "zh",
+      "headline": {
+        "title": "医疗保障法今天正式施行 这部新法将如何影响你的就医保障",
+        "lead": "今天起，医疗保障法正式施行。这是我国医疗保障领域的首部基础性、综合性法律，它将我国多年来行之有效的医保制度上升为法律，明确公民依法参加基本医疗保险的权利和义务，夯实多层次医疗保障体系，也为长期护理保险制度提供了法律支撑。",
+        "body": [
+          "今天起，医疗保障法正式施行。",
+          "这是我国医疗保障领域的首部基础性、综合性法律，它将我国多年来行之有效的医保制度上升为法律，明确公民依法参加基本医疗保险的权利和义务，夯实多层次医疗保障体系，也为长期护理保险制度提供了法律支撑。",
+          "从基本医保参保到失能人员长期护理保障，从灵活就业人员参保到异地就医结算，法律的施行将给群众的医疗保障带来哪些新变化？"
+        ],
+        "source": "中國新聞網",
+        "group": "中新社",
+        "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758307.shtml",
+        "category": "top",
+        "categoryLabel": "要闻",
+        "consensus": 3
+      },
+      "secondary": {
+        "title": "饮食与情绪的科学：吃对东西真的能让我们更开心吗？",
+        "lead": "我们的大脑和肠道之间有著深刻的连结——那么，正确的食物能否促进我们的心理健康呢？",
+        "source": "BBC中文",
+        "group": "BBC",
+        "link": "https://www.bbc.com/zhongwen/articles/c9gkkg3n2z54o/trad?at_medium=RSS&at_campaign=rss",
+        "category": "world",
+        "categoryLabel": "国际",
+        "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/405c/live/15dd0e50-0583-11f2-a92a-09596270a234.jpg"
+      },
+      "sections": [
+        {
+          "key": "top",
+          "label": "要闻",
+          "articles": [
+            {
+              "title": "我国2026年电影总票房超341亿元",
+              "lead": "国家电影局1月1日发布数据，我国2026年电影总票房超341亿元。《飞驰人生3》《欢迎来龙餐馆》《功夫女足》《八仙！》《给阿嬷的情书》位列票房榜前五位。",
+              "source": "中國新聞網",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758352.shtml",
+              "category": "top",
+              "categoryLabel": "要闻",
+              "consensus": 2
+            },
+            {
+              "title": "中风重生的苏珊大妈：「我想演唱007电影主题曲」",
+              "lead": "这位苏格兰歌手中风后奇迹般康复，令她重获新生，并对抱有远大的抱负。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/ckg55qvd9062o/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2f4c/live/5c7518e0-0505-11f2-b462-6bbda1ac84cb.jpg"
+            },
+            {
+              "title": "间谍美人计？女律师被指在北京授意下接近美驻华外交官",
+              "lead": "知情人士透露，美国司法部在调查美国顶级律所威凯平和而德的一名中国籍律师，认为她受中国情报机构指使，与美国驻北京外交官发展性关系。这名律师于2024年被解雇。 Andrew Mangum for The New York Times 威凯平和而德律师事务所代理全球一些最知名的人物和企业。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/china/20261231/china-spying-wilmerhale-lawyer/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "一段婚外情的终结：间谍警告、特朗普的沉默与黄仁勋折戟",
+              "lead": "黄仁勋与黄乐的关系并非轻易瓦解。采访和文件显示，黄仁勋试图保护黄乐并维系英伟达接触中国客户的渠道。特朗普政府内部对此事存在分歧，未就黄乐向黄仁勋提供简报。 Matt Rota",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/business/20261231/nvidia-jensen-huang-megaspeed-spy-trump/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "财经",
+          "articles": [
+            {
+              "title": "轻体育带动“顺便消费”",
+              "lead": "当FISE上海站选手们在上海徐汇西岸梦中心坡道上飞舞时，这里没有检票口、没有围挡；它们与上海宝山校园里翻飞的彩绳、上海静安大宁公园罗马广场上的三人篮球，共同指向一个赛道——轻体育正在成为城市消费的新入口。它不靠大型场馆的重资产投入，而是把赛事、运动体验嵌入滨水、商圈、校园和社区，让“顺便运动”的人群成为“顺便消费”的人群。",
+              "source": "中新網財經",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758303.shtml",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "医疗保障法今天正式施行",
+              "lead": "今天（1月1日）起，医疗保障法正式施行。这是我国医疗保障领域的首部基础性、综合性法律，它将我国多年来行之有效的医保制度上升为法律，明确公民依法参加基本医疗保险的权利和义务，夯实多层次医疗保障体系，也为长期护理保险制度提供了法律支撑。（央视新闻）",
+              "source": "界面新聞",
+              "group": "界面",
+              "link": "https://www.jiemian.com/article/15513007.html",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 3
+            },
+            {
+              "title": "比特币年内重挫42%，2027年恐难翻身？美联储加息、量子计算威胁挥之不去，渣打将目标价砍半",
+              "lead": "经历了四年来最惨淡的一年后，比特币在2027年可能仍难摆脱低迷走势，美联储加息和量子计算技术的快速突破正成为压制其价格的两大风险。 据路透社12月18日报道，多位分析师和加密货币行业高管预计，宏观经济和网络安全风险将在2027年持续拖累比特币表现。 受美联储加息、AI交易剧烈波动以及量子计算威胁日益加剧等因素影响，比特币2026年以来已累计下跌约42%，势将创下2022年以来最差年度表现。",
+              "source": "華爾街見聞",
+              "group": "華爾街見聞",
+              "link": "https://wallstreetcn.com/articles/3789345",
+              "category": "business",
+              "categoryLabel": "财经"
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "科技",
+          "articles": [
+            {
+              "title": "香港理工大学建成150公里量子加密网络 在商用光纤上实现芯片级密钥分发",
+              "lead": "香港研究人员建成了一个全长约93英里（约150公里）的加密网络。该网络利用量子芯片生成密钥，并通过商用光纤分发。随着量子计算和人工智能的进步，传统加密的长期安全性受到关注，这一系统就是为保护敏感数据而设计的。它还能在同一条光纤上让量子密钥分发（QKD）与另外两种加密方式同时运行。银行和基础设施运营机构因此可以在不中断现有系统的前提下，增加一层防护。 阅读全文",
+              "source": "cnBeta",
+              "group": "cnBeta",
+              "link": "https://www.cnbeta.com.tw/articles/tech/1593602.htm",
+              "category": "tech",
+              "categoryLabel": "科技"
+            },
+            {
+              "title": "2026 年全年及 12 月汽车销量 / 交付汇总：零跑超百万台，小米超 43 万台（实时更新）",
+              "lead": "IT之家 1 月 1 日消息，开年首日，各家汽车品牌也陆续交出了上个月和过去一年的成绩单。IT之家为大家实时更新和汇总如下。 零跑汽车： 超额达成年度百万目标，全球交付 1,003,337 台，同比增长超 68%；海外出口超 24 万台。 小米汽车： 全年交付超 43 万台（单月交付情况未公布）。",
+              "source": "IT之家",
+              "group": "IT之家",
+              "link": "https://www.ithome.com/1/050/695.htm",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 2
+            },
+            {
+              "title": "卫星图像展示厄尔尼诺的全球影响",
+              "lead": "正在发生的厄尔尼诺现象被认为是有记录以来最强的，其影响在卫星图像中也清晰可见。在厄尔尼诺现象期间，温暖的海水会在东太平洋聚集。这会导致世界一部分地区干旱加剧，另一部分地区降雨量增加，同时也推高了全球气温。在气候变化的影响叠加下，厄尔尼诺现象可能会使 2027 年成为有记录以来最热的一年。NASA 卫星的监视显示，中太平洋地区的叶绿素含量急剧下降，反映了过去一年浮游植物数量的减少。",
+              "source": "Solidot",
+              "group": "Solidot",
+              "link": "https://www.solidot.org/story?sid=86308",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 2
+            }
+          ]
+        },
+        {
+          "key": "world",
+          "label": "国际",
+          "articles": [
+            {
+              "title": "70万个气球、33声钟响、1360公斤心愿彩纸……全球相继迎接2027年",
+              "lead": "中新网1月1日电 2027年已在世界各地次第启幕，有人在漫天烟花中迎来零点的钟声，有人在诚挚的期许中告别旧年……",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2027/01-01/10758304.shtml",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "马斯克如何蒸馏Anthropic的人工智能并被“抓包”",
+              "lead": "知情人士透露，马斯克旗下SpaceX的工程师曾秘密利用Anthropic的人工智能来训练其Grok聊天机器人。Anthropic察觉此事后，SpaceX和特斯拉员工都失去了访问权限。 Jason Henry for The New York Times 利用一个人工智能模型的答案来训练另一个模型被称为“蒸馏”，这已成为科技行业的一种普遍做法。但大多数公司的服务条款都禁止这种做法。",
+              "source": "紐約時報中文",
+              "group": "紐約時報",
+              "link": "https://cn.nytimes.com/technology/20261231/ai-elon-musk-spacex-anthropic-openai/?utm_source=RSS",
+              "category": "world",
+              "categoryLabel": "国际"
+            },
+            {
+              "title": "习近平新年贺词冀台胞参与「和平发展」学者：论述转趋「怀柔」",
+              "lead": "中国国家主席习近平于12月31日发表2027年新年贺词，谈过去一年中国在国际外交上的「积极作用」；对台论述不再称「统一大势不可阻挡」，而是希望台湾同胞一同参与「和平发展大业」。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/c63rr81q0qqqo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png"
+            },
+            {
+              "title": "李敖故居清拆前 走进台北书房阅读他的争议人生",
+              "lead": "李敖逝世八年后，他生前位于台北市大安区、收藏大量书籍与史料的书房即将因都市更新走入历史。儿子李戡近年整理父亲留下的藏书、手稿与文件，并首度开放故居参观，希望让更多人认识「真实的李敖」。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/c38xx40y7nwzo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3b1e/live/1a973fb0-043e-11f2-b462-6bbda1ac84cb.jpg"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "文化",
+          "articles": [
+            {
+              "title": "轰炸古巴：特朗普又一场浮夸大戏",
+              "lead": "美国空袭古巴所带来的最直接政治效应，可能并非发生在古巴首都哈瓦那，也并非南佛罗里达的古巴裔移民聚集带，而是在于华府──更具体来说，是在从白宫到国会山庄，那不到2英里的短短一段路。 在期中选举后的两个月以来，特朗普不仅过得不顺遂，被迫接受国会的许多决策，对特朗普更为要命的是，他还居于被动，只能任凭国会两党所拟定的议程──光是在12月，国会、包含国会共和党团至少让特朗普吞下三场败仗。",
+              "source": "端傳媒",
+              "group": "端傳媒",
+              "link": "https://theinitium.com/20270101-opinion-us-attack-on-cuba/",
+              "category": "culture",
+              "categoryLabel": "文化",
+              "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/AP26362445551630-1.jpg"
+            },
+            {
+              "title": "37万字长篇小说《寸土不让》再现左宗棠抬棺西征收复新疆史诗",
+              "lead": "中新网北京12月31日电 (记者 应妮)作家张文贤创作的三十七万字长篇历史小说《寸土不让——左宗棠收复新疆》日前由人民出版社首发，全书共二十四章。",
+              "source": "中新網文化",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cul/2026/12-31/10758164.shtml",
+              "category": "culture",
+              "categoryLabel": "文化"
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "体育",
+          "articles": [
+            {
+              "title": "2026中国汽车场地越野锦标赛总决赛排位赛在山东邹城举行",
+              "lead": "中新网山东邹城12月31日电 “高老桩杯”2026中国汽车场地越野锦标赛(COC)总决赛30日在山东省邹城市城前镇展开排位赛的争夺。作为2026赛季的收官之战，本站比赛吸引来自全国各地近70名赛车手参加。攀骑士轮胎车队刁志刚夺得汽车组排位赛的第一名；CFMOTO春风动力车队杜炫义斩获UTV组杆位；领克星速拉力车队的林德伟则在拉力组中夺得第一。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-31/10757878.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            },
+            {
+              "title": "宁夏发布“十五五”体育发展规划 到2030年人均体育场地面积达4平方米",
+              "lead": "中新网银川12月31日电 (记者 于晶)12月31日，记者从“开局起步‘十五五’建设美丽新宁夏”自治区级专项规划解读系列新闻发布会(第十场)获悉，《宁夏体育事业发展“十五五”规划》正式对外发布，为未来一段时期全区体育事业发展划定目标路径。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2026/12-31/10758176.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            }
+          ]
+        },
+        {
+          "key": "society",
+          "label": "民生",
+          "articles": [
+            {
+              "title": "AI，让养老更有“智”感",
+              "lead": "科技助老 服务暖心",
+              "source": "中新網社會",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758297.shtml",
+              "category": "society",
+              "categoryLabel": "民生"
+            },
+            {
+              "title": "新版医保商保目录今起落地执行 多地要求定点医院1月底前开药事会",
+              "lead": "2027年1月1日，2026版基本医保药品目录和 创新药 目录（简称“双目录”）正式落地执行，这意味着相关患者在 医院 使用目录内药品可以享受医保报销资格。 据国家医保局介绍，基本医保目录 新增107种药品，其中51个一类新药，再创 历史新高 。此次调整后，2026年版基本医保目录总数达到3331个，其中西药1935个、中成药1396个；",
+              "source": "東方財富",
+              "group": "東方財富",
+              "link": "https://hk.eastmoney.com/news/11362,202701013969805942.html",
+              "category": "society",
+              "categoryLabel": "民生"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "特朗普将加拿大汽车关税提高至35%，赴美扩产可享10%优惠税率",
+          "lead": "在新年到来之际，特朗普对汽车行业祭出关税“大棒”和投资“胡萝卜”。 当地时间12月31日，美国白宫发布两份由特朗普签署的总统公告",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3789351"
+        },
+        {
+          "title": "小米汽车：2026年累计交付超43万辆，同比增长超4.4%",
+          "lead": "",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15513044.html"
+        },
+        {
+          "title": "一段婚外情的开始：黄仁勋、黄乐与中国获取芯片的渠道",
+          "lead": "内部文件显示，Megaspeed高管黄乐在黄仁勋及其他人的协助下，将这家此前不为人熟知的新加坡公司变成了美国人工智能芯片输往中国的一个渠道。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "紐約時報中文",
+          "link": "https://cn.nytimes.com/business/20261231/nvidia-jensen-huang-megaspeed-china-ai-chips/?utm_source=RSS"
+        },
+        {
+          "title": "俄乌战争形势在2026年有多出乎预料，未来又将如何发展？",
+          "lead": "尽管俄罗斯在乌克兰各地的推进速度有所放缓，但随着这场战争即将届满五周年，针对经济和交通基础设施的袭击已日益成为战争的显著特征",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/cq8eep1234jzo/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "特朗普将对在美新建工厂的车企提供汽车进口关税优惠",
+          "lead": "美国总统唐纳德·特朗普宣布了一项计划，将对在美国新建工厂的全球汽车制造商提供较低的关税税率。",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "cnBeta",
+          "link": "https://www.cnbeta.com.tw/articles/tech/1593606.htm"
+        },
+        {
+          "title": "零跑汽车 2026 年全球交付 1,003,337 台超额达成年度百万目标，同比大增 68.2%",
+          "lead": "IT之家 1 月 1 日消息，今天（1 日）上午，零跑汽车公布了 2026 年的交付成绩：全球交付 1,003,337 台",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "IT之家",
+          "link": "https://www.ithome.com/1/050/692.htm"
+        },
+        {
+          "title": "美国总统特朗普将加拿大汽车关税设定为35%",
+          "lead": "美国总统特朗普表示，他计划将加拿大制造的 汽车 和 汽车零部件 关税提高至35%。 这一消息是在华盛顿时间周四下午发布的一份总统公告中宣布的",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "https://finance.eastmoney.com/news/1345,202701013969615378.html"
+        },
+        {
+          "title": "Firefox 通过欧盟的浏览器选择法律获得 800 万新用户",
+          "lead": "Mozilla CEO Anthony Enzor-DeMeo 透露，受益于欧盟的监管法律 Digital Markets Act（DMA）",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "Solidot",
+          "link": "https://www.solidot.org/story?sid=86310"
+        },
+        {
+          "title": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
+          "lead": "Grok 5 开放测试，用 2.9 万个 AI 智能体重建曼哈顿 曝苹果接受三星手机内存涨价约 30% 飞书 CEO 谢欣将转岗",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "愛范兒",
+          "link": "https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "title": "热点之后：台湾宪法法庭「复活」一年后，朝野政争下的5人判决算数吗？｜Whatsnew",
+          "lead": "过去一年，许多事件浮上热点、引发关注，随后淡出视线。岁末年初，端传媒推出「热点之后」系列，回头追问：后来怎么了？",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20261231-whatsnew-taiwan-constitutional-court-five-justices-one-year/"
+        },
+        {
+          "title": "独立开源浏览器 Ladybird 发布 Windows 版本",
+          "lead": "Ladybird 是一个从零编写的开源浏览器引擎，不基于 Chromium、Gecko 或 WebKit",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "開源中國",
+          "link": "https://www.oschina.net/news/504694/ladybird-windows-alpha"
+        },
+        {
+          "title": "电影手册评 (评论: 沙丘3)",
+          "lead": "树上躺着默而索 评论: 沙丘3 评价: 很差",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17980885/"
+        },
+        {
+          "title": "长江证券：黄金牛市尚未终结，2027年一季度或筑底，布局不必等美联储降息",
+          "lead": "经历了从历史高点回撤逾三成的剧烈调整后，黄金牛市结束了吗？长江证券认为，黄金新周期正在进入下半场，而下一轮行情的启动，可能早于美联储首次降息。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3789355"
+        },
+        {
+          "title": "零跑汽车：2026年累计交付超100万台，同比增长超68%",
+          "lead": "",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15513021.html"
+        },
+        {
+          "title": "特朗普签署法律禁止中国电动车进口美国15年",
+          "lead": "这项措施是华盛顿数十年来在汽车产业采取的最重大行动之一。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/cx4gg2dnn8e2o/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "2026年度回顾｜端走过的新闻现场，你关注过的人与事",
+          "lead": "你可能听过一句话：「新闻是历史的初稿」。 这份初稿，属于新闻当事人，属于不断变化的前沿趋势，属于在这些变化中被深刻影响到的普通人；",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/2026-recap/"
+        }
+      ],
+      "supplement": {
+        "title": "影像：香港太平清醮，离乡者的十年一聚",
+        "lead": "在大埔林村太平清醮的最后一夜，这座全港最高、足有32尺的大士王，在道士诵经与火光中轰然燃烧。烈焰吞没竹篾与彩纸，象征幽魂受度、秽气尽除，也为这场十年一度的仪式写下炽烈的终章。 2026年是香港少见的「打醮大年」，全港至少七个乡村与社区迎来太平清醮。这是香港村落最隆重的传统酬神仪式，它既为幽冥祈安、酬谢神恩，也一次又一次将海内外的村民重新召回故土。 正如林村建醮委员温子斌所言，一生能参加六七次打醮已属难得。",
+        "body": [
+          "在大埔林村太平清醮的最后一夜，这座全港最高、足有32尺的大士王，在道士诵经与火光中轰然燃烧。烈焰吞没竹篾与彩纸，象征幽魂受度、秽气尽除，也为这场十年一度的仪式写下炽烈的终章。2026年是香港少见的「打醮大年」，全港至少七个乡村与社区迎来太平清醮。这是香港村落最隆重的传统酬神仪式，它既为幽冥祈安、酬谢神恩，也一次又一次将海内外的村民重新召回故土。正如林村建醮委员温子斌所言，一生能参加六七次打醮已属难得。十年一醮就像一把刻尺，量度著个人的生命轨迹，也记录著香港乡村在城市化、移民潮与老龄化浪潮里的变迁。「人在村在」的宗族传承 始于清初的林村太平清醮，来到2026年，热闹得像一场大型游园会。除去本村村民外，现场还有很多特意到访的游客。",
+          "戏台边搭建了不少小吃摊位，一旁摆了数十张大圆桌免费派发斋饭。听到要接受采访，村长吴超武特意换上红色中山装，笑著介绍：「今年（2026年）是历届最大型的一届。」整场仪式总预算约1000万港元，全数由村民与海外侨胞自筹。单是临时戏棚，便耗去198万港元、花了近三个月才扎成。林村的盆菜宴、元朗以雄鸡冠血洁净的人缘榜、沙田的醮场、及吉澳的粤剧神功戏班演员。摄：邓家烜/端传媒 维系这场盛典的，是一张横跨半个地球的宗族网络。筹备两年间，侨胞组负责人温子斌专程飞往英国与马来西亚动员。现职银行总经理的他14岁赴英留学、26岁回港发展，2026年第一次在建醮委员会挑起大梁。",
+          "在他的动员下，全村共有逾千名海外侨胞从世界各地专程回港。因为人数太多，一张合影根本装不下，只好按大洲分天拍照。温子斌刚聊完几句，便被叫去跟从欧美飞回来的侨胞们合照。在他看来，如今这场乡村祭典的组织相当井井有条。筹委会提前两年便启动会议，按财务、饮食、交通、保安等小组分工，各自编列预算、分头推进。然而，盛况之下，传承的隐忧也在慢慢浮现。如今的林村不再是纯粹的宗族村落，新建的三层丁屋多是一层自住、两层出租给市区居民与外籍人士，村民之间的关系已不如旧日亲密。而这届打醮之所以空前盛大，很大程度上得益于战后婴儿潮一代移民在海外打拼半生后刚好退休，手头宽裕。"
+        ],
+        "source": "端傳媒",
+        "group": "端傳媒",
+        "link": "https://theinitium.com/20270101-photo-hongkong-culture-da-jiu-festival/",
+        "category": "culture",
+        "categoryLabel": "文化",
+        "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/Da-Jiu-Festival-001-1.jpg"
+      },
+      "stats": {
+        "visible": 39,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 16,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "BBC×4",
+          "端傳媒×4",
+          "紐約時報×3",
+          "華爾街見聞×3",
+          "cnBeta×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 3,
+        "groupCap": 8
+      }
+    },
+    "en": {
+      "lang": "en",
+      "headline": {
+        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "lead": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+        "body": [
+          "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
+        ],
+        "source": "BBC News",
+        "group": "BBC",
+        "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+        "category": "business",
+        "categoryLabel": "Business",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+        "consensus": 5
+      },
+      "secondary": {
+        "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+        "lead": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian",
+        "source": "Guardian World",
+        "group": "Guardian",
+        "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+        "category": "business",
+        "categoryLabel": "Business",
+        "image": "https://i.guim.co.uk/img/media/a6ecba203572ebce6e2030f69514f14ce96a012a/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=9c42dd8760cb314f28d8371ab1c78977",
+        "consensus": 5
+      },
+      "sections": [
+        {
+          "key": "world",
+          "label": "World",
+          "articles": [
+            {
+              "title": "Potentially catastrophic new year storm bears down on California",
+              "lead": "Evacuation orders issued as forecasters warn of ‘life-threatening’ floods, heavy snow rain and even tornadoes Southern California is ringing in the new year while facing a potentially catastrophic rainstorm",
+              "source": "Guardian World",
+              "group": "Guardian",
+              "link": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://i.guim.co.uk/img/media/96ebfc93135187c09831d41447470593efac5840/598_0_2403_1923/master/2403.jpg?width=140&quality=85&auto=format&fit=max&s=13cc21a964bc23f766903f7a71ec9101",
+              "consensus": 5
+            },
+            {
+              "title": "Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel",
+              "lead": "Benjamin Netanyahu has refused to move out of the apartment where he lived as prime minister and make way for his successor, Gadi Eisenkot.",
+              "source": "NYT World",
+              "group": "紐約時報",
+              "link": "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Israel-Residence-01-cwzt/31int-Israel-Residence-01-cwzt-mediumSquareAt3X.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Trump announces 15 percent tariff on copper imports to US",
+              "lead": "White House says tariff will take effect from Friday and double to 30 percent in January 2028.",
+              "source": "Al Jazeera",
+              "group": "Al Jazeera",
+              "link": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+              "category": "world",
+              "categoryLabel": "World",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "Business",
+          "articles": [
+            {
+              "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+              "lead": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.",
+              "source": "NYT World",
+              "group": "紐約時報",
+              "link": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-canada-trade-01-lpqh/01int-canada-trade-01-lpqh-mediumSquareAt3X.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+              "lead": "US president’s decision draws rebuke from Mark Carney and threatens to inflame an affordability crisis",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F84b33b09-1057-4b50-9e0f-afcd32fc0da0.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+              "consensus": 5
+            },
+            {
+              "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
+              "lead": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
+              "source": "BBC Business",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cab8/live/33a6f690-fa6f-11f1-840a-f72beed61013.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "Technology",
+          "articles": [
+            {
+              "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+              "lead": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            },
+            {
+              "title": "What made California storms bad enough to postpone the Rose Parade",
+              "lead": "Traffic moves along the 405 Freeway during a downpour of rain in Los Angeles, on December 30, 2026. | Photo: Getty Images California is reeling from unrelenting rain with a series of storms battering the state through",
+              "source": "The Verge",
+              "group": "The Verge",
+              "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            },
+            {
+              "title": "The Trump Administration doesn't have a science policy; it has four",
+              "lead": "For most of my tenure at Ars, one of the easiest parts of my job has been tracking the science policy environment in the US. It's been easy because, for the most part, it hasn't changed much.",
+              "source": "Ars Technica",
+              "group": "Ars Technica",
+              "link": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fourpanel-1152x648.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "articles": [
+            {
+              "title": "What were the most-read Scottish sport stories of 2026?",
+              "lead": "With a packed year for Scottish sport coming to an end, BBC Scotland looks back at our most-read stories of 2026.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/articles/cxddd927jg13o?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/640c/live/14336130-046b-11f2-b462-6bbda1ac84cb.png",
+              "consensus": 5
+            },
+            {
+              "title": "Maguire penalty award at Arsenal was incorrect - panel",
+              "lead": "Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c51c/live/6bc40eb0-0437-11f2-867a-3f6d23f2a099.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
+              "lead": "BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b16b/live/44cdb5d0-03b6-11f2-857b-116d6e26972c.png"
+            },
+            {
+              "title": "Farke signs new Leeds deal until 2029",
+              "lead": "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/96ea/live/2441be00-051f-11f2-8926-5b8e201ee494.jpg"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "Culture",
+          "articles": [
+            {
+              "title": "Suspect Arrested After Argument About Talking in Movie Theater Escalates Into Stabbing",
+              "lead": "A man was arrested for attempted second-degree murder after an argument over talking loudly during a. Christmas Eve movie at the Alamo Drafthouse in Westminster, Colorado.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/film/news/suspect-arrested-stabbing-argument-talking-alamo-drafthouse-1236987214/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/Screenshot-2026-12-31-at-2.08.49-PM.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "Chappell Roan Says She Got Past ‘Hell’ of Writer’s Block and Her Second Album Is ‘80% Written’: ‘I’m Happy Again, Therefore It’s So Much Easier to Make Fun Songs’",
+              "lead": "Chappell Roan writes a newsletter to her fans at the end of each year. As 2025 came to a close, she didn’t sound in the best of spirits. “Life is very hard and very dark, especially right now,” she wrote at that time.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2026/music/news/chappell-roan-newsletter-end-year-second-album-1236987275/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/Screenshot-2026-12-31-at-3.40.37-PM.png",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "science",
+          "label": "Science",
+          "articles": [
+            {
+              "title": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
+              "lead": "Researchers have decoded how plants produce mitraphylline, a rare compound with promising anticancer and anti-inflammatory properties.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "Scientists identify nearly 500 chemicals in pesticides that may increase breast cancer risk",
+              "lead": "Scientists have identified nearly 500 chemicals used in pesticide products that may increase breast cancer risk, many of which receive limited safety scrutiny.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261219011225.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 3
+            },
+            {
+              "title": "A tiny chip reveals a hidden weakness in a rare kidney cancer",
+              "lead": "Tiny tumor-on-a-chip models have revealed that two genetically similar cancers use surprisingly different strategies to secure their blood supply.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261230080903.htm",
+              "category": "science",
+              "categoryLabel": "Science"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "Why China is worried about AI’s encryption threat",
+          "lead": "Alarm bells in Beijing follow unexpected strength in cryptographic",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+          "lead": "With conflict nearing fifth anniversary there is little evidence that",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Guardian World",
+          "link": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends"
+        },
+        {
+          "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+          "lead": "The 48-hour truce appears to be largely holding despite claims of",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
+          "lead": "Several airlines and industry groups said the proposed 10 percent",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "NYT World",
+          "link": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html"
+        },
+        {
+          "title": "Trump raises Canada auto tariffs to 35%, escalating trade tensions",
+          "lead": "US President Donald Trump on Thursday raised ⁠tariffs on Canadian",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "SCMP",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3380005/trump-raises-canada-auto-tariffs-35-escalating-trade-tensions"
+        },
+        {
+          "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+          "lead": "Trump says Canada has been 'ripping us off for years' as he escalates",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss"
+        },
+        {
+          "title": "U.S. raises tariff on Canadian autos, intensifying trade war",
+          "lead": "U.S. leader Donald Trump has raised tariffs on Canadian passenger",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/business/2027/01/01/economy/us-raises-tariff-canadian-cars/"
+        },
+        {
+          "title": "🔴 Follow live: Macron delivers his final New Year's speech as French president",
+          "lead": "",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "France24",
+          "link": "https://www.france24.com/en/france/20261231-macron-expected-to-address-major-challenges-ahead-in-final-new-year-s-speech"
+        },
+        {
+          "title": "Anderson Cooper and Andy Cohen’s New Year’s Eve Special: How to Watch the CNN Countdown Live Online",
+          "lead": "Anderson Cooper and Andy Cohen will ring in 2027 together from Times",
+          "category": "culture",
+          "categoryLabel": "Culture",
+          "source": "Variety",
+          "link": "https://variety.com/2026/shopping/news/andy-cohen-anderson-cooper-new-years-special-stream-live-1236987191/"
+        },
+        {
+          "title": "Trump signs ban on prediction market gambling involving war and death",
+          "lead": "On Tuesday night, the White House announced that the president has",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
+        },
+        {
+          "title": "The government squeezes in one more startup stake before 2027",
+          "lead": "The FAA is already paying this AI startup to help untangle air traffic",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
+        },
+        {
+          "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+          "lead": "People living in the Amazon sometimes dig up strange lumps while",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/"
+        },
+        {
+          "title": "A grad student’s “crazy” idea led to a major breakthrough in aging research",
+          "lead": "Scientists have discovered rare DNA molecules capable of identifying",
+          "category": "science",
+          "categoryLabel": "Science",
+          "source": "ScienceDaily",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm"
+        },
+        {
+          "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+          "lead": "Republican ally to replace Mike Waltz, who is leaving UN envoy role",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Guardian World",
+          "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations"
+        },
+        {
+          "title": "New Year’s 2027: Celebrations Around the World",
+          "lead": "See how people across the globe ushered in the new year.",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "NYT World",
+          "link": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html"
+        },
+        {
+          "title": "Ambition, tragedy, reforms and the milestones that defined the year in Hong Kong",
+          "lead": "Hong Kong made substantial strides last year",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "SCMP",
+          "link": "https://www.scmp.com/news/hong-kong/society/article/3379994/ambition-tragedy-reforms-and-milestones-defined-year-hong-kong"
+        }
+      ],
+      "supplement": {
+        "title": "How to Watch New Year’s Eve Times Square Ball Drop Live Online for Free",
+        "lead": "Here’s how to watch the livestream of the Times Square New Year’s Eve celebration in New York City for free online, including the iconic ball drop from One Times Square.",
+        "body": [
+          "Here’s how to watch the livestream of the Times Square New Year’s Eve celebration in New York City for free online, including the iconic ball drop from One Times Square.",
+          "The Times Square New Year’s Eve commercial-free webcast — featuring live musical performances, hourly countdowns, celeb interviews and more — will kick off Thursday, Dec.",
+          "[…]"
+        ],
+        "source": "Variety",
+        "group": "Variety",
+        "link": "https://variety.com/2026/tv/news/watch-new-years-eve-ball-drop-live-online-1236985519/",
+        "category": "culture",
+        "categoryLabel": "Culture",
+        "image": "https://variety.com/wp-content/uploads/2026/12/New-Years-Eve-Times-Square-2027.jpg",
+        "consensus": 5
+      },
+      "stats": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 18,
+        "maxGroupShare": 16,
+        "categories": 7,
+        "topGroups": [
+          "BBC×6",
+          "Variety×4",
+          "ScienceDaily×4",
+          "Guardian×2",
+          "紐約時報×2",
+          "Al Jazeera×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  },
+  "meta": {
+    "generatedAt": "2027-01-01T02:31:44.848Z",
+    "sources": {
+      "configured": 36,
+      "ok": 36,
+      "zhSources": 20,
+      "enSources": 16,
+      "failed": []
+    },
+    "funnels": {
+      "zh": {
+        "fetched": 797,
+        "lang": 455,
+        "fresh": 372,
+        "denoised": 368,
+        "deduped": 349
+      },
+      "en": {
+        "fetched": 797,
+        "lang": 342,
+        "fresh": 285,
+        "denoised": 285,
+        "deduped": 278
+      }
+    },
+    "layout": {
+      "zh": {
+        "visible": 39,
+        "sections": 7,
+        "briefs": 16,
+        "groups": 16,
+        "maxGroupShare": 21,
+        "categories": 7,
+        "topGroups": [
+          "中新社×8",
+          "BBC×4",
+          "端傳媒×4",
+          "紐約時報×3",
+          "華爾街見聞×3",
+          "cnBeta×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 3,
+        "groupCap": 8
+      },
+      "en": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 18,
+        "maxGroupShare": 16,
+        "categories": 7,
+        "topGroups": [
+          "BBC×6",
+          "Variety×4",
+          "ScienceDaily×4",
+          "Guardian×2",
+          "紐約時報×2",
+          "Al Jazeera×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  }
+}

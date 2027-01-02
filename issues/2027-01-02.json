@@ -1,0 +1,919 @@
+{
+  "issue": 109,
+  "date": "2027-01-02",
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "lunar": {
+    "zh": "农历冬月廿五 · 冬至",
+    "en": "25th day of the 11th lunar month · Winter Solstice"
+  },
+  "editions": {
+    "zh": {
+      "lang": "zh",
+      "headline": {
+        "title": "特朗普宣布对伊朗发动新一轮打击",
+        "lead": "新华社华盛顿1月1日电(记者黄强 徐剑梅)美国总统特朗普1日在社交媒体发文说，美国对伊朗发动了导弹、无人机等袭击。他威胁称，伊朗如果报复，其能源设施和基础设施将被摧毁。",
+        "body": [
+          "新华社华盛顿1月1日电(记者黄强 徐剑梅)美国总统特朗普1日在社交媒体发文说，美国对伊朗发动了导弹、无人机等袭击。",
+          "他威胁称，伊朗如果报复，其能源设施和基础设施将被摧毁。"
+        ],
+        "source": "中新網國際",
+        "group": "中新社",
+        "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758819.shtml",
+        "category": "world",
+        "categoryLabel": "国际",
+        "consensus": 3
+      },
+      "secondary": {
+        "title": "科技巨头将与美国会对峙最明确信号！民主党候任众议长呼吁暂停先进AI模型开发",
+        "lead": "2027年开年，即将接掌国会的美国民主党人就放出收紧人工智能（AI）领域监管的风声。 据《金融时报》于美东时间1月1日周五刊发的采访，美国众议院候任议长杰弗里斯（Hakeem Jeffries）呼吁AI企业暂停开发先进模型，直至能够将美国民众与人类安全置于首位。",
+        "source": "華爾街見聞",
+        "group": "華爾街見聞",
+        "link": "https://wallstreetcn.com/articles/3789381",
+        "category": "business",
+        "categoryLabel": "财经",
+        "consensus": 3
+      },
+      "sections": [
+        {
+          "key": "top",
+          "label": "要闻",
+          "articles": [
+            {
+              "title": "特朗普：对伊朗的打击“十分成功”，将召开新闻发布会",
+              "lead": "中新网1月2日电 美国总统特朗普1日在社交媒体上宣称，对伊朗的打击“十分成功”，将于美国东部时间2日早上9时在海湖庄园召开新闻发布会。",
+              "source": "中國新聞網",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758872.shtml",
+              "category": "top",
+              "categoryLabel": "要闻",
+              "consensus": 3
+            },
+            {
+              "title": "赖清德称「和平不能只靠一纸协定」 元旦演说能看到些什么",
+              "lead": "赖清德元旦新年谈话在国际社会高度关注台海情势、中国人民解放军建军百年，以及香港移交30周年的背景下登场。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/c6d77g3qdypxo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/58ba/live/f8910550-05e5-11f2-83aa-1be806eb3ef7.jpg"
+            },
+            {
+              "title": "习近平新年贺词冀台胞参与「和平发展」学者：论述转趋「怀柔」",
+              "lead": "中国国家主席习近平于12月31日发表2027年新年贺词，谈过去一年中国在国际外交上的「积极作用」；对台论述不再称「统一大势不可阻挡」，而是希望台湾同胞一同参与「和平发展大业」。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/c63rr81q0qqqo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png"
+            },
+            {
+              "title": "从 Gucci 到 Lululemon：老板失言如何损害企业生意？",
+              "lead": "公司领导人若发表不合言论可能会引发反弹，而要平息这些反弹则需耗费时日。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cw8ddgv6dv07o/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9853/live/28b6cd60-0509-11f2-83aa-1be806eb3ef7.jpg"
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "财经",
+          "articles": [
+            {
+              "title": "1月1日起 个人消费贷等4类贷款延续享受财政贴息政策",
+              "lead": "工商银行、农业银行、中国银行等多家银行日前发布个人消费贷款贴息实施细则，从1月1日起，居民申请个人消费贷款和信用卡分期业务，符合贴息条件的消费可以享受最长1年的财政贴息。贴息比例为年化1个百分点。已经签署过相关贴息服务协议的客户，不需要重新签订协议。",
+              "source": "中新網財經",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cj/2027/01-02/10758830.shtml",
+              "category": "business",
+              "categoryLabel": "财经"
+            },
+            {
+              "title": "以军已对伊朗发动五轮军事打击",
+              "lead": "",
+              "source": "界面新聞",
+              "group": "界面",
+              "link": "https://www.jiemian.com/article/15514299.html",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 3
+            },
+            {
+              "title": "特朗普宣称打击伊朗“十分成功” 将于美东时间2日早上9时召开新闻发布会 美媒：他新年前夜决定打击",
+              "lead": "美国总统特朗普1日在社交媒体上宣称，将于美国东部时间2日早上9时就对伊朗“十分成功的”打击召开新闻发布会。 据美国有线电视新闻网报道，三名知情人士称，美国总统特朗普当地时间2026年12月31日晚已决定重启对伊朗大规模军事打击，并于2027年1月1日向军方下达了最终指令。 值得注意的是，特朗普12月31日当晚在佛罗里达州海湖庄园参加跨年派对时还对媒体说：“如果我准备采取行动，我是不会提前告诉你们的……目前没有什么迫在眉睫的行动……",
+              "source": "東方財富",
+              "group": "東方財富",
+              "link": "https://finance.eastmoney.com/news/1345,202701023969938536.html",
+              "category": "business",
+              "categoryLabel": "财经",
+              "consensus": 3
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "科技",
+          "articles": [
+            {
+              "title": "“全人类安全”优先：美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发",
+              "lead": "IT之家 1 月 2 日消息，据英国《金融时报》1 月 1 日报道，即将出任美国众议院议长的民主党人哈基姆 · 杰弗里斯呼吁暂停 AI 研发。种种迹象表明，科技巨头与民主党掌控的新一届美国国会即将迎来一场正面较量，而杰弗里斯的表态是迄今最明确的信号。 杰弗里斯在接受采访时提出：“我们需要给这些先进模型的研发降降速，先停下来，直到我们能够 把美国人民乃至全人类的安全放在首位 。",
+              "source": "IT之家",
+              "group": "IT之家",
+              "link": "https://www.ithome.com/1/050/858.htm",
+              "category": "tech",
+              "categoryLabel": "科技",
+              "consensus": 3
+            },
+            {
+              "title": "Lemmy 网友利用社会工程从机器人账号盗取了价值 960 美元的加密货币",
+              "lead": "Lemmy 是一个类似 Reddit 的社交新闻网站，是基于联邦宇宙协议 ActivityPub 的去中心化平台。和无数社交平台一样，Lemmy 上面也有机器人账号。机器人账号通常会在发现之后很快封禁。但一位 Lemmy 网友决定在封禁前和机器人聊聊。今天的机器人账号通常由 AI 智能体控制，因此它们能与人类互动，当然也能被人类欺骗。",
+              "source": "Solidot",
+              "group": "Solidot",
+              "link": "https://www.solidot.org/story?sid=86313",
+              "category": "tech",
+              "categoryLabel": "科技"
+            },
+            {
+              "title": "[分享创造] 开源了一个完全跑在浏览器本地的试卷切题引擎（WebGPU / WASM，3.35MB 纯 2D 图网络，图片零上传）",
+              "lead": "之前整理纸质试卷、帮家人和老师做错题本时，最头疼的是遇到双栏、A3 三栏、65/35 教辅或上单下双混排的卷子：普通 OCR 只能吐出一堆零散文本框，跨栏续题、大题/材料/小问嵌套和独立附图全得手工一张张截。 于是把一套纯浏览器端侧切题引擎开源了出来 —— ExamSlice （Apache-2.0）： GitHub ： https://github.com/examslice/examslice 在线工作台（无需登录",
+              "source": "V2EX",
+              "group": "V2EX",
+              "link": "https://www.v2ex.com/t/1269368#reply0",
+              "category": "tech",
+              "categoryLabel": "科技"
+            }
+          ]
+        },
+        {
+          "key": "world",
+          "label": "国际",
+          "articles": [
+            {
+              "title": "特朗普宣称打击伊朗“十分成功” 将召开新闻发布会",
+              "lead": "美国总统特朗普1日在社交媒体上宣称，将于美国东部时间2日早上9时就对伊朗“十分成功的”打击召开新闻发布会。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758847.shtml",
+              "category": "world",
+              "categoryLabel": "国际",
+              "consensus": 3
+            },
+            {
+              "title": "英国18岁或以下终身禁烟令元旦日实施",
+              "lead": "从2027年元旦日起，英国任何年满18岁的人士，今后都无法合法购买香烟或烟草，政府旨在以此培育无烟一代。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/crz99yw1n3weo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e723/live/6b5bc150-03c6-11f2-857b-116d6e26972c.jpg"
+            },
+            {
+              "title": "以军证实与美军对伊朗发起联合军事打击",
+              "lead": "新华社耶路撒冷1月2日电(记者庞昕熠 黄耀漫)以色列国防军发言人办公室2日凌晨证实，以国防军与美军针对伊朗境内目标发起联合军事打击。",
+              "source": "中新網國際",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758810.shtml",
+              "category": "world",
+              "categoryLabel": "国际",
+              "consensus": 3
+            },
+            {
+              "title": "欢迎2027！全球各地用烟火与希望迎接新年",
+              "lead": "随著纽西兰奥克兰天空塔的烟火绽放，全球各地接力迎接2027年的到来。BBC中文整理了数个全球城市的跨年画面，看看世界各地的人民是如何告别2026，迎接新的一年。",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/c6lyyglkr95mo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e241/live/105720d0-05bd-11f2-857b-116d6e26972c.jpg"
+            },
+            {
+              "title": "美国为何禁止销售中国汽车？",
+              "lead": "美国禁止中国汽车在美销售至2042年，称保护本土产业免于「灭绝级」威胁。北京批评保护主义，此举或加剧美中关系紧张？",
+              "source": "BBC中文",
+              "group": "BBC",
+              "link": "https://www.bbc.com/zhongwen/articles/cv622jp56npzo/trad?at_medium=RSS&at_campaign=rss",
+              "category": "world",
+              "categoryLabel": "国际",
+              "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "文化",
+          "articles": [
+            {
+              "title": "短剧越拍越快，故事越来越像：一个AI短剧从业者的2026",
+              "lead": "编者按：12月1日，国家广播电视总局召开微短剧专项治理推进会，要求大幅降低「霸总」「重生」「逆袭」等题材的占比。本文作者是中国一家短剧公司的内容生产负责人，她从真人实拍短剧一路做到如今的AI短剧。这篇文章以她的第一人称记录了专项治理前后公司发生的变化，也试着解释：AI让短剧变得又多又快之后，故事为什么越来越像。文中公开数据经过核实，个人经历为作者自述。",
+              "source": "端傳媒",
+              "group": "端傳媒",
+              "link": "https://theinitium.com/20270102-mainland-ai-short-drama-insider/",
+              "category": "culture",
+              "categoryLabel": "文化",
+              "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/GettyImages-2271669001-W_1-1.jpg"
+            },
+            {
+              "title": "关公文化西藏传承融合专题展在西藏博物馆展出",
+              "lead": "中新网拉萨1月1日电 (李林)1月1日，由西藏自治区文物局主办，西藏博物馆承办的“护国镇西陲忠义昭雪域——关公文化在西藏的传承与融合”专题展览在西藏博物馆展出。展览立足中华文明整体视野，全景展现关公文化自中原远播雪域，在高原落地生根、调适演化、代代传续的历史进程。",
+              "source": "中新網文化",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/cul/2027/01-01/10758742.shtml",
+              "category": "culture",
+              "categoryLabel": "文化"
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "体育",
+          "articles": [
+            {
+              "title": "2026—2027赛季全国花样滑冰锦标赛在哈尔滨开幕",
+              "lead": "中新网哈尔滨1月2日电(记者 王妮娜)1月1日，2026—2027赛季全国花样滑冰锦标赛开幕式在哈尔滨举行，这是国内高水平花样滑冰盛会。",
+              "source": "中國新聞網",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2027/01-02/10758843.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            },
+            {
+              "title": "长安一杆启新岁 斯诺克赛事东风渐盛",
+              "lead": "中新社西安1月1日电 (记者 张一辰)2027西安斯诺克大师挑战赛1日在陕西省体育馆开赛。奥沙利文、特鲁姆普、塞尔比、威廉姆斯、威尔逊等顶尖选手齐聚古城，在新年首日上演巅峰对决。胜负之外，亦展现出斯诺克在东方市场的发展态势，以及中国西部城市打造体育赛事名片的探索。",
+              "source": "中新網體育",
+              "group": "中新社",
+              "link": "https://www.chinanews.com.cn/ty/2027/01-01/10758793.shtml",
+              "category": "sport",
+              "categoryLabel": "体育"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "美媒称美军对伊朗使用“炸弹之母”",
+          "lead": "",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15514279.html"
+        },
+        {
+          "title": "广州法院宣告恒大地产破产",
+          "lead": "去年8月，集团创始人许家印被深圳法院判处无期徒刑。是次再有旗下地产子公司被宣告破产，亦象征该房地产巨头帝国走向瓦解。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/ck5yy4y22745o/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "上汽 MG：因关键零部件涨价，全系车型自 2 月起下定将取消无门槛置换补贴政策",
+          "lead": "IT之家 1 月 2 日消息，上汽 MG 今日宣布，MG 品牌全系车型自 2027 年 2 月 1 日起下定， 将取消无门槛置换补贴政策",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "IT之家",
+          "link": "https://www.ithome.com/1/050/870.htm"
+        },
+        {
+          "title": "美军正在为可能再袭古巴做准备，施压古巴同意“一系列全面要求”",
+          "lead": "美军正调动军事装备，为对古巴第二轮打击做准备。 据新华社1月1日援引《华尔街日报》报道，美国官员透露，美军正调动进攻性军事装备",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3789386"
+        },
+        {
+          "title": "美国候任众议长呼吁暂停先进AI模型开发 五大科技巨头下月将罕见同时出席众议院听证会",
+          "lead": "据英国《金融时报》2日报道，即将出任众议院议长的众议院民主党领袖哈基姆杰弗里斯，呼吁暂停先进 人工智能 模型研发。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "東方財富",
+          "link": "https://finance.eastmoney.com/news/1345,202701023969939376.html"
+        },
+        {
+          "title": "2026 年可能是程序员停止手写代码的第一年",
+          "lead": "InfoWorld 本周刊登了一篇评论，将 2026 年形容是程序员停止手写代码的第一年",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "Solidot",
+          "link": "https://www.solidot.org/story?sid=86317"
+        },
+        {
+          "title": "这一周，不漏读： 特朗普搅动的岁末",
+          "lead": "这一周，美军空袭古巴，特朗普称台湾「就是中国」，并再度调高对加拿大汽车关税。俄乌则在新年短暂停火、交换战俘，但和平仍未到来。",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20260101-weekly/"
+        },
+        {
+          "title": "[电影] 2026 个人年度观影总结",
+          "lead": "总观影 235 部，以下为个人年度电影 院线最佳电影： 奥德赛 院线最佳动画： 河狸变身计划（国语） 国产最佳： 给阿嬷的情书 年度最爱导演",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "V2EX",
+          "link": "https://www.v2ex.com/t/1269365#reply0"
+        },
+        {
+          "title": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
+          "lead": "Grok 5 开放测试，用 2.9 万个 AI 智能体重建曼哈顿 曝苹果接受三星手机内存涨价约 30% 飞书 CEO 谢欣将转岗",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "愛范兒",
+          "link": "https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign"
+        },
+        {
+          "title": "Disney+美剧丨《幻视任务》：逆流而上的寻根之旅，忒修斯之船的自我追寻 (评论: 幻视任务)",
+          "lead": "Puff 评论: 幻视任务 评价: 推荐",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17982506/"
+        },
+        {
+          "title": "本周看什么 | 最近值得一看的 9 部作品",
+          "lead": "☕️TL;DR近期佳作推荐：[电影]罗摩衍那：传奇崛起、[电影]戴高乐之战：我写下你的名字、[电影]沙丘3、[英剧]少年阿莫的秘密日记",
+          "category": "tech",
+          "categoryLabel": "科技",
+          "source": "少數派",
+          "link": "https://sspai.com/post/122079"
+        },
+        {
+          "title": "千亿举债扩产，2026年AI算力竞赛的“勇敢者游戏”",
+          "lead": "订单需求带动下，扩产成为必然选择，资本开支被一路推高。",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "界面新聞",
+          "link": "https://www.jiemian.com/article/15513741.html"
+        },
+        {
+          "title": "演员兴诉称《GTA 6》角色与自己相似",
+          "lead": "一名演员起诉《侠盗猎车手6》（GTA 6）的制作方，称该游戏其中一个角色的形像与自己高度相似。",
+          "category": "world",
+          "categoryLabel": "国际",
+          "source": "BBC中文",
+          "link": "https://www.bbc.com/zhongwen/articles/c60rr5rgkqr2o/trad?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "华尔街见闻早餐FM-Radio | 2027年1月2日",
+          "lead": "华见早安之声 市场概述 元旦假期，全球主要市场休市。1月1日，美股、美债市场休市，纽交所和纳斯达克将于1月4日恢复常规交易；",
+          "category": "business",
+          "categoryLabel": "财经",
+          "source": "華爾街見聞",
+          "link": "https://wallstreetcn.com/articles/3789378"
+        },
+        {
+          "title": "轰炸古巴：特朗普又一场浮夸大戏",
+          "lead": "美国空袭古巴所带来的最直接政治效应，可能并非发生在古巴首都哈瓦那，也并非南佛罗里达的古巴裔移民聚集带，而是在于华府──更具体来说",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "端傳媒",
+          "link": "https://theinitium.com/20270101-opinion-us-attack-on-cuba/"
+        },
+        {
+          "title": "【彩云自译】那个夏日 向美国电视史的首部同影致敬 (评论: 那个夏日)",
+          "lead": "梦里的花 评论: 那个夏日 评价: 推荐",
+          "category": "culture",
+          "categoryLabel": "文化",
+          "source": "豆瓣",
+          "link": "https://movie.douban.com/review/17982034/"
+        }
+      ],
+      "supplement": {
+        "title": "花火散尽 尘埃落定，2026端传媒图片回顾",
+        "lead": "2026年，香港与台湾，两地的人活在不同的历史脉络和现实处境中，我们走进现场，留下了一些足印。 台湾，人们争相仰望101大楼上的Alex，也凝视易逝的樱花；79年后，二二八事件掀起热议，中正纪念堂的历史争议延续，历史仍然影响著当下；西门町酒吧遭警方搜索事件，唤起同志对公权力压迫的记忆；从台北国际电脑展展示的人工智慧，到中元节的传统地方祭祀，过去与未来交织；洋流的声浪覆盖九合一选举，选战的舞台，融入了台湾的日常。",
+        "body": [
+          "2026年，香港与台湾，两地的人活在不同的历史脉络和现实处境中，我们走进现场，留下了一些足印。台湾，人们争相仰望101大楼上的Alex，也凝视易逝的樱花；79年后，二二八事件掀起热议，中正纪念堂的历史争议延续，历史仍然影响著当下；西门町酒吧遭警方搜索事件，唤起同志对公权力压迫的记忆；从台北国际电脑展展示的人工智慧，到中元节的传统地方祭祀，过去与未来交织；洋流的声浪覆盖九合一选举，选战的舞台，融入了台湾的日常。香港，宏福苑成了一座城难以平复的伤痕，对昔日社区的思念萦绕不去，散落各处的人仿佛仍未离开；",
+          "漫长的等待后，国安法的案件逐一宣判，牢里的日子太慢，而墙外的变化太快；中大书院学生会停运、留下书舍结业、晨运客乐园清拆、幻彩咏香江迎来最后一夜；消失中的香港，人们再次谈论都市传说，寻找华富邨的UFO。端传媒挑选三十二个图辑，一年回望，花火散尽，世界依旧充满裂痕，这也是光进来的地方。旺角骚乱十年：水静河飞的初二凌晨 十年过后，旺角的黑夜凌晨，水静河飞。街上没有小贩、没有火水炉，甚至没有人，行人过路处的红光投映，在地上烙下两列平行的红，提醒市民切勿越界。经历过2019，行人隧道的两旁已经换上了簇新的格子墙纸。庶民的灵动气息没有消失。",
+          "便利店和夹公仔店24小时营运，发出苍白的亮光。摄：林振东/端传媒 苹果案判刑：黎智英囚20年 2026年2月9日，黎智英及《苹果日报》案判刑，黎判囚20年，其余8被告被判6年3个月至10年。去年底，香港高等法院裁定黎智英两项「串谋勾结外国或境外势力危害国家安全罪」、一项「串谋发布煽动刊物罪」，罪名全部成立。同案被告则于2021及2022年陆续认罪。直至当日，9名被告已遭还押在狱4至5年。当日，西九龙法院外有大量警察布防，大批记者被限制在采访区。摄：冯凯键/端传媒 宏福苑大火死者的告别 宏福苑居民叶家一行十几人登船，往塔门水域出发撒于大火中逝去的白瑞莲骨灰。摄：林振东/端传媒 Alex Honnold 赤手攀爬 101 2026年1月25日，台湾地标台北101大楼进行一场徒手攀爬行动，美国攀岩家 Alex Honnold 自大楼外墙向上攀登。"
+        ],
+        "source": "端傳媒",
+        "group": "端傳媒",
+        "link": "https://theinitium.com/20270102-hong-kong-taiwan-photo-of-the-year-2026/",
+        "category": "culture",
+        "categoryLabel": "文化",
+        "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2027/01/thumbnail.jpg"
+      },
+      "stats": {
+        "visible": 38,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 14,
+        "maxGroupShare": 21,
+        "categories": 6,
+        "topGroups": [
+          "中新社×8",
+          "BBC×6",
+          "端傳媒×4",
+          "華爾街見聞×3",
+          "東方財富×2",
+          "IT之家×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 3,
+        "groupCap": 8
+      }
+    },
+    "en": {
+      "lang": "en",
+      "headline": {
+        "title": "California starts new year drenched by powerful winter storm",
+        "lead": "Rain expected to last through much of Friday after brief respite following three days of thunderstorms Another powerful winter storm battered California on New",
+        "body": [
+          "Rain expected to last through much of Friday after brief respite following three days of thunderstorms Another powerful winter storm battered California on New Year’s Day with downpours flooding streets, unleashing mudslides across southern areas and releasing so much snow during a blizzard in the mountains that it was being measured in feet rather than inches.",
+          "Thunder roared across Los Angeles, and meteorologists predicted rainfall of up to 2in (5cm) an hour for some areas. Cars were submerged in rising water, power lines were down, and mudslides closed canyon routes near Malibu.",
+          "The sidewalk stars on the Walk of Fame along Hollywood Boulevard were underwater and the LA River, normally a trickle, became a raging torrent. Continue reading..."
+        ],
+        "source": "Guardian World",
+        "group": "Guardian",
+        "link": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
+        "category": "world",
+        "categoryLabel": "World",
+        "image": "https://i.guim.co.uk/img/media/055452fc165b650bc72805846467ac69b9fe63d4/794_0_4383_3507/master/4383.jpg?width=140&quality=85&auto=format&fit=max&s=f7b8ffdc0bec74eaa821e93398adb953",
+        "consensus": 5
+      },
+      "secondary": {
+        "title": "Trump and Eisenkot signal prolonged conflict as Iran retaliates",
+        "lead": "US president accuses Tehran of planning ‘assassination campaign’ against top officials",
+        "source": "Financial Times",
+        "group": "FT",
+        "link": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b?syn-25a6b1a6=1",
+        "category": "business",
+        "categoryLabel": "Business",
+        "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fbf053c3c-6218-4fe7-8188-7c46bda7bcb5.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+        "consensus": 5
+      },
+      "sections": [
+        {
+          "key": "world",
+          "label": "World",
+          "articles": [
+            {
+              "title": "The top Democrat on the House Intelligence Committee raises concerns over escalation.",
+              "lead": "",
+              "source": "NYT World",
+              "group": "紐約時報",
+              "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/top-democrat-on-house-intelligence-committee-raises-concerns-over-escalation",
+              "category": "world",
+              "categoryLabel": "World",
+              "consensus": 5
+            },
+            {
+              "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
+              "lead": "President claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat Sign up for the Breaking News US email Incoming US",
+              "source": "Guardian World",
+              "group": "Guardian",
+              "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+              "category": "world",
+              "categoryLabel": "World",
+              "image": "https://i.guim.co.uk/img/media/a246a5c27deb475a595d1c3261ce52c010051ca3/285_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=c6c999f39be03278394e5cf2def48bd2",
+              "consensus": 5
+            },
+            {
+              "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+              "lead": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.",
+              "source": "Al Jazeera",
+              "group": "Al Jazeera",
+              "link": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+              "category": "world",
+              "categoryLabel": "World",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "business",
+          "label": "Business",
+          "articles": [
+            {
+              "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+              "lead": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+              "source": "BBC News",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "US and Israel launch new strikes on Iran as Middle East war reignites",
+              "lead": "Iranian Supreme Leader Mojtaba Khamenei was targeted in attacks that plunged the region into turmoil",
+              "source": "Financial Times",
+              "group": "FT",
+              "link": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F9acb193a-d5d4-4c9a-b096-efcbbbfb4181.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+              "consensus": 5
+            },
+            {
+              "title": "Trump’s higher auto tariffs create new trade dilemma for Canada’s Carney",
+              "lead": "Canadian Prime Minister Mark Carney will be under pressure to publicly stand up for an industry that's both politically and economically important.",
+              "source": "Japan Times",
+              "group": "Japan Times",
+              "link": "https://www.japantimes.co.jp/business/2027/01/02/economy/canada-carney-us-trade/",
+              "category": "business",
+              "categoryLabel": "Business",
+              "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/02/582040.JPG",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "tech",
+          "label": "Technology",
+          "articles": [
+            {
+              "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+              "lead": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said.",
+              "source": "The Verge",
+              "group": "The Verge",
+              "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            },
+            {
+              "title": "Strange prehistoric squid was the chunkiest of its kind",
+              "lead": "Is it possible to recreate a soft-bodied animal that died millions of years ago based only on a small piece of bone it left behind? While soft tissues are rarely preserved",
+              "source": "Ars Technica",
+              "group": "Ars Technica",
+              "link": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-523669038-1152x648.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+              "lead": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+              "source": "CNBC World",
+              "group": "CNBC",
+              "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+              "category": "tech",
+              "categoryLabel": "Technology",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "sport",
+          "label": "Sport",
+          "articles": [
+            {
+              "title": "Man Utd's Quansah interest dismissed - Saturday's gossip",
+              "lead": "England defender Jarell Quansah is on Manchester United's radar, Rayan Ait-Nouri is set to leave Manchester City and Harvey Elliott could move to Hull.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/608c/live/5814fcf0-061f-11f2-857b-116d6e26972c.png",
+              "consensus": 5
+            },
+            {
+              "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+              "lead": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/938f/live/3449ed90-0605-11f2-9482-1fe8b740ebf2.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "We discussed following legends - Maresca on Moyes chat",
+              "lead": "Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is \"very difficult to do better\" than predecessor Pep Guardiola.",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/19b4/live/065c36b0-05db-11f2-8a05-a59d269f810f.jpg",
+              "consensus": 2
+            },
+            {
+              "title": "Burrow & Chase inspire Bengals to win over Ravens",
+              "lead": "NFL highlights: Cincinnati Bengals 37-30 Baltimore Ravens",
+              "source": "BBC Sport",
+              "group": "BBC",
+              "link": "https://www.bbc.co.uk/sport/american-football/videos/c6x22jye7v7vo?at_medium=RSS&at_campaign=rss",
+              "category": "sport",
+              "categoryLabel": "Sport",
+              "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fbed/live/642c1ee0-05d6-11f2-857b-116d6e26972c.jpg"
+            }
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "Culture",
+          "articles": [
+            {
+              "title": "Mark Rober on Hiring Jimmy Kimmel as a ‘Fart Sommelier’ in New Netflix Series ‘Schooled!’ and Keeping His Shows Authentic: ‘I’ll Never Run Out of Ideas’",
+              "lead": "Mark Rober is one of the most famous people on the planet, at least for those under the age of 30. Dubbed the Willy Wonka of engineering, Rober, a former NASA scientist, launched his eponymous YouTube channel in 2011.",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/2027/tv/global/mark-rober-schooled-jimmy-kimmel-netflix-interview-1236982744/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/Schooled-Mark-Rober.jpg",
+              "consensus": 5
+            },
+            {
+              "title": "20 Best Movies New to Streaming in January: ‘Primetime,’ ‘Fjord,’ ‘Hope,’ ‘Buddy,’ ‘Frankenstein: The Reborn Cut’ and More",
+              "lead": "The new year in streaming kicks off with a double dose of Robert Pattinson. What could be better? HBO Max will be the streaming home for “Primetime",
+              "source": "Variety",
+              "group": "Variety",
+              "link": "https://variety.com/lists/best-movies-streaming-january-2027/",
+              "category": "culture",
+              "categoryLabel": "Culture",
+              "image": "https://variety.com/wp-content/uploads/2026/12/MCDFJOR-EC005-MCDPRIM-EC083-MCDHOPE-EC060-1000.jpg",
+              "consensus": 5
+            }
+          ]
+        },
+        {
+          "key": "science",
+          "label": "Science",
+          "articles": [
+            {
+              "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+              "lead": "Scientists have identified two types of brain cells with altered gene activity in people with depression, revealing disruptions in systems that regulate mood, stress, and inflammation.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+              "category": "science",
+              "categoryLabel": "Science",
+              "consensus": 5
+            },
+            {
+              "title": "A natural molecule could help you lose weight without losing the joy of eating",
+              "lead": "Researchers have uncovered a previously unknown appetite-regulating system that could lead to weight-loss drugs with fewer side effects than Ozempic and Wegovy.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261218221253.htm",
+              "category": "science",
+              "categoryLabel": "Science"
+            },
+            {
+              "title": "A natural compound in green tea may help build muscle and fight fat",
+              "lead": "Scientists have discovered that a powerful compound in green tea may activate a hidden gut-brain signaling pathway that regulates metabolism, appetite, and muscle growth.",
+              "source": "ScienceDaily",
+              "group": "ScienceDaily",
+              "link": "https://www.sciencedaily.com/releases/2026/12/261218221248.htm",
+              "category": "science",
+              "categoryLabel": "Science"
+            }
+          ]
+        }
+      ],
+      "briefs": [
+        {
+          "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+          "lead": "US president announces ‘missile, aerial, and drone attack’ as Iran",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Guardian World",
+          "link": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump"
+        },
+        {
+          "title": "Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran",
+          "lead": "The new prime minister said the attack aimed at “inflicting",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "NYT World",
+          "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html"
+        },
+        {
+          "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+          "lead": "BBC News has been told British bases were not used in the US strikes",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Trump escalates trade war with Canada over vehicle tariffs",
+          "lead": "The US and Canada are ringing in the New Year with a fresh escalation",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "France24",
+          "link": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs"
+        },
+        {
+          "title": "South Korea’s annual exports rise fastest in 53 years on AI boom amid uneven growth fears",
+          "lead": "South Korea’s shipments continued to expand at a record level in",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "SCMP",
+          "link": "https://www.scmp.com/week-asia/economics/article/3380095/south-koreas-annual-exports-rise-fastest-53-years-ai-boom-amid-uneven-growth-fears"
+        },
+        {
+          "title": "South Korean voting systems exporter probed over election woes",
+          "lead": "Special prosecutors are now probing South Korea's National Election",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2027/01/02/asia-pacific/south-korean-voting-systems-probe/"
+        },
+        {
+          "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+          "lead": "Both Russia and Ukraine have accused each other of thousands of",
+          "category": "world",
+          "categoryLabel": "World",
+          "source": "Al Jazeera",
+          "link": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
+        },
+        {
+          "title": "Trump says the U.S. has launched airstrikes against Iran",
+          "lead": "President Donald Trump warned Tehran the U.S.",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
+        },
+        {
+          "title": "Hakeem Jeffries calls for pause of advanced AI models",
+          "lead": "Incoming US House speaker tells FT that the priority should be the",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "Financial Times",
+          "link": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Rose Bowl Game Delayed to Jan. 2 Due to Heavy Rain",
+          "lead": "The 2026 Rose Bowl Game has officially been delayed due to the heavy",
+          "category": "culture",
+          "categoryLabel": "Culture",
+          "source": "Variety",
+          "link": "https://variety.com/2027/tv/news/rose-bowl-game-delayed-jan-2-heavy-rain-1236987547/"
+        },
+        {
+          "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "lead": "Anthropic said it \"unintentionally\" sent Claude chat titles and",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+        },
+        {
+          "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+          "lead": "In quantum fluids, huge numbers of particles share a single quantum",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "Ars Technica",
+          "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/"
+        },
+        {
+          "title": "SPACs are back, and robot makers are lining up to use them",
+          "lead": "Mergers with special purpose acquisition companies were a favored",
+          "category": "tech",
+          "categoryLabel": "Technology",
+          "source": "TechCrunch",
+          "link": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/"
+        },
+        {
+          "title": "Scientists identify nearly 500 chemicals in pesticides that may increase breast cancer risk",
+          "lead": "Scientists have identified nearly 500 chemicals used in pesticide",
+          "category": "science",
+          "categoryLabel": "Science",
+          "source": "ScienceDaily",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261219011225.htm"
+        },
+        {
+          "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+          "lead": "There have been near daily attacks since Israeli Prime Minister Gadi",
+          "category": "top",
+          "categoryLabel": "Top News",
+          "source": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Trump hikes Canada auto tariffs to 35%",
+          "lead": "The White House said Trump's latest tariff action against Canada was",
+          "category": "business",
+          "categoryLabel": "Business",
+          "source": "CNBC World",
+          "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+        }
+      ],
+      "supplement": {
+        "title": "Wyclef Jean, Madeline Nelson Board Haiti-Shot Tribeca Film ‘The Tropic Sun and His Eyes’ as Executive Producers (EXCLUSIVE)",
+        "lead": "Fugees co-founder Wyclef Jean and music executive Madeline Nelson have joined “The Tropic Sun and His Eyes,” a Haiti-shot film that premiered at the 2026 Tribeca Festival, as executive producers.",
+        "body": [
+          "Fugees co-founder Wyclef Jean and music executive Madeline Nelson have joined “The Tropic Sun and His Eyes,” a Haiti-shot film that premiered at the 2026 Tribeca Festival, as executive producers.",
+          "The film is the directorial debut of Haitian American filmmaker Elisee Junior St Preux, who also wrote and produced it.",
+          "At Tribeca, the jury gave […]"
+        ],
+        "source": "Variety",
+        "group": "Variety",
+        "link": "https://variety.com/2027/film/news/wyclef-jean-haiti-film-tropic-sun-and-his-eyes-1236986827/",
+        "category": "culture",
+        "categoryLabel": "Culture",
+        "image": "https://variety.com/wp-content/uploads/2026/12/Tropic-Sun-collage.jpg",
+        "consensus": 5
+      },
+      "stats": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 19,
+        "maxGroupShare": 14,
+        "categories": 7,
+        "topGroups": [
+          "BBC×5",
+          "Variety×4",
+          "ScienceDaily×4",
+          "Guardian×2",
+          "FT×2",
+          "Al Jazeera×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  },
+  "meta": {
+    "generatedAt": "2027-01-02T02:29:04.177Z",
+    "sources": {
+      "configured": 36,
+      "ok": 35,
+      "zhSources": 20,
+      "enSources": 16,
+      "failed": [
+        {
+          "name": "cnBeta",
+          "reason": "The operation was aborted due to timeout"
+        }
+      ]
+    },
+    "funnels": {
+      "zh": {
+        "fetched": 773,
+        "lang": 430,
+        "fresh": 297,
+        "denoised": 294,
+        "deduped": 272
+      },
+      "en": {
+        "fetched": 773,
+        "lang": 343,
+        "fresh": 269,
+        "denoised": 268,
+        "deduped": 261
+      }
+    },
+    "layout": {
+      "zh": {
+        "visible": 38,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 14,
+        "maxGroupShare": 21,
+        "categories": 6,
+        "topGroups": [
+          "中新社×8",
+          "BBC×6",
+          "端傳媒×4",
+          "華爾街見聞×3",
+          "東方財富×2",
+          "IT之家×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 3,
+        "groupCap": 8
+      },
+      "en": {
+        "visible": 37,
+        "sections": 6,
+        "briefs": 16,
+        "groups": 19,
+        "maxGroupShare": 14,
+        "categories": 7,
+        "topGroups": [
+          "BBC×5",
+          "Variety×4",
+          "ScienceDaily×4",
+          "Guardian×2",
+          "FT×2",
+          "Al Jazeera×2"
+        ],
+        "headlineTier": "consensus+lead",
+        "headlineConsensus": 5,
+        "groupCap": 7
+      }
+    }
+  }
+}
